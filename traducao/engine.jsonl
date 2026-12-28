@@ -1,0 +1,1949 @@
+{"id": "300", "antes_sha1": "cba508b12182", "texto": "Gama"}
+{"id": "301", "antes_sha1": "516aae52959d", "texto": "Resolução"}
+{"id": "302", "antes_sha1": "bc6de7f1f12f", "texto": "Detalhe dos Modelos"}
+{"id": "303", "antes_sha1": "f67105fe2ef0", "texto": "Detalhe das Texturas"}
+{"id": "304", "antes_sha1": "0a00cb837336", "texto": "Detalhe do Terreno"}
+{"id": "306", "antes_sha1": "ee0a5503d68a", "texto": "Eventos do Mundo"}
+{"id": "307", "antes_sha1": "446d99fcaae5", "texto": "Sombras"}
+{"id": "308", "antes_sha1": "646a059adb5e", "texto": "Luzes"}
+{"id": "309", "antes_sha1": "19ba80cf8e11", "texto": "Detalhe de FX"}
+{"id": "310", "antes_sha1": "1395e91e1dd7", "texto": "Câmera 3D Completa"}
+{"id": "311", "antes_sha1": "239fa17ec9ed", "texto": "Oclusão de Unidades"}
+{"id": "312", "antes_sha1": "075b7ead88d1", "texto": "Corpos Persistentes"}
+{"id": "313", "antes_sha1": "8575db7d51b3", "texto": "Marcas Persistentes"}
+{"id": "350", "antes_sha1": "b6d20b1dbf95", "texto": "Ajusta o nível de gama."}
+{"id": "351", "antes_sha1": "32d47a19d74d", "texto": "Ajusta a resolução da tela e a profundidade de cor.  Valores maiores exigem uma placa de vídeo mais rápida."}
+{"id": "352", "antes_sha1": "3cf14622c0a6", "texto": "Ajusta o detalhe dos modelos.  Valores maiores exigem uma CPU mais rápida."}
+{"id": "353", "antes_sha1": "fe3c4ad39047", "texto": "Ajusta o detalhe das texturas.  Valores maiores exigem mais memória principal e mais memória de vídeo."}
+{"id": "354", "antes_sha1": "5f83856d8a5a", "texto": "Ajusta o detalhe do terreno e a mesclagem da Névoa de Guerra.  Valores maiores exigem uma CPU mais rápida."}
+{"id": "356", "antes_sha1": "852df5048d97", "texto": "Ajusta a quantidade de eventos do mundo gerados.  Valores maiores exigem uma CPU mais rápida."}
+{"id": "357", "antes_sha1": "edbd3cfedeab", "texto": "Ajusta o detalhe das sombras.  Valores maiores exigem uma CPU e uma placa de vídeo mais rápidas."}
+{"id": "358", "antes_sha1": "068715e8d8ef", "texto": "Ajusta a quantidade de luzes dinâmicas.  Valores maiores exigem uma placa de vídeo com HW TnL ou uma CPU mais rápida."}
+{"id": "359", "antes_sha1": "239a59ecdad6", "texto": "Ajusta a qualidade dos efeitos.  Valores maiores exigem uma CPU mais rápida."}
+{"id": "360", "antes_sha1": "96215e71b083", "texto": "Ativa os controles completos da câmera 3D.  Para melhores resultados visuais, use detalhe alto dos modelos ao ativar esta opção!"}
+{"id": "361", "antes_sha1": "eb764e8535ab", "texto": "Ativa ou desativa a exibição de unidades atrás de estruturas."}
+{"id": "362", "antes_sha1": "8cfafc6bf6ba", "texto": "Define a quantidade de cadáveres que permanecem no mundo após as batalhas."}
+{"id": "363", "antes_sha1": "59982c2be4f4", "texto": "Define a quantidade de marcas permanentes deixadas no terreno após as batalhas."}
+{"id": "401", "antes_sha1": "5a3d1d4edd2e", "texto": "Sons Aleatórios"}
+{"id": "402", "antes_sha1": "5d53a61a211d", "texto": "Qualidade do Som"}
+{"id": "403", "antes_sha1": "603fde535b0e", "texto": "Canais de Som"}
+{"id": "404", "antes_sha1": "833c47cfb799", "texto": "Volume Ambiente"}
+{"id": "405", "antes_sha1": "3ea4aac7833b", "texto": "Volume dos Efeitos"}
+{"id": "406", "antes_sha1": "3d6052382b67", "texto": "Volume da Música"}
+{"id": "407", "antes_sha1": "d7b02b5edc36", "texto": "Volume das Vozes"}
+{"id": "451", "antes_sha1": "43ba63ae1e1b", "texto": "Ativa ou desativa os sons aleatórios.  Valores maiores exigem mais memória."}
+{"id": "452", "antes_sha1": "f1bda935dcb9", "texto": "Ajusta a qualidade do som.  Valores maiores exigem uma CPU mais rápida."}
+{"id": "453", "antes_sha1": "3253d75e4d05", "texto": "Ajusta a quantidade de canais de som usados.  Valores maiores exigem uma CPU mais rápida."}
+{"id": "454", "antes_sha1": "530a4bc5b5f9", "texto": "Ajusta o volume ambiente."}
+{"id": "455", "antes_sha1": "5ca93cfe131c", "texto": "Ajusta o volume dos efeitos."}
+{"id": "456", "antes_sha1": "1f6cdb940a65", "texto": "Ajusta o volume da música."}
+{"id": "457", "antes_sha1": "3ca75d0e98a9", "texto": "Ajusta o volume das vozes."}
+{"id": "458", "antes_sha1": "135d3b92fcd2", "texto": "Testa o volume ambiente."}
+{"id": "459", "antes_sha1": "b72d78d15ee6", "texto": "Testa o volume dos efeitos."}
+{"id": "460", "antes_sha1": "81747f057e51", "texto": "Testa o volume das vozes."}
+{"id": "500", "antes_sha1": "24652e28b940", "texto": "Sangue"}
+{"id": "501", "antes_sha1": "ba00707083b6", "texto": "Vel. de Rolagem"}
+{"id": "502", "antes_sha1": "8351eae8cc2d", "texto": "Inverter Panorâmica"}
+{"id": "503", "antes_sha1": "9eb73b76ec7a", "texto": "Inverter Inclinação"}
+{"id": "550", "antes_sha1": "d553e6a7fa1f", "texto": "Ativa ou desativa o sangue."}
+{"id": "551", "antes_sha1": "9341555a6f24", "texto": "Ajusta a velocidade de rolagem pela borda da tela."}
+{"id": "552", "antes_sha1": "f9efb3da029f", "texto": "Inverte a direção da panorâmica ao arrastar o mouse."}
+{"id": "553", "antes_sha1": "70f79ccff54d", "texto": "Inverte a inclinação da câmera."}
+{"id": "603", "antes_sha1": "57ab7a7fb33c", "texto": "%1TITLE%Arte"}
+{"id": "605", "antes_sha1": "32429850deb9", "texto": "Andy Lang - Diretor de Arte"}
+{"id": "620", "antes_sha1": "508269060b85", "texto": "%1TITLE%Animadores"}
+{"id": "634", "antes_sha1": "278731099606", "texto": "Jay Wilson - Designer Chefe"}
+{"id": "647", "antes_sha1": "7033f07c0b97", "texto": "%1TITLE%Produção"}
+{"id": "648", "antes_sha1": "99e770d846c8", "texto": "Jonathan Dowdeswell - Produtor"}
+{"id": "657", "antes_sha1": "08b2b203d909", "texto": "%1TITLE%Programação"}
+{"id": "658", "antes_sha1": "c8bd505f0d40", "texto": "Dominic Mathieu - Engenheiro Chefe"}
+{"id": "677", "antes_sha1": "70aa506d9983", "texto": "%1TITLE%Equipe de Balanceamento"}
+{"id": "678", "antes_sha1": "10389f161658", "texto": "Tim Lewinson - Coordenador"}
+{"id": "692", "antes_sha1": "10abcfa997eb", "texto": "%1TITLE%História/Diálogos"}
+{"id": "705", "antes_sha1": "136e0268e13c", "texto": "%1TITLE%Efeitos Sonoros/Falas"}
+{"id": "707", "antes_sha1": "3be97d19fffd", "texto": "Tony Gronick - Diretor de Áudio"}
+{"id": "717", "antes_sha1": "566f7faeffc3", "texto": "%1TITLE%Música"}
+{"id": "723", "antes_sha1": "2f56d51c2d5f", "texto": "%1TITLE%Administração"}
+{"id": "724", "antes_sha1": "c70155966a89", "texto": "Alex Garden - Diretor Executivo"}
+{"id": "725", "antes_sha1": "5938d93c5f52", "texto": "Carol Richards - Controladora"}
+{"id": "726", "antes_sha1": "a0ab13d8e5ac", "texto": "Curtis Terry - Finanças"}
+{"id": "727", "antes_sha1": "f4a40f265cc6", "texto": "Paula Fellbaum - Diretora de RH"}
+{"id": "728", "antes_sha1": "c43755d2b803", "texto": "Rob Cunningham - Diretor de Criação"}
+{"id": "729", "antes_sha1": "18715d238df8", "texto": "Ron Moravek - Gerente Geral"}
+{"id": "732", "antes_sha1": "b53be6f875f8", "texto": "%1TITLE%TI"}
+{"id": "738", "antes_sha1": "6a1aaecd515d", "texto": "%1TITLE%Dubladores"}
+{"id": "752", "antes_sha1": "a6baff6f7863", "texto": "%1TITLE%Agradecimentos Especiais"}
+{"id": "774", "antes_sha1": "4fce1dc6a773", "texto": "RelicNews.com e todos os nossos apoiadores nos fóruns"}
+{"id": "779", "antes_sha1": "fcb8c993e81a", "texto": "Todos os cônjuges, amigos e familiares que nos apoiaram"}
+{"id": "780", "antes_sha1": "5b17be71cdb4", "texto": "ao longo do caminho"}
+{"id": "800", "antes_sha1": "eeb0895373bf", "texto": "%1TITLE%Desenvolvimento de Produto"}
+{"id": "804", "antes_sha1": "689d34ef1358", "texto": "%2SUBTITLE%Vice-Presidente Executivo – Estúdios Mundiais"}
+{"id": "807", "antes_sha1": "e6eb04f8252d", "texto": "%2SUBTITLE%Vice-Presidente – Desenvolvimento de Negócios"}
+{"id": "810", "antes_sha1": "ce2096c87368", "texto": "%2SUBTITLE%Vice-Presidente – Produção"}
+{"id": "816", "antes_sha1": "5fec9ab29eb9", "texto": "%2SUBTITLE%Diretor – Gerenciamento de Projetos"}
+{"id": "822", "antes_sha1": "aa4e395af725", "texto": "%2SUBTITLE%Gerente, Serviços de Produção"}
+{"id": "828", "antes_sha1": "f6658d00a28b", "texto": "%2SUBTITLE%Gerente de Criação"}
+{"id": "834", "antes_sha1": "466f840ae958", "texto": "%2SUBTITLE%Gerente de Projeto"}
+{"id": "840", "antes_sha1": "b00d41f00f20", "texto": "%1TITLE%Garantia de Qualidade"}
+{"id": "844", "antes_sha1": "b6aabe411066", "texto": "%2SUBTITLE%Diretora, Garantia de Qualidade"}
+{"id": "850", "antes_sha1": "64c0f675d2d9", "texto": "%2SUBTITLE%Supervisor de Testes"}
+{"id": "856", "antes_sha1": "ada98f6c8189", "texto": "%2SUBTITLE%Líderes de Testes"}
+{"id": "870", "antes_sha1": "1ed3f8cc5cf6", "texto": "%2SUBTITLE%Testadores"}
+{"id": "930", "antes_sha1": "aac515a67df7", "texto": "%2SUBTITLE%Gerente de Operações, Garantia de Qualidade"}
+{"id": "940", "antes_sha1": "ce7827b1c1b1", "texto": "%2SUBTITLE%Técnicos de GQ"}
+{"id": "950", "antes_sha1": "8f5c379e5cbf", "texto": "%2SUBTITLE%Técnicos do Laboratório de Masterização"}
+{"id": "960", "antes_sha1": "f35fb13558a6", "texto": "%2SUBTITLE%Engenheiro de Aplicações de Banco de Dados"}
+{"id": "970", "antes_sha1": "41ce0a75f572", "texto": "%2SUBTITLE%Equipe de Avaliação de Jogos"}
+{"id": "994", "antes_sha1": "b55f6405fa87", "texto": "%2SUBTITLE%Vice-Presidente Sênior--Marketing Mundial"}
+{"id": "1000", "antes_sha1": "b8632f3914d0", "texto": "%2SUBTITLE%Diretor, Gestão Global de Marca"}
+{"id": "1010", "antes_sha1": "90bf1da8d5d7", "texto": "%2SUBTITLE%Gerente Global de Marca"}
+{"id": "1020", "antes_sha1": "feb56503e61a", "texto": "%1TITLE%Relações Públicas"}
+{"id": "1030", "antes_sha1": "5e3bb679d9b2", "texto": "%2SUBTITLE%Diretora, Relações com a Mídia"}
+{"id": "1040", "antes_sha1": "4f975d18f20b", "texto": "%2SUBTITLE%Coordenador, Relações com a Mídia"}
+{"id": "1050", "antes_sha1": "f7ddd1b7961b", "texto": "%1TITLE%Serviços de Criação"}
+{"id": "1060", "antes_sha1": "ac4a5a3b0280", "texto": "%2SUBTITLE%Diretor, Serviços de Criação"}
+{"id": "1070", "antes_sha1": "8031a3e10cf4", "texto": "%2SUBTITLE%Gerente de Serviços de Criação"}
+{"id": "1080", "antes_sha1": "41b1b3ad7a97", "texto": "%2SUBTITLE%Coordenadora de Serviços de Criação"}
+{"id": "1090", "antes_sha1": "07c6e3598a0c", "texto": "%2SUBTITLE%Gerente de Produção de Vídeo"}
+{"id": "1100", "antes_sha1": "39235713f1b7", "texto": "%2SUBTITLE%Coordenador de Produção de Vídeo"}
+{"id": "1120", "antes_sha1": "162b9999af3f", "texto": "%2SUBTITLE%Manual de Instruções"}
+{"id": "1130", "antes_sha1": "effd16166114", "texto": "%2SUBTITLE%Design da Embalagem"}
+{"id": "1140", "antes_sha1": "fcb5fc3a8722", "texto": "%2SUBTITLE%Criação Publicitária"}
+{"id": "1150", "antes_sha1": "3e0dfc012fd3", "texto": "%2SUBTITLE%Agradecimentos Especiais a..."}
+{"id": "1170", "antes_sha1": "ac1d5b0ff013", "texto": "%2SUBTITLE%Gerente de Projeto GWI"}
+{"id": "1176", "antes_sha1": "eab00e8baa65", "texto": "%2SUBTITLE%Gerente de Projeto Associado GWI"}
+{"id": "1190", "antes_sha1": "9db9c47025e7", "texto": "%2SUBTITLE%Chefe de Desenvolvimento de Novos Negócios"}
+{"id": "1200", "antes_sha1": "e627e31f85c5", "texto": "%2SUBTITLE%Gerente de Propriedade Intelectual do Grupo"}
+{"id": "1210", "antes_sha1": "8f115b927436", "texto": "%2SUBTITLE%Consultor de Criação"}
+{"id": "1220", "antes_sha1": "027173080653", "texto": "%2SUBTITLE%Pela Games Workshop Alemanha"}
+{"id": "1230", "antes_sha1": "19d777e811b8", "texto": "%2SUBTITLE%Pela Games Workshop Itália"}
+{"id": "1240", "antes_sha1": "f7ba45082be0", "texto": "%2SUBTITLE%Games Workshop França"}
+{"id": "1242", "antes_sha1": "85d032277446", "texto": "Gil Charpenet e Philippe Beaubrun"}
+{"id": "1250", "antes_sha1": "b4bea28ace3a", "texto": "%2SUBTITLE%Games Workshop Espanha"}
+{"id": "1256", "antes_sha1": "be9dfcb5d707", "texto": "%1TITLE%Cinemática de Abertura por Blur Studios"}
+{"id": "1258", "antes_sha1": "4fcc6b19a8cf", "texto": "%2SUBTITLE%Diretor de Criação"}
+{"id": "1264", "antes_sha1": "a047b95ffccd", "texto": "%2SUBTITLE%Supervisor de Modelagem, Iluminação e Composição"}
+{"id": "1270", "antes_sha1": "3c16df9a4e50", "texto": "%2SUBTITLE%Supervisor de História e Layout"}
+{"id": "1276", "antes_sha1": "ad43a7bbd2dd", "texto": "%2SUBTITLE%Supervisores de Animação"}
+{"id": "1284", "antes_sha1": "22522eeab479", "texto": "%2SUBTITLE%Supervisor de Efeitos"}
+{"id": "1290", "antes_sha1": "57a297a7879c", "texto": "%2SUBTITLE%Diretor Técnico de Animação"}
+{"id": "1296", "antes_sha1": "fc4f819586b6", "texto": "%2SUBTITLE%Produtor"}
+{"id": "1302", "antes_sha1": "9e7d22e3b9e1", "texto": "%2SUBTITLE%Equipe 3D"}
+{"id": "1358", "antes_sha1": "124e3be30a39", "texto": "%2SUBTITLE%Artistas Conceituais"}
+{"id": "1368", "antes_sha1": "7f880cf43171", "texto": "%2SUBTITLE%Pintor de Matte"}
+{"id": "1374", "antes_sha1": "be3658241e89", "texto": "%2SUBTITLE%Supervisor de Mocap"}
+{"id": "1380", "antes_sha1": "a9a572564a62", "texto": "%2SUBTITLE%Diretor de Mocap"}
+{"id": "1386", "antes_sha1": "055e1a24a4dd", "texto": "%2SUBTITLE%Artistas de Mocap"}
+{"id": "1394", "antes_sha1": "468cde441c4f", "texto": "%2SUBTITLE%Equipe de TI"}
+{"id": "1404", "antes_sha1": "4958e9703599", "texto": "%2SUBTITLE%Música"}
+{"id": "1412", "antes_sha1": "ac7fc4cce34d", "texto": "%2SUBTITLE%Design e Mixagem de Som"}
+{"id": "1418", "antes_sha1": "a7098836fb46", "texto": "%2SUBTITLE%Diretor pela Relic"}
+{"id": "1498", "antes_sha1": "647ce92e301e", "texto": "%1TITLE%Fim"}
+{"id": "1500", "antes_sha1": "bac7911cceac", "texto": "Computador %1NUMBER%"}
+{"id": "1550", "antes_sha1": "3ab6f7a16535", "texto": "Partida gravada %1SCENARIO% %2DATE% %3TIME%"}
+{"id": "1580", "antes_sha1": "4cf4a0287f6e", "texto": "Erro ao carregar o jogo salvo."}
+{"id": "1581", "antes_sha1": "834d4ec823db", "texto": "Erro desconhecido ao carregar o jogo salvo."}
+{"id": "1582", "antes_sha1": "c065abe30b2b", "texto": "Cenário “%1SCENARIO%” não encontrado."}
+{"id": "1585", "antes_sha1": "38ede15253d3", "texto": "O arquivo não é um jogo salvo válido."}
+{"id": "1586", "antes_sha1": "913acc0ccb05", "texto": "Este jogo salvo é obsoleto."}
+{"id": "1675", "antes_sha1": "7f2f6a15cf8d", "texto": "Erro"}
+{"id": "1676", "antes_sha1": "5a0a6cfd1a99", "texto": "Falha ao inicializar a placa de vídeo."}
+{"id": "1677", "antes_sha1": "18b494dd3fa9", "texto": "Falha ao inicializar a placa de som."}
+{"id": "1678", "antes_sha1": "75aa3bcbabf0", "texto": "Memória física insuficiente para executar o jogo. Seu sistema precisa de pelo menos 256MB de RAM."}
+{"id": "1679", "antes_sha1": "2e0950c3630f", "texto": "Memória virtual insuficiente para executar o jogo. O total dos arquivos de paginação do sistema deve ser de pelo menos 384MB. Consulte o manual do seu sistema operacional."}
+{"id": "1683", "antes_sha1": "02dff02225a8", "texto": "Nenhum perfil existe! Crie um perfil antes de continuar."}
+{"id": "1684", "antes_sha1": "e03833337210", "texto": "Nenhum perfil selecionado! Selecione um perfil antes de continuar."}
+{"id": "1685", "antes_sha1": "13152c8adf20", "texto": "Perfis de Jogador"}
+{"id": "1690", "antes_sha1": "b7ee98008378", "texto": "Imponha a vontade do Imperador"}
+{"id": "1691", "antes_sha1": "e2d392d81b08", "texto": "Um verdadeiro desafio para um guerreiro poderoso"}
+{"id": "1692", "antes_sha1": "b3bc6ba9b939", "texto": "Somente os de vontade mais forte podem prevalecer"}
+{"id": "1700", "antes_sha1": "bea90ef25fe9", "texto": "Entrar como Observador"}
+{"id": "1701", "antes_sha1": "451118e0f8f1", "texto": "Permite tentar entrar na partida selecionada como observador."}
+{"id": "1702", "antes_sha1": "2debd8cf2956", "texto": "Não foi possível entrar nesta partida como observador: o anfitrião não criou vagas de observador ou todas estão ocupadas."}
+{"id": "1703", "antes_sha1": "ab7e64c97fc5", "texto": "Observador"}
+{"id": "1704", "antes_sha1": "25f47fa37f36", "texto": "Vaga de Observador"}
+{"id": "1705", "antes_sha1": "636daffff80e", "texto": "Número de observadores na partida"}
+{"id": "1706", "antes_sha1": "d0f669273208", "texto": "Sua placa de vídeo não é suportada. Para executar Dawn of War, é necessária uma placa de vídeo com Transform & Lighting por hardware."}
+{"id": "1750", "antes_sha1": "a62f423adc16", "texto": "Jogo Pausado"}
+{"id": "1751", "antes_sha1": "2ab09368150c", "texto": "Você foi derrotado."}
+{"id": "1752", "antes_sha1": "c8e308704911", "texto": "Reprodução"}
+{"id": "1753", "antes_sha1": "96a3ce8bd389", "texto": "Reprodução encerrada."}
+{"id": "1754", "antes_sha1": "bf1b3023fa9a", "texto": "Erro Fatal do Scar - Execução Pausada"}
+{"id": "1755", "antes_sha1": "de0151fb4707", "texto": "Erro de sincronia detectado"}
+{"id": "1756", "antes_sha1": "51bc3203e7b4", "texto": "Erro de sincronia de dados detectado - Os dados do jogo não coincidem"}
+{"id": "1757", "antes_sha1": "55702a6ab1d9", "texto": "Erro Fatal da IA - Execução da IA Pausada"}
+{"id": "1758", "antes_sha1": "9f15f7f77a3e", "texto": "Expulso devido a atraso extremo"}
+{"id": "1760", "antes_sha1": "4e777e3b19d6", "texto": "%1PLAYERNAME% foi expulso da partida."}
+{"id": "1761", "antes_sha1": "d51c8672c110", "texto": "Você foi expulso da partida devido ao atraso."}
+{"id": "1762", "antes_sha1": "58634f30753a", "texto": "Atenção: o servidor detectou um erro de “Fora de Sincronia”"}
+{"id": "1763", "antes_sha1": "487d55113d8e", "texto": "Reinicie o jogo."}
+{"id": "1780", "antes_sha1": "d2c8059d0f80", "texto": "Sair do Jogo"}
+{"id": "1781", "antes_sha1": "5a63d08b50ad", "texto": "Deseja sair de Warhammer 40,000: Dawn of War e voltar ao Windows?"}
+{"id": "1785", "antes_sha1": "6f3abbe484ab", "texto": "Abandonar"}
+{"id": "1786", "antes_sha1": "0948ffca71fd", "texto": "Deseja abandonar este cenário?"}
+{"id": "1790", "antes_sha1": "b134bd555a2f", "texto": "Reiniciar"}
+{"id": "1791", "antes_sha1": "61e3ef2f6d64", "texto": "Deseja reiniciar este cenário?"}
+{"id": "1801", "antes_sha1": "49e0604e58bb", "texto": "[Sussurro de %1PLAYERNAME%]: %2CHATMESSAGE%"}
+{"id": "1802", "antes_sha1": "b6c6d5348b58", "texto": "[Mensagem aliada de %1PLAYERNAME%]: %2CHATMESSAGE%"}
+{"id": "1805", "antes_sha1": "146cfefb76e5", "texto": "Para todos:"}
+{"id": "1806", "antes_sha1": "0a14ddb8b840", "texto": "Para aliados:"}
+{"id": "1807", "antes_sha1": "b0c2464eacca", "texto": "[SISTEMA]: %1CHATMESSAGE%"}
+{"id": "1820", "antes_sha1": "19544cc4e51d", "texto": "Ocorreu um erro ao carregar o jogo."}
+{"id": "1821", "antes_sha1": "74f54b46259e", "texto": "A conexão de rede foi perdida."}
+{"id": "1822", "antes_sha1": "4e2ebd39ea4b", "texto": "A conexão com o serviço online foi encerrada. O carregamento pode ter demorado demais e feito o GameSpy desconectar; tente reduzir o detalhe das texturas. Também é possível que outra pessoa tenha usado sua chave do CD."}
+{"id": "1823", "antes_sha1": "00514eb9ee48", "texto": "Ocorreu um erro de sincronia durante o carregamento."}
+{"id": "1824", "antes_sha1": "900469825c25", "texto": "Falha ao carregar o jogo salvo.  O formato do arquivo não é suportado ou os dados estão corrompidos."}
+{"id": "1851", "antes_sha1": "c1f65ddb75ed", "texto": "Motor"}
+{"id": "1853", "antes_sha1": "5d42fcf8ccf7", "texto": "Motor DOW"}
+{"id": "1860", "antes_sha1": "b662862f915b", "texto": "Aguardando os outros jogadores..."}
+{"id": "1861", "antes_sha1": "79cd09aa107f", "texto": "Carregando, aguarde..."}
+{"id": "1900", "antes_sha1": "e0b9b442e040", "texto": "Aguardando %1LAGTIME% segundos"}
+{"id": "1901", "antes_sha1": "450b60d8e44f", "texto": "Votos: %1VOTESCURRENT%"}
+{"id": "1907", "antes_sha1": "7bebb786aa0c", "texto": "A condição de vitória '%1CONDITION%' é exclusiva; desmarque as demais condições de vitória!"}
+{"id": "1908", "antes_sha1": "3217f290369e", "texto": "Atenção:"}
+{"id": "1909", "antes_sha1": "98a5e115c36d", "texto": "Ocorreu um erro"}
+{"id": "1910", "antes_sha1": "7bd994b931a3", "texto": "Nenhuma condição de vitória foi definida!"}
+{"id": "1911", "antes_sha1": "41d04cdd6fb6", "texto": "Cenário inválido"}
+{"id": "1912", "antes_sha1": "c027f65e89e2", "texto": "o máximo de jogadores não pode ser 0"}
+{"id": "1913", "antes_sha1": "8b5a380f7ade", "texto": "O modo Todos contra Todos não pode ser usado com Equipes Automáticas"}
+{"id": "1914", "antes_sha1": "185607b0572a", "texto": "Equipes Automáticas não podem ter menos de 2 equipes"}
+{"id": "1915", "antes_sha1": "4331b0d65e5c", "texto": "Tipo de jogador inválido"}
+{"id": "1916", "antes_sha1": "388b3b1f4cee", "texto": "Partida fora da rede não deve ter jogadores remotos"}
+{"id": "1917", "antes_sha1": "a3c9a0fed4cc", "texto": "Um jogador não tem raça definida"}
+{"id": "1918", "antes_sha1": "730978bc0e05", "texto": "Um jogador não tem nome"}
+{"id": "1919", "antes_sha1": "fc6a660096f9", "texto": "Uma equipe tem jogadores demais"}
+{"id": "1920", "antes_sha1": "f75ed82a5cb7", "texto": "Nem todos os jogadores estão prontos"}
+{"id": "1921", "antes_sha1": "337b3f35ce11", "texto": "Não pode haver mais de 1 jogador local"}
+{"id": "1922", "antes_sha1": "42079559c127", "texto": "É necessário pelo menos 1 jogador local"}
+{"id": "1923", "antes_sha1": "3e18a5e6d150", "texto": "São necessários pelo menos 2 jogadores diferentes"}
+{"id": "1924", "antes_sha1": "9e574d6e4caf", "texto": "São necessárias pelo menos 2 equipes diferentes"}
+{"id": "1925", "antes_sha1": "48750254e4d4", "texto": "Nenhuma regra de jogo foi definida!"}
+{"id": "1926", "antes_sha1": "44a10aabe4d0", "texto": "Opção de jogo inválida encontrada"}
+{"id": "1927", "antes_sha1": "444b4f5e1cfd", "texto": "Raça inválida encontrada"}
+{"id": "1928", "antes_sha1": "d77c51dd606a", "texto": "Uma partida em rede precisa de pelo menos um jogador remoto"}
+{"id": "1929", "antes_sha1": "80ff9948b4b7", "texto": "Não pode haver vagas de jogador fechadas com equipes automáticas/aleatórias."}
+{"id": "1930", "antes_sha1": "8627240182ab", "texto": "Fim de Jogo"}
+{"id": "1931", "antes_sha1": "9609c82d07d6", "texto": "%1WIN_LOSE_MESSAGE% Deseja observar o mapa? Caso contrário, clique em “Não” para continuar."}
+{"id": "1932", "antes_sha1": "db8393a006cd", "texto": "Você foi desconectado da partida! Deseja observar o mapa? Caso contrário, clique em “Não” para continuar."}
+{"id": "1933", "antes_sha1": "7ce08d0a54ea", "texto": "A reprodução terminou! Deseja observar o mapa? Caso contrário, clique em “Não” para continuar."}
+{"id": "1934", "antes_sha1": "a51483036785", "texto": "Erro de sincronia detectado! Deseja observar o mapa? Caso contrário, clique em “Não” para continuar."}
+{"id": "1935", "antes_sha1": "6355617d795e", "texto": "Você foi morto! Deseja observar o mapa? Caso contrário, clique em “Não” para continuar."}
+{"id": "1936", "antes_sha1": "05be9ce05328", "texto": "Missão cumprida! Deseja seguir para a próxima missão? Caso contrário, clique em “Não” para voltar ao menu principal."}
+{"id": "1937", "antes_sha1": "3954267481eb", "texto": "Missão fracassada! Deseja reiniciar? Caso contrário, clique em “Não” para voltar ao menu principal."}
+{"id": "1938", "antes_sha1": "8840cd5035c2", "texto": "Você foi desconectado da partida por atraso extremo! Deseja observar o mapa? Caso contrário, clique em “Não” para continuar."}
+{"id": "1939", "antes_sha1": "b3f18337fa18", "texto": "Selecione pelo menos uma regra de jogo que tenha condição de vitória!"}
+{"id": "1950", "antes_sha1": "262304d0515c", "texto": "Falha ao Salvar o Jogo"}
+{"id": "1951", "antes_sha1": "e71c0bd0af9d", "texto": "Falha ao salvar a partida gravada.  Verifique se há espaço suficiente em disco."}
+{"id": "1952", "antes_sha1": "c3a68ec5738d", "texto": "Falha ao salvar o jogo.  Verifique se há espaço suficiente em disco."}
+{"id": "1970 ", "antes_sha1": "afb3651a69db", "texto": "Warhammer 40,000: Dawn of War © Copyright Games Workshop Limited 2016. Dawn of War, o logotipo de Dawn of War, GW, Games Workshop, Space Marine, 40K, Warhammer, Warhammer 40,000, 40,000, o logotipo da Águia Bicéfala ‘Aquila’ e todos os logotipos, ilustrações, imagens, nomes, criaturas, raças, veículos, locais, armas, personagens associados e suas semelhanças distintivas são ® ou TM e/ou © Games Workshop Limited, registrados de forma variável ao redor do mundo, e usados sob licença. Este produto foi desenvolvido pela Relic Entertainment e publicado pela SEGA. SEGA, o logotipo da SEGA, Relic Entertainment e o logotipo da Relic Entertainment são marcas registradas ou marcas comerciais da SEGA Holdings Co., Ltd ou de suas afiliadas. Todos os direitos reservados. Todas as outras marcas comerciais, logotipos e direitos autorais pertencem a seus respectivos proprietários."}
+{"id": "1971 ", "antes_sha1": "c494a6dbf549", "texto": "Warhammer 40,000: Dawn of War – Winter Assault © Copyright Games Workshop Limited 2016. Dawn of War, o logotipo de Dawn of War, GW, Games Workshop, Space Marine, 40K, Warhammer, Warhammer 40,000, 40,000, o logotipo da Águia Bicéfala ‘Aquila’ e todos os logotipos, ilustrações, imagens, nomes, criaturas, raças, veículos, locais, armas, personagens associados e suas semelhanças distintivas são ® ou TM e/ou © Games Workshop Limited, registrados de forma variável ao redor do mundo, e usados sob licença. Este produto foi desenvolvido pela Relic Entertainment e publicado pela SEGA. SEGA, o logotipo da SEGA, Relic Entertainment e o logotipo da Relic Entertainment são marcas registradas ou marcas comerciais da SEGA Holdings Co., Ltd ou de suas afiliadas. Todos os direitos reservados. Todas as outras marcas comerciais, logotipos e direitos autorais pertencem a seus respectivos proprietários."}
+{"id": "1972 ", "antes_sha1": "c494a6dbf549", "texto": "Warhammer 40,000: Dawn of War – Winter Assault © Copyright Games Workshop Limited 2016. Dawn of War, o logotipo de Dawn of War, GW, Games Workshop, Space Marine, 40K, Warhammer, Warhammer 40,000, 40,000, o logotipo da Águia Bicéfala ‘Aquila’ e todos os logotipos, ilustrações, imagens, nomes, criaturas, raças, veículos, locais, armas, personagens associados e suas semelhanças distintivas são ® ou TM e/ou © Games Workshop Limited, registrados de forma variável ao redor do mundo, e usados sob licença. Este produto foi desenvolvido pela Relic Entertainment e publicado pela SEGA. SEGA, o logotipo da SEGA, Relic Entertainment e o logotipo da Relic Entertainment são marcas registradas ou marcas comerciais da SEGA Holdings Co., Ltd ou de suas afiliadas. Todos os direitos reservados. Todas as outras marcas comerciais, logotipos e direitos autorais pertencem a seus respectivos proprietários."}
+{"id": "2501", "antes_sha1": "514158e803f2", "texto": "ACEITAR"}
+{"id": "2502", "antes_sha1": "1507c40f0432", "texto": "CANCELAR"}
+{"id": "2503", "antes_sha1": "af917d016348", "texto": "Restaurar Esquema"}
+{"id": "2504", "antes_sha1": "d1091bbb129e", "texto": "Excluir Esquema"}
+{"id": "2550", "antes_sha1": "bbf4a1f374ad", "texto": "Este não é um comando válido. Digite /help para mais informações."}
+{"id": "2551", "antes_sha1": "e166b7acfe36", "texto": "Comandos disponíveis:"}
+{"id": "2552", "antes_sha1": "c135a9b1ea4c", "texto": "Para quem você quer enviar a mensagem?"}
+{"id": "2553", "antes_sha1": "e31344e54442", "texto": "O que você quer dizer?"}
+{"id": "2554", "antes_sha1": "e31344e54442", "texto": "O que você quer dizer?"}
+{"id": "2555", "antes_sha1": "e31344e54442", "texto": "O que você quer dizer?"}
+{"id": "2556", "antes_sha1": "9b0dbcb1c837", "texto": "Comando não reconhecido. Digite /help para mais informações."}
+{"id": "2557", "antes_sha1": "b0b2e2339dc1", "texto": "/whisper USUÁRIO MENSAGEM"}
+{"id": "2558", "antes_sha1": "c22d78a2804b", "texto": "Envia uma MENSAGEM privada para USUÁRIO."}
+{"id": "2559", "antes_sha1": "4a724819e1b8", "texto": "/team MENSAGEM."}
+{"id": "2560", "antes_sha1": "e056762333b6", "texto": "Envia uma MENSAGEM privada para todos os jogadores da sua equipe."}
+{"id": "2561", "antes_sha1": "53721366ab5b", "texto": "/broadcast MENSAGEM."}
+{"id": "2562", "antes_sha1": "a1fc3a148cc5", "texto": "Envia uma MENSAGEM para todos os jogadores da sala em que você está."}
+{"id": "2563", "antes_sha1": "3d454476de99", "texto": "Digite /help COMANDO para obter informações sobre um comando específico."}
+{"id": "2601", "antes_sha1": "20a89915f18c", "texto": "Difícil"}
+{"id": "2602", "antes_sha1": "73b63648d495", "texto": "Insano"}
+{"id": "3000", "antes_sha1": "21bd0337ae79", "texto": "Multijogador"}
+{"id": "3002", "antes_sha1": "9cd1946c5829", "texto": "Escaramuça"}
+{"id": "3003", "antes_sha1": "6568312994bc", "texto": "Pintor de Exército"}
+{"id": "3004", "antes_sha1": "6bf5da9c080b", "texto": "Opções"}
+{"id": "3005", "antes_sha1": "1a2285d8881f", "texto": "Sair"}
+{"id": "3006", "antes_sha1": "69390e166570", "texto": "Campanha"}
+{"id": "3007", "antes_sha1": "b914603e77b1", "texto": "Jogar um Tutorial"}
+{"id": "3008", "antes_sha1": "fb32c90d64c5", "texto": "Nome do Perfil"}
+{"id": "3009", "antes_sha1": "97d82685ba3e", "texto": "QUEIME O HEREGE."}
+{"id": "3010", "antes_sha1": "38e65391822c", "texto": "O Imperador sabe, o Imperador está observando."}
+{"id": "3011", "antes_sha1": "40cfbb360780", "texto": "Escaramuça contra a CPU."}
+{"id": "3012", "antes_sha1": "2cc890a7a817", "texto": "Jogar uma partida Multijogador Online."}
+{"id": "3013", "antes_sha1": "81e1ca83ee4f", "texto": "Personalize seu exército Multijogador."}
+{"id": "3014", "antes_sha1": "47ada515891c", "texto": "Configurar Dawn of War."}
+{"id": "3015", "antes_sha1": "ee303e3b49fa", "texto": "Sair de Dawn of War."}
+{"id": "3021", "antes_sha1": "c7dcd2bc6a29", "texto": "Menu de Dawn of War"}
+{"id": "3022", "antes_sha1": "bfac50d6424b", "texto": "Créditos"}
+{"id": "3023", "antes_sha1": "85816366e034", "texto": "Clique para mudar o Perfil de Jogador atual"}
+{"id": "3024", "antes_sha1": "e80adb7b94b4", "texto": "MATE O MUTANTE."}
+{"id": "3025", "antes_sha1": "52dac888ebe1", "texto": "EXPURGUE O IMPURO."}
+{"id": "3026", "antes_sha1": "6bf2f91e431f", "texto": "Informações da Versão de Warhammer 40K"}
+{"id": "3027", "antes_sha1": "42836c4789a8", "texto": "Ver os créditos de Dawn of War."}
+{"id": "3028", "antes_sha1": "3edf90c10d84", "texto": "Jogar uma Campanha para um jogador."}
+{"id": "3029", "antes_sha1": "d955ccd98e42", "texto": "Gerenciador de Jogos"}
+{"id": "3030", "antes_sha1": "d310d182f0e7", "texto": "Trocar o Jogo ativo."}
+{"id": "3500", "antes_sha1": "70d1d692416b", "texto": "Voltar ao Menu Principal."}
+{"id": "3501", "antes_sha1": "f3a9e532f37c", "texto": "Jogar Missão"}
+{"id": "3502", "antes_sha1": "caa150ca7dd5", "texto": "Carregar Jogo Salvo"}
+{"id": "3503", "antes_sha1": "b50223dcb76d", "texto": "Trapaça"}
+{"id": "3504", "antes_sha1": "8efe0e1a4725", "texto": "Continuar a Campanha selecionada a partir do jogo salvo mais recente."}
+{"id": "3505", "antes_sha1": "c5bc2afbba69", "texto": "Escolha uma Dificuldade."}
+{"id": "3506", "antes_sha1": "30d316ee51c6", "texto": "A esperança é o começo da infelicidade."}
+{"id": "3507", "antes_sha1": "7eab67c719f5", "texto": "Escolha uma Campanha."}
+{"id": "3508", "antes_sha1": "191bc799d15a", "texto": "Escolha uma Missão para jogar."}
+{"id": "3509", "antes_sha1": "5e12ee125cce", "texto": "Iniciar a Missão selecionada."}
+{"id": "3510", "antes_sha1": "990ab3db42e7", "texto": "Carregar um Jogo Salvo."}
+{"id": "3511", "antes_sha1": "fd00b98b2856", "texto": "Iniciar a Campanha selecionada."}
+{"id": "3512", "antes_sha1": "4f0575fb399a", "texto": "Ah. Ah. Ah! Nada de trapaça!!"}
+{"id": "3513", "antes_sha1": "120c950ba74c", "texto": "Iniciar Campanha"}
+{"id": "3514", "antes_sha1": "7e9f1dcced8b", "texto": "Continuar Campanha"}
+{"id": "3515", "antes_sha1": "7945d3c8f7a0", "texto": "Dificuldade"}
+{"id": "3516", "antes_sha1": "b52b36b7269f", "texto": "Voltar"}
+{"id": "3517", "antes_sha1": "683e61c81d39", "texto": "ORDEM"}
+{"id": "3518", "antes_sha1": "83b8973fb5f5", "texto": "DESORDEM"}
+{"id": "3519", "antes_sha1": "7e9f1dcced8b", "texto": "Continuar Campanha"}
+{"id": "3520", "antes_sha1": "b50223dcb76d", "texto": "Trapaça"}
+{"id": "3521", "antes_sha1": "b50223dcb76d", "texto": "Trapaça"}
+{"id": "3522", "antes_sha1": "c3c4c4638aa4", "texto": "Escolher Missão"}
+{"id": "3523", "antes_sha1": "032253ef50be", "texto": "Escolha uma Missão disponível."}
+{"id": "3524", "antes_sha1": "990ab3db42e7", "texto": "Carregar um Jogo Salvo."}
+{"id": "3525", "antes_sha1": "caa150ca7dd5", "texto": "Carregar Jogo Salvo"}
+{"id": "3526", "antes_sha1": "ce010ec8c183", "texto": "Jogar a Campanha da Ordem."}
+{"id": "3527", "antes_sha1": "65d0c0a8314e", "texto": "Continuar a Campanha."}
+{"id": "3528", "antes_sha1": "7e9f1dcced8b", "texto": "Continuar Campanha"}
+{"id": "3529", "antes_sha1": "c3c4c4638aa4", "texto": "Escolher Missão"}
+{"id": "3530", "antes_sha1": "caa150ca7dd5", "texto": "Carregar Jogo Salvo"}
+{"id": "3531", "antes_sha1": "990ab3db42e7", "texto": "Carregar um Jogo Salvo."}
+{"id": "3532", "antes_sha1": "032253ef50be", "texto": "Escolha uma Missão disponível."}
+{"id": "3533", "antes_sha1": "7e9f1dcced8b", "texto": "Continuar Campanha"}
+{"id": "3534", "antes_sha1": "151a5c29001f", "texto": "Jogar a Campanha da Desordem."}
+{"id": "3535", "antes_sha1": "b50223dcb76d", "texto": "Trapaça"}
+{"id": "3536", "antes_sha1": "120c950ba74c", "texto": "Iniciar Campanha"}
+{"id": "3537", "antes_sha1": "fd00b98b2856", "texto": "Iniciar a Campanha selecionada."}
+{"id": "3538", "antes_sha1": "990ab3db42e7", "texto": "Carregar um Jogo Salvo."}
+{"id": "3539", "antes_sha1": "caa150ca7dd5", "texto": "Carregar Jogo Salvo"}
+{"id": "3540", "antes_sha1": "b52b36b7269f", "texto": "Voltar"}
+{"id": "3541", "antes_sha1": "f46eb6c76ab4", "texto": "Voltar à tela anterior."}
+{"id": "3542", "antes_sha1": "54e191452a09", "texto": "Ah, ah, ah! Nada de trapaça!"}
+{"id": "3543", "antes_sha1": "7eab67c719f5", "texto": "Escolha uma Campanha."}
+{"id": "3544", "antes_sha1": "d0cb245bcfc4", "texto": "Desordem"}
+{"id": "3545", "antes_sha1": "b50223dcb76d", "texto": "Trapaça"}
+{"id": "3546", "antes_sha1": "b52b36b7269f", "texto": "Voltar"}
+{"id": "3547", "antes_sha1": "b50223dcb76d", "texto": "Trapaça"}
+{"id": "3548", "antes_sha1": "41c89edf0e66", "texto": "Continuar a Campanha"}
+{"id": "3549", "antes_sha1": "b52b36b7269f", "texto": "Voltar"}
+{"id": "3550", "antes_sha1": "5e9e15e30245", "texto": "Voltar ao Menu Principal"}
+{"id": "3551", "antes_sha1": "5e9e15e30245", "texto": "Voltar ao Menu Principal"}
+{"id": "3552", "antes_sha1": "3d5ac4795475", "texto": "Iniciar a Campanha selecionada"}
+{"id": "3750", "antes_sha1": "da6c244f1da8", "texto": "Sair para o Windows."}
+{"id": "3751", "antes_sha1": "4f973bd6b148", "texto": "Voltar à tela anterior."}
+{"id": "3752", "antes_sha1": "6e6f169451b4", "texto": "A morte é serva dos justos."}
+{"id": "3755", "antes_sha1": "ac99b4cb8b29", "texto": "Tem certeza de que deseja sair?"}
+{"id": "3756", "antes_sha1": "c4d9d0b50f2c", "texto": "Aceitar!"}
+{"id": "3757", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "3758", "antes_sha1": "7c10a1f7727a", "texto": "COVARDES MORREM EM DESONRA"}
+{"id": "4001", "antes_sha1": "70f0f30690bd", "texto": "DIGITE A SENHA"}
+{"id": "4002", "antes_sha1": "9dbc838a2475", "texto": "Digite a senha abaixo."}
+{"id": "4003", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "4004", "antes_sha1": "be81ab98cb9c", "texto": "Senha:"}
+{"id": "4005", "antes_sha1": "3d06e055a4a7", "texto": "Digite a senha da partida."}
+{"id": "4006", "antes_sha1": "64c465290cf0", "texto": "Ir para a próxima tela."}
+{"id": "4007", "antes_sha1": "570d696771cd", "texto": "Voltar à tela anterior."}
+{"id": "4500", "antes_sha1": "4192ee491d46", "texto": "Mudar Mapa"}
+{"id": "4501", "antes_sha1": "365f992a0a10", "texto": "Iniciar Jogo"}
+{"id": "4502", "antes_sha1": "b52b36b7269f", "texto": "Voltar"}
+{"id": "4503", "antes_sha1": "c4d9d0b50f2c", "texto": "Aceitar!"}
+{"id": "4504", "antes_sha1": "b788d9ebbb2f", "texto": "Lista de Jogadores"}
+{"id": "4505", "antes_sha1": "20c7c5522fc2", "texto": "Pronto"}
+{"id": "4506", "antes_sha1": "5cf170812131", "texto": "Expulsar!"}
+{"id": "4508", "antes_sha1": "eb058a329db2", "texto": "O Observador."}
+{"id": "4509", "antes_sha1": "6568312994bc", "texto": "Pintor de Exército"}
+{"id": "4510", "antes_sha1": "a9712b8b6a47", "texto": "NomeDoJogador"}
+{"id": "4511", "antes_sha1": "86b246bf2bd1", "texto": "NomeDaRaça"}
+{"id": "4512", "antes_sha1": "e86d646b2960", "texto": "EsquemaDeCores"}
+{"id": "4513", "antes_sha1": "218887269ad5", "texto": "Equipe"}
+{"id": "4514", "antes_sha1": "2728670eb16d", "texto": "Máx. Jogadores:"}
+{"id": "4515", "antes_sha1": "796b360956ba", "texto": "Tamanho do Mapa:"}
+{"id": "4516", "antes_sha1": "1bba256a68cb", "texto": "máx. jog."}
+{"id": "4517", "antes_sha1": "89368e1d6801", "texto": "tamanho"}
+{"id": "4519", "antes_sha1": "eada484edbe3", "texto": "Nome do Mapa Aqui"}
+{"id": "4520", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "4521", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "4522", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "4523", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "4524", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "4525", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "4526", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "4527", "antes_sha1": "03f7b536e918", "texto": "(Rótulo do Modo de Equipes)"}
+{"id": "4528", "antes_sha1": "d95c7fcaaca9", "texto": "Regras de jogo"}
+{"id": "4529", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "4530", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "4531", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "4532", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "4533", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "4534", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "4535", "antes_sha1": "ede1ebbf4875", "texto": "Alterna o Modo de Equipes entre Equipes Definidas pelos Jogadores, Equipes Automáticas e Todos contra Todos."}
+{"id": "4536", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "4537", "antes_sha1": "7ce298bd6c51", "texto": "Opções de Jogo"}
+{"id": "4539", "antes_sha1": "9bc2575c3930", "texto": "Enviar"}
+{"id": "4540", "antes_sha1": "5ce6e6af7bd8", "texto": "Área de Chat"}
+{"id": "4541", "antes_sha1": "0fb78507777d", "texto": "Lista de Mapas"}
+{"id": "4543", "antes_sha1": "e89533c9274e", "texto": "Altere as opções de jogo e defina as condições de vitória exibidas acima."}
+{"id": "4544", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "4545", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "4546", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "4547", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "4548", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "4549", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "4550", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "4551", "antes_sha1": "491277b7b121", "texto": "OPÇÕES DE JOGO"}
+{"id": "4552", "antes_sha1": "bbfa773e5a63", "texto": "Fechar"}
+{"id": "4553", "antes_sha1": "44c57abd888a", "texto": "Redefinir"}
+{"id": "4554", "antes_sha1": "df705544fc0a", "texto": "nome da condição"}
+{"id": "4555", "antes_sha1": "d95c7fcaaca9", "texto": "Regras de jogo"}
+{"id": "4556", "antes_sha1": "b1df47681fc5", "texto": "PARTIDA EM LAN"}
+{"id": "4557", "antes_sha1": "66e633483bb1", "texto": "Digite sua mensagem de chat."}
+{"id": "4558", "antes_sha1": "ef51ed964143", "texto": "Criar/Entrar"}
+{"id": "4559", "antes_sha1": "f9dcd518fc37", "texto": "Voltar ao menu Criar/Entrar."}
+{"id": "4560", "antes_sha1": "441d319dd0a8", "texto": "Voltar ao menu de Entrar em Partida LAN."}
+{"id": "4561", "antes_sha1": "40212af3740f", "texto": "Mudar o mapa selecionado."}
+{"id": "4562", "antes_sha1": "a27a4f367160", "texto": "Aceitar o mapa selecionado."}
+{"id": "4563", "antes_sha1": "0375c4e3ecc9", "texto": "Iniciar a partida."}
+{"id": "4564", "antes_sha1": "b20f7480f0c6", "texto": "Enviar sua mensagem."}
+{"id": "4565", "antes_sha1": "302959756008", "texto": "Estas são as opções de jogo e condições de vitória definidas para esta partida."}
+{"id": "4566", "antes_sha1": "7ce298bd6c51", "texto": "Opções de Jogo"}
+{"id": "4567", "antes_sha1": "3d7cf9f722a7", "texto": "Fechar a janela e aceitar estas configurações."}
+{"id": "4568", "antes_sha1": "7693784bb815", "texto": "Restaurar os padrões das opções de jogo e condições de vitória."}
+{"id": "4569", "antes_sha1": "a70ef010e470", "texto": "Mudar o número da equipe."}
+{"id": "4570", "antes_sha1": "9b6e661c4713", "texto": "Mudar o tipo de jogador."}
+{"id": "4571", "antes_sha1": "4da15fab4998", "texto": "Mudar a raça que você vai usar."}
+{"id": "4572", "antes_sha1": "ca49d576fa2e", "texto": "Mudar a cor da sua equipe."}
+{"id": "4573", "antes_sha1": "4337291d0935", "texto": "Expulsar o jogador da partida."}
+{"id": "4574", "antes_sha1": "3f44196f3d3e", "texto": "Quando o botão exibe uma marca de seleção, este jogador está pronto para jogar."}
+{"id": "4575", "antes_sha1": "3ba83d693fd5", "texto": "Ir ao Pintor de Exército e personalizar as cores da sua equipe."}
+{"id": "4577", "antes_sha1": "1c55caae2d38", "texto": "Ativa/desativa as cores de equipe.  Se DESATIVADO, seu oponente receberá uma cor de equipe padrão, o que reduz o tempo de carregamento."}
+{"id": "4580", "antes_sha1": "cf2201c9800b", "texto": "Definir o número de equipes automáticas como dois."}
+{"id": "4581", "antes_sha1": "02d0adff3e66", "texto": "Definir o número de equipes automáticas como três."}
+{"id": "4582", "antes_sha1": "e83f2f8e06cf", "texto": "Definir o número de equipes automáticas como quatro."}
+{"id": "4583", "antes_sha1": "58d888c08aa5", "texto": "Aleatório"}
+{"id": "4591", "antes_sha1": "20c7c5522fc2", "texto": "Pronto"}
+{"id": "4592", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "4593", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "4594", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "5000", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "5001", "antes_sha1": "c4d9d0b50f2c", "texto": "Aceitar!"}
+{"id": "5002", "antes_sha1": "70f0f30690bd", "texto": "DIGITE A SENHA"}
+{"id": "5003", "antes_sha1": "5caa6dbda52f", "texto": "Nome da Partida:"}
+{"id": "5004", "antes_sha1": "be81ab98cb9c", "texto": "Senha:"}
+{"id": "5005", "antes_sha1": "31e6661f978c", "texto": "Digite o nome da partida."}
+{"id": "5006", "antes_sha1": "3f0793409b6c", "texto": "Digite uma senha."}
+{"id": "5007", "antes_sha1": "14a92b550504", "texto": "Aceitar este nome de partida e senha."}
+{"id": "5008", "antes_sha1": "4f973bd6b148", "texto": "Voltar à tela anterior."}
+{"id": "5250", "antes_sha1": "2e39ea65e2d1", "texto": "Clique em OK para aceitar."}
+{"id": "5251", "antes_sha1": "bb22b284a231", "texto": "Clique em Sim para aceitar."}
+{"id": "5252", "antes_sha1": "5874013e6fb2", "texto": "Clique em Não para ignorar."}
+{"id": "5253", "antes_sha1": "04d4542a9ae1", "texto": "Clique em Cancelar para voltar à tela anterior."}
+{"id": "5256", "antes_sha1": "bf654c3810ca", "texto": "TÍTULO"}
+{"id": "5257", "antes_sha1": "6f9b9af3cd6e", "texto": "mensagem"}
+{"id": "5258", "antes_sha1": "5397e0583f14", "texto": "Sim"}
+{"id": "5259", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "5260", "antes_sha1": "b0a98216a324", "texto": "OK"}
+{"id": "5261", "antes_sha1": "816c52fd2bdd", "texto": "Não"}
+{"id": "5500", "antes_sha1": "8285db5b425f", "texto": "Uma mente desconfiada é uma mente saudável."}
+{"id": "5501", "antes_sha1": "ef7556463a8c", "texto": "Nome do Jogador"}
+{"id": "5502", "antes_sha1": "b4bcb5088b69", "texto": "GUARDA"}
+{"id": "5503", "antes_sha1": "3174d87eba75", "texto": "IMPERIAL"}
+{"id": "5504", "antes_sha1": "b8ff98db93d4", "texto": "INFORMAÇÕES"}
+{"id": "5505", "antes_sha1": "0d5b7226680c", "texto": "Fechar a janela de estatísticas."}
+{"id": "5506", "antes_sha1": "9c22ae256bd6", "texto": "Nome do jogador."}
+{"id": "5507", "antes_sha1": "0925bee033aa", "texto": "Este é o tamanho do texto:"}
+{"id": "5514", "antes_sha1": "bbfa773e5a63", "texto": "Fechar"}
+{"id": "6250", "antes_sha1": "732ebaeeda49", "texto": "Digite seu apelido exclusivo e sua senha de Dawn of War para se conectar ao jogo online."}
+{"id": "6251", "antes_sha1": "0d520d538984", "texto": "Se ainda não registrou um apelido exclusivo para Dawn of War, clique em “Criar Perfil”."}
+{"id": "6252", "antes_sha1": "5d1aed0bacfa", "texto": "Observação: as senhas diferenciam maiúsculas de minúsculas."}
+{"id": "6253", "antes_sha1": "36ff7cb22507", "texto": "Leve a vontade do Imperador como sua tocha e, com ela, destrua as sombras."}
+{"id": "6254", "antes_sha1": "9d41a1bba321", "texto": "Login no GameSpy"}
+{"id": "6266", "antes_sha1": "28c76abb7fa2", "texto": "Entrar no GameSpy."}
+{"id": "6267", "antes_sha1": "921b6923523b", "texto": "Criar um novo perfil no GameSpy."}
+{"id": "6268", "antes_sha1": "811364cb9be1", "texto": "Voltar à tela anterior."}
+{"id": "6269", "antes_sha1": "2e09edea513a", "texto": "Digite um endereço de e-mail válido."}
+{"id": "6270", "antes_sha1": "91ddf59c3eb9", "texto": "Digite seu apelido no GameSpy."}
+{"id": "6271", "antes_sha1": "46affb94e0a5", "texto": "Digite sua senha."}
+{"id": "6272", "antes_sha1": "1fc8cbfb1ed4", "texto": "Clique aqui para lembrar suas informações de login."}
+{"id": "6273", "antes_sha1": "0b065dd31fe9", "texto": "ESTEJA PRONTO!"}
+{"id": "6274", "antes_sha1": "a87849651105", "texto": "ALISTE-SE JÁ"}
+{"id": "6275", "antes_sha1": "a08a0a8bd75c", "texto": "ADMINISTRAÇÃO IMPERIAL"}
+{"id": "6276", "antes_sha1": "84add5b29527", "texto": "E-mail"}
+{"id": "6277", "antes_sha1": "ce2bd99c4758", "texto": "Apelido"}
+{"id": "6278", "antes_sha1": "8be3c943b160", "texto": "Senha"}
+{"id": "6279", "antes_sha1": "26d78be4c8ce", "texto": "Lembrar Senha"}
+{"id": "6280", "antes_sha1": "dccc9c215687", "texto": "Criar Perfil"}
+{"id": "6281", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "6282", "antes_sha1": "4e5a2893bdcc", "texto": "Entrar"}
+{"id": "6500", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "6501", "antes_sha1": "1f9354a70caa", "texto": "Aguarde enquanto conectamos você à partida online."}
+{"id": "6502", "antes_sha1": "ad3645a3e5c2", "texto": "Cancelar a conexão com a partida online."}
+{"id": "6750", "antes_sha1": "7af08f84c8ae", "texto": "A vitória dispensa explicações; a derrota não admite nenhuma."}
+{"id": "6751", "antes_sha1": "d001ae665949", "texto": "Perfil GameSpy"}
+{"id": "6752", "antes_sha1": "0b065dd31fe9", "texto": "ESTEJA PRONTO!"}
+{"id": "6753", "antes_sha1": "a87849651105", "texto": "ALISTE-SE JÁ"}
+{"id": "6754", "antes_sha1": "a08a0a8bd75c", "texto": "ADMINISTRAÇÃO IMPERIAL"}
+{"id": "6755", "antes_sha1": "95ed01549f73", "texto": "PREENCHA AS INFORMAÇÕES A SEGUIR PARA CRIAR UM NOVO PERFIL GameSpy"}
+{"id": "6756", "antes_sha1": "4e5a2893bdcc", "texto": "Entrar"}
+{"id": "6760", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "6761", "antes_sha1": "d510ae63f2dc", "texto": "Criar Nova Conta"}
+{"id": "6762", "antes_sha1": "84add5b29527", "texto": "E-mail"}
+{"id": "6763", "antes_sha1": "ce2bd99c4758", "texto": "Apelido"}
+{"id": "6764", "antes_sha1": "8be3c943b160", "texto": "Senha"}
+{"id": "7000", "antes_sha1": "045a2519d739", "texto": "Auto-Partida: permite escolher suas configurações e encontra automaticamente outros jogadores para você entrar rapidamente em uma partida."}
+{"id": "7001", "antes_sha1": "40e711482125", "texto": "Auto-Partida Rápida: inicia uma Auto-Partida com suas configurações anteriores."}
+{"id": "7002", "antes_sha1": "314530cc511b", "texto": "Criar uma nova partida."}
+{"id": "7003", "antes_sha1": "af1eef531ffd", "texto": "Entrar numa partida."}
+{"id": "7004", "antes_sha1": "fda8f7282dc6", "texto": "Cancelar a busca por um oponente.  Pode levar alguns minutos para reunir jogadores suficientes para iniciar a partida."}
+{"id": "7005", "antes_sha1": "2f44bcd77e8a", "texto": "Escolha sua sala de chat."}
+{"id": "7006", "antes_sha1": "83ec8ad742fc", "texto": "Ordenar a lista de jogadores por nome."}
+{"id": "7007", "antes_sha1": "242f620df231", "texto": "Ordenar a lista de jogadores por pontuação."}
+{"id": "7008", "antes_sha1": "f83b6fe3aebf", "texto": "Sair"}
+{"id": "7009", "antes_sha1": "9bc2575c3930", "texto": "Enviar"}
+{"id": "7010", "antes_sha1": "ef7556463a8c", "texto": "Nome do Jogador"}
+{"id": "7011", "antes_sha1": "fc88d6c3f1f7", "texto": "Sair e voltar ao Menu Principal."}
+{"id": "7012", "antes_sha1": "31f3e1851262", "texto": "Enviar sua mensagem à sala."}
+{"id": "7013", "antes_sha1": "66e633483bb1", "texto": "Digite sua mensagem de chat."}
+{"id": "7014", "antes_sha1": "e8f6e4a0853e", "texto": "Notícias atuais sobre o jogo."}
+{"id": "7015", "antes_sha1": "d03cb4450ed5", "texto": "Fecha o jogo e abre o navegador na página de estatísticas."}
+{"id": "7016", "antes_sha1": "ddf35735b1af", "texto": "Ver informações da partida."}
+{"id": "7017", "antes_sha1": "37ad9d83e798", "texto": "Modo de chat."}
+{"id": "7018", "antes_sha1": "3944598e53ed", "texto": "Página de Estatísticas"}
+{"id": "7019", "antes_sha1": "7eabad8872e9", "texto": "Este é um texto de sussurro."}
+{"id": "7020", "antes_sha1": "aa53db7bd7f9", "texto": "Há 507 jogadores nesta sala de chat."}
+{"id": "7021", "antes_sha1": "8729f43ac787", "texto": "Este é um texto ignorado."}
+{"id": "7022", "antes_sha1": "8502e8bdb335", "texto": "Estilo de texto de chat normal."}
+{"id": "7023", "antes_sha1": "b93823bcee15", "texto": "Escolha uma Sala de Chat"}
+{"id": "7024", "antes_sha1": "5fa541307296", "texto": "Ordenar por Nome"}
+{"id": "7025", "antes_sha1": "5fe7f86f6ae9", "texto": "Ordenar por Patente"}
+{"id": "7027", "antes_sha1": "5ccdd734c201", "texto": "Entrar na Partida"}
+{"id": "7028", "antes_sha1": "20ef301f9bf7", "texto": "Criar Partida"}
+{"id": "7030", "antes_sha1": "f3715a090d73", "texto": "Alterna a exibição entre ícones de estrela e pontuação numérica."}
+{"id": "7031", "antes_sha1": "4611197a4389", "texto": "Auto-Partida"}
+{"id": "7033", "antes_sha1": "6bf60c6063db", "texto": "Alterna o modo de chat com este jogador entre Normal, Sussurro e Ignorar."}
+{"id": "7034", "antes_sha1": "0394701e6f43", "texto": "Ver as estatísticas deste jogador."}
+{"id": "7035", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "7037", "antes_sha1": "a0e0e31d1f79", "texto": "Jogadores na sala"}
+{"id": "7038", "antes_sha1": "c11d5e1d35fb", "texto": "Amigos"}
+{"id": "7039", "antes_sha1": "a0e0e31d1f79", "texto": "Jogadores na sala"}
+{"id": "7040", "antes_sha1": "c11d5e1d35fb", "texto": "Amigos"}
+{"id": "7041", "antes_sha1": "b63c2ffc444c", "texto": "Mostrar todos os amigos."}
+{"id": "7042", "antes_sha1": "db0279e3ebd9", "texto": "Mostrar todos os jogadores da sala."}
+{"id": "7043", "antes_sha1": "a70368d21d06", "texto": "Adicionar ou remover amigo."}
+{"id": "7044", "antes_sha1": "16ece23fa775", "texto": "Mostrar todos os jogadores da sala."}
+{"id": "7045", "antes_sha1": "e700a8363d5a", "texto": "Jogadores na Sala"}
+{"id": "7046", "antes_sha1": "c11d5e1d35fb", "texto": "Amigos"}
+{"id": "7047", "antes_sha1": "b63c2ffc444c", "texto": "Mostrar todos os amigos."}
+{"id": "7048", "antes_sha1": "288510704861", "texto": "Adicionar/remover amigo."}
+{"id": "7049", "antes_sha1": "22b4df258e39", "texto": "Adicionar amigo."}
+{"id": "7050", "antes_sha1": "e700a8363d5a", "texto": "Jogadores na Sala"}
+{"id": "7051", "antes_sha1": "16ece23fa775", "texto": "Mostrar todos os jogadores da sala."}
+{"id": "7052", "antes_sha1": "b63c2ffc444c", "texto": "Mostrar todos os amigos."}
+{"id": "7053", "antes_sha1": "c11d5e1d35fb", "texto": "Amigos"}
+{"id": "7054", "antes_sha1": "bb476a11040f", "texto": "Remover amigo."}
+{"id": "7250", "antes_sha1": "2e02623966f9", "texto": "Continuar"}
+{"id": "7500", "antes_sha1": "196cbdf6b317", "texto": "Partida Ranqueada"}
+{"id": "7501", "antes_sha1": "365f992a0a10", "texto": "Iniciar Jogo"}
+{"id": "7502", "antes_sha1": "3ba83d693fd5", "texto": "Ir ao Pintor de Exército e personalizar as cores da sua equipe."}
+{"id": "7503", "antes_sha1": "392feef07c53", "texto": "Jogadores"}
+{"id": "7504", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "7505", "antes_sha1": "ee3e8b5fafa3", "texto": "Equipe Formada"}
+{"id": "7506", "antes_sha1": "4611197a4389", "texto": "Auto-Partida"}
+{"id": "7507", "antes_sha1": "5c1e7f0a42aa", "texto": "OPÇÕES DE AUTO-PARTIDA"}
+{"id": "7508", "antes_sha1": "3c91958fe3d8", "texto": "Começar a buscar um oponente."}
+{"id": "7509", "antes_sha1": "811364cb9be1", "texto": "Voltar à tela anterior."}
+{"id": "7510", "antes_sha1": "bcd834f2f796", "texto": "Restaurar padrões da Auto-Partida."}
+{"id": "7511", "antes_sha1": "802aab7e437a", "texto": "Partida Ranqueada:  se marcada, as estatísticas desta partida serão registradas e sua pontuação será afetada."}
+{"id": "7512", "antes_sha1": "5d4fe9134368", "texto": "Nome da Equipe"}
+{"id": "7513", "antes_sha1": "1d47e52b7444", "texto": "Jogadores da Equipe"}
+{"id": "7514", "antes_sha1": "1b700adf6eca", "texto": "Carregar Equipe"}
+{"id": "7515", "antes_sha1": "8b8973510feb", "texto": "Criar Equipe"}
+{"id": "7516", "antes_sha1": "4611197a4389", "texto": "Auto-Partida"}
+{"id": "7517", "antes_sha1": "419cbcf9891f", "texto": "Configurar a Auto-Partida."}
+{"id": "7518", "antes_sha1": "ee3e8b5fafa3", "texto": "Equipe Formada"}
+{"id": "7519", "antes_sha1": "d17abacb3c31", "texto": "Configurar a Equipe Formada."}
+{"id": "7520", "antes_sha1": "8b8973510feb", "texto": "Criar Equipe"}
+{"id": "7521", "antes_sha1": "1b700adf6eca", "texto": "Carregar Equipe"}
+{"id": "7522", "antes_sha1": "6643dce8e4d3", "texto": "Raça"}
+{"id": "7523", "antes_sha1": "a72a6735efa2", "texto": "Criar nova equipe."}
+{"id": "7524", "antes_sha1": "e5ec64d8877e", "texto": "Carregar equipe salva."}
+{"id": "7525", "antes_sha1": "7b0ce9615d07", "texto": "EQUIPE FORMADA"}
+{"id": "7526", "antes_sha1": "887e7b1da5bc", "texto": "AUTO-PARTIDA"}
+{"id": "7527", "antes_sha1": "63864ddb6182", "texto": "Digite um Nome de Equipe."}
+{"id": "7528", "antes_sha1": "4d75637b324c", "texto": "Escolha o Número de Jogadores da Sua Equipe."}
+{"id": "7529", "antes_sha1": "ac29315b36e2", "texto": "Escolha o Número de Jogadores."}
+{"id": "7530", "antes_sha1": "2b81406fbd0a", "texto": "Escolha a Raça que Deseja Usar."}
+{"id": "7531", "antes_sha1": "4611197a4389", "texto": "Auto-Partida"}
+{"id": "7536", "antes_sha1": "44c57abd888a", "texto": "Redefinir"}
+{"id": "7537", "antes_sha1": "7740dc118d3c", "texto": "Configurar a Auto-Partida"}
+{"id": "8000", "antes_sha1": "7af08f84c8ae", "texto": "A vitória dispensa explicações; a derrota não admite nenhuma."}
+{"id": "8001", "antes_sha1": "eac2490ed013", "texto": "Preencha os campos para registrar uma nova conta."}
+{"id": "8002", "antes_sha1": "84add5b29527", "texto": "E-mail"}
+{"id": "8003", "antes_sha1": "4a2c4d71b92b", "texto": "Apelido exclusivo em Dawn of War"}
+{"id": "8004", "antes_sha1": "8be3c943b160", "texto": "Senha"}
+{"id": "8005", "antes_sha1": "11f434c15031", "texto": "Confirmar Senha"}
+{"id": "8006", "antes_sha1": "d001ae665949", "texto": "Perfil GameSpy"}
+{"id": "8007", "antes_sha1": "0b065dd31fe9", "texto": "ESTEJA PRONTO!"}
+{"id": "8008", "antes_sha1": "a87849651105", "texto": "ALISTE-SE JÁ"}
+{"id": "8009", "antes_sha1": "a08a0a8bd75c", "texto": "ADMINISTRAÇÃO IMPERIAL"}
+{"id": "8010", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "8011", "antes_sha1": "c4d9d0b50f2c", "texto": "Aceitar!"}
+{"id": "8012", "antes_sha1": "26d78be4c8ce", "texto": "Lembrar Senha"}
+{"id": "8013", "antes_sha1": "cc461af1fa87", "texto": "Criar este perfil."}
+{"id": "8014", "antes_sha1": "d0dc594ef7f5", "texto": "Voltar ao login online."}
+{"id": "8015", "antes_sha1": "2e09edea513a", "texto": "Digite um endereço de e-mail válido."}
+{"id": "8016", "antes_sha1": "803a390195b6", "texto": "Digite um apelido GameSpy exclusivo."}
+{"id": "8017", "antes_sha1": "bc79453aa578", "texto": "Digite uma senha."}
+{"id": "8018", "antes_sha1": "e9f4275c86f8", "texto": "Confirme sua senha."}
+{"id": "8019", "antes_sha1": "1fc8cbfb1ed4", "texto": "Clique aqui para lembrar suas informações de login."}
+{"id": "8020", "antes_sha1": "f84f540c354d", "texto": "Nome do perfil."}
+{"id": "8021", "antes_sha1": "a8a5ec03460e", "texto": "As contas de Dawn of War são criadas com o GameSpyID: você pode informar o e-mail e a senha de uma conta GameSpyID existente ou digitar novos dados para criar uma."}
+{"id": "8022", "antes_sha1": "3e505c618109", "texto": "Você também precisará escolher um apelido que ainda não esteja em uso."}
+{"id": "8500", "antes_sha1": "c4d9d0b50f2c", "texto": "Aceitar!"}
+{"id": "8501", "antes_sha1": "b52b36b7269f", "texto": "Voltar"}
+{"id": "8502", "antes_sha1": "c21ba927cc35", "texto": "OPÇÕES GRÁFICAS"}
+{"id": "8503", "antes_sha1": "b4e3efeba10e", "texto": "Som"}
+{"id": "8504", "antes_sha1": "fa345d6b559d", "texto": "Só existe o Imperador, e Ele é nosso escudo e protetor."}
+{"id": "8505", "antes_sha1": "eebfc375265c", "texto": "Cancelar as alterações e voltar ao Menu Principal."}
+{"id": "8506", "antes_sha1": "ab255c27aec8", "texto": "Gráficos"}
+{"id": "8507", "antes_sha1": "42f24abd3d25", "texto": "Alterar as Opções Gráficas"}
+{"id": "8508", "antes_sha1": "0c2b5201b024", "texto": "Alterar as Opções de Som"}
+{"id": "8509", "antes_sha1": "bee75ca77f75", "texto": "Controles"}
+{"id": "8510", "antes_sha1": "50c8152d101f", "texto": "OPÇÕES DE CONTROLE"}
+{"id": "8511", "antes_sha1": "97e1b20e5a55", "texto": "Alterar as Opções de Controle"}
+{"id": "8512", "antes_sha1": "92caa1f880eb", "texto": "Aceitar estas alterações (pode exigir reiniciar o jogo)."}
+{"id": "8521", "antes_sha1": "5057d8516cfd", "texto": "OPÇÕES DE SOM"}
+{"id": "8523", "antes_sha1": "57b79b27e2bc", "texto": "Música Ativada....................."}
+{"id": "8524", "antes_sha1": "0654a028e5ae", "texto": "NENHUM"}
+{"id": "8525", "antes_sha1": "d77d0b27955f", "texto": "ALTO"}
+{"id": "8526", "antes_sha1": "173115269396", "texto": "MÉDIO"}
+{"id": "8527", "antes_sha1": "d8b9679fad55", "texto": "BAIXO"}
+{"id": "8528", "antes_sha1": "d77d0b27955f", "texto": "ALTO"}
+{"id": "8529", "antes_sha1": "173115269396", "texto": "MÉDIO"}
+{"id": "8530", "antes_sha1": "d8b9679fad55", "texto": "BAIXO"}
+{"id": "8531", "antes_sha1": "ad50489054dd", "texto": "DESL."}
+{"id": "8532", "antes_sha1": "387d7a59dbaa", "texto": "LIG."}
+{"id": "9000", "antes_sha1": "8ac9e30820b5", "texto": "Nome do Esquadrão (Tipo)"}
+{"id": "9001", "antes_sha1": "453621350b60", "texto": "Equipe:"}
+{"id": "9006", "antes_sha1": "96af6d822b72", "texto": "Número da Build"}
+{"id": "9007", "antes_sha1": "79056c7ae5c3", "texto": "Comandante"}
+{"id": "9008", "antes_sha1": "ce3d49e4d8f5", "texto": "Histórico do Chat..."}
+{"id": "9010", "antes_sha1": "ef7556463a8c", "texto": "Nome do Jogador"}
+{"id": "9011", "antes_sha1": "bc20d1c6adc1", "texto": "Nome da Força"}
+{"id": "9012", "antes_sha1": "1b480158e1f3", "texto": "parar"}
+{"id": "9018", "antes_sha1": "21537f38d666", "texto": "Arsenal"}
+{"id": "9020", "antes_sha1": "379d6ce99a8a", "texto": "mover"}
+{"id": "9021", "antes_sha1": "13d58559f565", "texto": "Expansões Construídas"}
+{"id": "9022", "antes_sha1": "a6d81694b1fe", "texto": "atacar"}
+{"id": "9023", "antes_sha1": "48841cb6887a", "texto": "postura de combate"}
+{"id": "9024", "antes_sha1": "fbc259d1f78c", "texto": "capturar"}
+{"id": "9025", "antes_sha1": "9360820f01f2", "texto": "hab. esquadrão"}
+{"id": "9026", "antes_sha1": "2810807e9e3d", "texto": "atacar o solo"}
+{"id": "9027", "antes_sha1": "7cdc5de1d4ef", "texto": "postura c. a c."}
+{"id": "9028", "antes_sha1": "fc5fb1b2ec2a", "texto": "habilidade do líder"}
+{"id": "9029", "antes_sha1": "fc5fb1b2ec2a", "texto": "habilidade do líder"}
+{"id": "9030", "antes_sha1": "fc5fb1b2ec2a", "texto": "habilidade do líder"}
+{"id": "9031", "antes_sha1": "fc5fb1b2ec2a", "texto": "habilidade do líder"}
+{"id": "9032", "antes_sha1": "0390ead790f4", "texto": "Vitória da Equipe1: 3:00 -->"}
+{"id": "9034", "antes_sha1": "dfbad7700e38", "texto": "Não é possível construir aqui."}
+{"id": "9035", "antes_sha1": "8694afc6cb21", "texto": "Jogador1 vencerá em 10 segundos!"}
+{"id": "9036", "antes_sha1": "44601475a96e", "texto": "JOGO PAUSADO"}
+{"id": "9038", "antes_sha1": "2215524f05bc", "texto": "Atalho (CTRL+SHIFT+A)"}
+{"id": "9041", "antes_sha1": "5846955db6be", "texto": "Legenda"}
+{"id": "9042", "antes_sha1": "2215524f05bc", "texto": "Atalho (CTRL+SHIFT+A)"}
+{"id": "9043", "antes_sha1": "04d722606379", "texto": "Todos:"}
+{"id": "9050", "antes_sha1": "6d0fa9fecc90", "texto": "Nome do Jogador Oponente"}
+{"id": "9054", "antes_sha1": "2167df0e4cee", "texto": "Ocorreu um evento"}
+{"id": "9058", "antes_sha1": "04c6f1f4c5f5", "texto": "Unidades e Edifícios do Jogador"}
+{"id": "9059", "antes_sha1": "03000e5d5a47", "texto": "Minimapa"}
+{"id": "9060", "antes_sha1": "1aa6725caf53", "texto": "Unidades e Edifícios Aliados"}
+{"id": "9061", "antes_sha1": "7d5a07d95020", "texto": "Unidades e Edifícios Inimigos"}
+{"id": "9062", "antes_sha1": "405d5cc5111b", "texto": "Pontos Estratégicos"}
+{"id": "9063", "antes_sha1": "e6ca34203d4b", "texto": "Relíquias"}
+{"id": "9064", "antes_sha1": "75bb70558188", "texto": "Depósitos de Escória"}
+{"id": "9065", "antes_sha1": "7406ad16c979", "texto": "Locais Críticos"}
+{"id": "9070", "antes_sha1": "066812710296", "texto": "Reter Esquadrão"}
+{"id": "9072", "antes_sha1": "2215524f05bc", "texto": "Atalho (CTRL+SHIFT+A)"}
+{"id": "9075", "antes_sha1": "21537f38d666", "texto": "Arsenal"}
+{"id": "9076", "antes_sha1": "2215524f05bc", "texto": "Atalho (CTRL+SHIFT+A)"}
+{"id": "9078", "antes_sha1": "21537f38d666", "texto": "Arsenal"}
+{"id": "9080", "antes_sha1": "21537f38d666", "texto": "Arsenal"}
+{"id": "9081", "antes_sha1": "21537f38d666", "texto": "Arsenal"}
+{"id": "9082", "antes_sha1": "2215524f05bc", "texto": "Atalho (CTRL+SHIFT+A)"}
+{"id": "9088", "antes_sha1": "24ab018b53a3", "texto": "Custo:"}
+{"id": "9091", "antes_sha1": "21537f38d666", "texto": "Arsenal"}
+{"id": "9097", "antes_sha1": "24ab018b53a3", "texto": "Custo:"}
+{"id": "9099", "antes_sha1": "21537f38d666", "texto": "Arsenal"}
+{"id": "9108", "antes_sha1": "379d6ce99a8a", "texto": "mover"}
+{"id": "9109", "antes_sha1": "379d6ce99a8a", "texto": "mover"}
+{"id": "9110", "antes_sha1": "379d6ce99a8a", "texto": "mover"}
+{"id": "9111", "antes_sha1": "379d6ce99a8a", "texto": "mover"}
+{"id": "9112", "antes_sha1": "379d6ce99a8a", "texto": "mover"}
+{"id": "9113", "antes_sha1": "0390ead790f4", "texto": "Vitória da Equipe1: 3:00 -->"}
+{"id": "9115", "antes_sha1": "8694afc6cb21", "texto": "Jogador1 vencerá em 10 segundos!"}
+{"id": "9116", "antes_sha1": "8694afc6cb21", "texto": "Jogador1 vencerá em 10 segundos!"}
+{"id": "9117", "antes_sha1": "8694afc6cb21", "texto": "Jogador1 vencerá em 10 segundos!"}
+{"id": "9118", "antes_sha1": "2167df0e4cee", "texto": "Ocorreu um evento"}
+{"id": "9119", "antes_sha1": "2167df0e4cee", "texto": "Ocorreu um evento"}
+{"id": "9120", "antes_sha1": "2167df0e4cee", "texto": "Ocorreu um evento"}
+{"id": "9121", "antes_sha1": "2167df0e4cee", "texto": "Ocorreu um evento"}
+{"id": "9500", "antes_sha1": "04ac21419fbc", "texto": "Selecione um perfil existente."}
+{"id": "9501", "antes_sha1": "6e6f169451b4", "texto": "A morte é serva dos justos."}
+{"id": "9509", "antes_sha1": "6c8a6fb5182b", "texto": "Digite o nome do novo perfil."}
+{"id": "9510", "antes_sha1": "ec0efeddb35d", "texto": "Clique aqui para criar seu perfil."}
+{"id": "9511", "antes_sha1": "6f6aa1a68236", "texto": "Nome do perfil do jogador."}
+{"id": "9512", "antes_sha1": "b16d6f9468cf", "texto": "Aceitar o perfil selecionado."}
+{"id": "9513", "antes_sha1": "5eec166dd1c9", "texto": "Excluir o perfil selecionado."}
+{"id": "9514", "antes_sha1": "d92059d4e212", "texto": "Perfil de Jogador"}
+{"id": "9516", "antes_sha1": "6b062a445c9f", "texto": "REGISTRO"}
+{"id": "9517", "antes_sha1": "5f5cdfd63a66", "texto": "SERVIÇO"}
+{"id": "9518", "antes_sha1": "51fc78443018", "texto": "Nome do Novo Perfil"}
+{"id": "9519", "antes_sha1": "c0e7e8f73a8c", "texto": "Perfis Existentes"}
+{"id": "9520", "antes_sha1": "da93f9cd3adf", "texto": "O PERFIL DE JOGADOR É USADO PARA SALVAR DADOS DA SUA EXPERIÊNCIA NO MODO UM JOGADOR E NO MULTIJOGADOR."}
+{"id": "9521", "antes_sha1": "6e157c5da441", "texto": "Criar"}
+{"id": "9522", "antes_sha1": "c4d9d0b50f2c", "texto": "Aceitar!"}
+{"id": "9523", "antes_sha1": "f6fdbe48dc54", "texto": "Excluir"}
+{"id": "10000", "antes_sha1": "8b1078a327ce", "texto": "Estado da conexão RLink."}
+{"id": "10001", "antes_sha1": "0f7e75fcadd6", "texto": "Estado da conexão Steam."}
+{"id": "10002", "antes_sha1": "2cc890a7a817", "texto": "Jogar uma partida Multijogador Online."}
+{"id": "10003", "antes_sha1": "8f587e1b4894", "texto": "Entrar ou sair do RLink."}
+{"id": "10008", "antes_sha1": "70d1d692416b", "texto": "Voltar ao Menu Principal."}
+{"id": "10009", "antes_sha1": "66a7e1771da7", "texto": "Pensamento: A esperança é o começo da infelicidade."}
+{"id": "10010", "antes_sha1": "b52b36b7269f", "texto": "Voltar"}
+{"id": "10014", "antes_sha1": "de11ece3e870", "texto": "Entrar/Sair do RLink"}
+{"id": "10500", "antes_sha1": "7af08f84c8ae", "texto": "A vitória dispensa explicações; a derrota não admite nenhuma."}
+{"id": "10501", "antes_sha1": "e18ea45d9f06", "texto": "O apelido escolhido já está em uso em Dawn of War. Digite outro ou escolha uma das sugestões à direita."}
+{"id": "10503", "antes_sha1": "e0673cd3565e", "texto": "Apelido Exclusivo em Dawn of War"}
+{"id": "10507", "antes_sha1": "f09e8a1e45fc", "texto": "Apelido em Uso"}
+{"id": "10508", "antes_sha1": "0b065dd31fe9", "texto": "ESTEJA PRONTO!"}
+{"id": "10509", "antes_sha1": "a87849651105", "texto": "ALISTE-SE JÁ"}
+{"id": "10510", "antes_sha1": "a08a0a8bd75c", "texto": "ADMINISTRAÇÃO IMPERIAL"}
+{"id": "10511", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "10512", "antes_sha1": "c4d9d0b50f2c", "texto": "Aceitar!"}
+{"id": "10514", "antes_sha1": "c02d4bb4bf33", "texto": "Nomes sugeridos"}
+{"id": "10516", "antes_sha1": "803a390195b6", "texto": "Digite um apelido GameSpy exclusivo."}
+{"id": "10517", "antes_sha1": "f84f540c354d", "texto": "Nome do perfil."}
+{"id": "10518", "antes_sha1": "d0dc594ef7f5", "texto": "Voltar ao login online."}
+{"id": "10519", "antes_sha1": "cc461af1fa87", "texto": "Criar este perfil."}
+{"id": "10520", "antes_sha1": "6e157c5da441", "texto": "Criar"}
+{"id": "11000", "antes_sha1": "cad50a00e3e0", "texto": "SAIR PARA O WINDOWS"}
+{"id": "11001", "antes_sha1": "0bdfa0c57d09", "texto": "RETOMAR JOGO"}
+{"id": "11002", "antes_sha1": "213136985105", "texto": "SALVAR JOGO"}
+{"id": "11003", "antes_sha1": "2cb10497709d", "texto": "CARREGAR JOGO"}
+{"id": "11004", "antes_sha1": "69ed002a9f57", "texto": "REINICIAR"}
+{"id": "11005", "antes_sha1": "fa7093e8c81c", "texto": "Voltar ao jogo."}
+{"id": "11006", "antes_sha1": "39dd320e8c4e", "texto": "OPÇÕES"}
+{"id": "11007", "antes_sha1": "84ab00ded809", "texto": "ABANDONAR JOGO"}
+{"id": "11008", "antes_sha1": "82eac1a0a95e", "texto": "Salvar este jogo."}
+{"id": "11009", "antes_sha1": "ee5bf1d054d2", "texto": "Carregar um jogo salvo."}
+{"id": "11010", "antes_sha1": "f9ff416055b6", "texto": "Reiniciar este jogo."}
+{"id": "11011", "antes_sha1": "41dd765ff888", "texto": "Alterar as opções de jogo."}
+{"id": "11012", "antes_sha1": "0476f2cf54c8", "texto": "Abandonar este jogo e voltar ao menu inicial."}
+{"id": "11013", "antes_sha1": "2b303c6f6ab8", "texto": "Abandonar este jogo e sair para o Windows."}
+{"id": "11500", "antes_sha1": "a602eb1e2fff", "texto": "Aguarde. Carregando..."}
+{"id": "11502", "antes_sha1": "d8ec5254870d", "texto": "Texto legal provisório"}
+{"id": "12000", "antes_sha1": "b04ba49f8486", "texto": "Carregando..."}
+{"id": "12001", "antes_sha1": "768e0c1c6957", "texto": "Título"}
+{"id": "12002", "antes_sha1": "55f8ebc805e6", "texto": "Descrição"}
+{"id": "12003", "antes_sha1": "708d666ad69d", "texto": "Iniciar Missão"}
+{"id": "12004", "antes_sha1": "c7aa233cc1bc", "texto": "Descrição1"}
+{"id": "12005", "antes_sha1": "8052f66b6a83", "texto": "Descrição2"}
+{"id": "12006", "antes_sha1": "d202bd551145", "texto": "Descrição3"}
+{"id": "12500", "antes_sha1": "ec2de0adf749", "texto": "Atualizar a lista de partidas."}
+{"id": "12501", "antes_sha1": "314530cc511b", "texto": "Criar uma nova partida."}
+{"id": "12502", "antes_sha1": "b52b36b7269f", "texto": "Voltar"}
+{"id": "12503", "antes_sha1": "1df8865f7683", "texto": "Entrar na partida selecionada como observador."}
+{"id": "12504", "antes_sha1": "1b5b3badd010", "texto": "Lista de Partidas"}
+{"id": "12506", "antes_sha1": "ed63b2b5e6d2", "texto": "NumJogadores"}
+{"id": "12507", "antes_sha1": "dc70cf0c1380", "texto": "Partida trancada."}
+{"id": "12508", "antes_sha1": "2095f4c1fe1c", "texto": "Número de jogadores na partida."}
+{"id": "12509", "antes_sha1": "d5ae5ef41123", "texto": "Tempo de ping."}
+{"id": "12510", "antes_sha1": "5665b6a7a624", "texto": "NomeDaPartida"}
+{"id": "12511", "antes_sha1": "2f70f7c3b9ec", "texto": "NomeDoMapa"}
+{"id": "12512", "antes_sha1": "aab8b4ffbae9", "texto": "Mapa escolhido para a partida."}
+{"id": "12513", "antes_sha1": "c43dab744b47", "texto": "Nome da partida."}
+{"id": "12514", "antes_sha1": "2728670eb16d", "texto": "Máx. Jogadores:"}
+{"id": "12515", "antes_sha1": "796b360956ba", "texto": "Tamanho do Mapa:"}
+{"id": "12516", "antes_sha1": "08d2e98e6754", "texto": "N/D"}
+{"id": "12517", "antes_sha1": "08d2e98e6754", "texto": "N/D"}
+{"id": "12518", "antes_sha1": "51e5736e985d", "texto": "Descrição do mapa indisponível."}
+{"id": "12519", "antes_sha1": "503e549299d7", "texto": "Nome do Mapa"}
+{"id": "12520", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "12521", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "12522", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "12523", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "12524", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "12525", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "12526", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "12528", "antes_sha1": "d95c7fcaaca9", "texto": "Regras de jogo"}
+{"id": "12529", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "12530", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "12531", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "12532", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "12533", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "12534", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "12535", "antes_sha1": "d0560558326c", "texto": "Info da Versão"}
+{"id": "12536", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "12537", "antes_sha1": "8be6f2dbc888", "texto": "Nome da Partida"}
+{"id": "12539", "antes_sha1": "9bc2575c3930", "texto": "Enviar"}
+{"id": "12540", "antes_sha1": "5ce6e6af7bd8", "texto": "Área de Chat"}
+{"id": "12541", "antes_sha1": "5ccdd734c201", "texto": "Entrar na Partida"}
+{"id": "12543", "antes_sha1": "96ef10086817", "texto": "Entrar na partida selecionada."}
+{"id": "12544", "antes_sha1": "503e549299d7", "texto": "Nome do Mapa"}
+{"id": "12548", "antes_sha1": "392feef07c53", "texto": "Jogadores"}
+{"id": "12549", "antes_sha1": "0539eed86e31", "texto": "Ordenar por Nome da Partida."}
+{"id": "12550", "antes_sha1": "4293f0e99163", "texto": "Ordenar por Nome do Mapa."}
+{"id": "12551", "antes_sha1": "3ee7a180ebc6", "texto": "Ordenar por Tempo de Ping."}
+{"id": "12552", "antes_sha1": "75cc77686c50", "texto": "Ordenar por Número de Jogadores."}
+{"id": "12560", "antes_sha1": "18f3925023a3", "texto": "ENTRAR EM PARTIDA ONLINE"}
+{"id": "12561", "antes_sha1": "56e3badc4e6c", "texto": "Atualizar"}
+{"id": "12562", "antes_sha1": "20ef301f9bf7", "texto": "Criar Partida"}
+{"id": "12563", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "12564", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "13000", "antes_sha1": "b949abb42d05", "texto": "Nome do jogo selecionado."}
+{"id": "13001", "antes_sha1": "efc007a393f6", "texto": "Salvar"}
+{"id": "13002", "antes_sha1": "cc563b4d0663", "texto": "SALVAR PARTIDA GRAVADA"}
+{"id": "13003", "antes_sha1": "3ef385a2d973", "texto": "Selecione um arquivo salvo da lista disponível."}
+{"id": "13004", "antes_sha1": "ddcb77ff769e", "texto": "Carregar"}
+{"id": "13005", "antes_sha1": "f6fdbe48dc54", "texto": "Excluir"}
+{"id": "13006", "antes_sha1": "899742e74fe3", "texto": "Nome do Jogo..."}
+{"id": "13007", "antes_sha1": "00ebb0f97a37", "texto": "Introdução"}
+{"id": "13008", "antes_sha1": "00ebb0f97a37", "texto": "Introdução"}
+{"id": "13012", "antes_sha1": "86ab1b0feee2", "texto": "Partidas Gravadas"}
+{"id": "13013", "antes_sha1": "569a79fa684e", "texto": "Jogos Salvos"}
+{"id": "13014", "antes_sha1": "276bc2a41f56", "texto": "Digite o nome do jogo salvo/partida gravada ou escolha um da lista."}
+{"id": "13015", "antes_sha1": "811364cb9be1", "texto": "Voltar à tela anterior."}
+{"id": "13016", "antes_sha1": "54b6520e9596", "texto": "Mostrar jogos salvos."}
+{"id": "13017", "antes_sha1": "ff0c3425bf39", "texto": "Mostrar partidas gravadas."}
+{"id": "13018", "antes_sha1": "b87328c38ce1", "texto": "Salvar jogo."}
+{"id": "13019", "antes_sha1": "9adf1fe02273", "texto": "Carregar o jogo selecionado."}
+{"id": "13020", "antes_sha1": "791c7c7d7163", "texto": "Excluir o jogo selecionado."}
+{"id": "13021", "antes_sha1": "e4a41fbfe9a3", "texto": "CARREGAR PARTIDA GRAVADA"}
+{"id": "13022", "antes_sha1": "5bed87fddf21", "texto": "SALVAR JOGO DE UM JOGADOR"}
+{"id": "13023", "antes_sha1": "75b47af57e20", "texto": "CARREGAR JOGO DE UM JOGADOR"}
+{"id": "13024", "antes_sha1": "38cb399cc3a7", "texto": "SALVAR ESCARAMUÇA"}
+{"id": "13025", "antes_sha1": "99901fc2f99b", "texto": "CARREGAR ESCARAMUÇA"}
+{"id": "13026", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "13500", "antes_sha1": "bb54db510a92", "texto": "Aceitar"}
+{"id": "13501", "antes_sha1": "8cd5d3cb4550", "texto": "HOSPEDAGEM DIRETA"}
+{"id": "13502", "antes_sha1": "5caa6dbda52f", "texto": "Nome da Partida:"}
+{"id": "13503", "antes_sha1": "be81ab98cb9c", "texto": "Senha:"}
+{"id": "13504", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "13506", "antes_sha1": "4e3065f5fa47", "texto": "Endereço IP:"}
+{"id": "14000", "antes_sha1": "e0d73143de80", "texto": "Entrar"}
+{"id": "14001", "antes_sha1": "2c5ade666d75", "texto": "CONEXÃO DIRETA"}
+{"id": "14002", "antes_sha1": "11f51070cecf", "texto": "Endereço IP"}
+{"id": "14003", "antes_sha1": "e38c83c8d4c0", "texto": "Digite o endereço IP do computador anfitrião."}
+{"id": "14004", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "14005", "antes_sha1": "3d06e055a4a7", "texto": "Digite a senha da partida."}
+{"id": "14006", "antes_sha1": "52abac2edd75", "texto": "Tentar conectar ao computador anfitrião."}
+{"id": "14007", "antes_sha1": "811364cb9be1", "texto": "Voltar à tela anterior."}
+{"id": "14008", "antes_sha1": "8be3c943b160", "texto": "Senha"}
+{"id": "14500", "antes_sha1": "9bb304d231af", "texto": "Voltar ao Menu Multijogador."}
+{"id": "14501", "antes_sha1": "5ccdd734c201", "texto": "Entrar na Partida"}
+{"id": "14502", "antes_sha1": "b52b36b7269f", "texto": "Voltar"}
+{"id": "14503", "antes_sha1": "20ef301f9bf7", "texto": "Criar Partida"}
+{"id": "14504", "antes_sha1": "1b5b3badd010", "texto": "Lista de Partidas"}
+{"id": "14505", "antes_sha1": "5665b6a7a624", "texto": "NomeDaPartida"}
+{"id": "14506", "antes_sha1": "2f70f7c3b9ec", "texto": "NomeDoMapa"}
+{"id": "14507", "antes_sha1": "96ef10086817", "texto": "Entrar na partida selecionada."}
+{"id": "14508", "antes_sha1": "ed63b2b5e6d2", "texto": "NumJogadores"}
+{"id": "14509", "antes_sha1": "392feef07c53", "texto": "Jogadores"}
+{"id": "14511", "antes_sha1": "503e549299d7", "texto": "Nome do Mapa"}
+{"id": "14512", "antes_sha1": "8be6f2dbc888", "texto": "Nome da Partida"}
+{"id": "14513", "antes_sha1": "2728670eb16d", "texto": "Máx. Jogadores:"}
+{"id": "14514", "antes_sha1": "796b360956ba", "texto": "Tamanho do Mapa:"}
+{"id": "14515", "antes_sha1": "08d2e98e6754", "texto": "N/D"}
+{"id": "14516", "antes_sha1": "08d2e98e6754", "texto": "N/D"}
+{"id": "14517", "antes_sha1": "51e5736e985d", "texto": "Descrição do mapa indisponível."}
+{"id": "14518", "antes_sha1": "503e549299d7", "texto": "Nome do Mapa"}
+{"id": "14519", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "14520", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "14521", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "14522", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "14523", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "14524", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "14525", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "14526", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "14527", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "14528", "antes_sha1": "d95c7fcaaca9", "texto": "Regras de jogo"}
+{"id": "14529", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "14530", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "14531", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "14532", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "14533", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "14534", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "14535", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "14536", "antes_sha1": "d0560558326c", "texto": "Info da Versão"}
+{"id": "14538", "antes_sha1": "1df8865f7683", "texto": "Entrar na partida selecionada como observador."}
+{"id": "14542", "antes_sha1": "209f5de0c959", "texto": "ENTRAR EM PARTIDA LAN"}
+{"id": "15000", "antes_sha1": "ed467b2fb33b", "texto": "Convidar ou expulsar."}
+{"id": "15001", "antes_sha1": "365f992a0a10", "texto": "Iniciar Jogo"}
+{"id": "15002", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "15003", "antes_sha1": "c4006f8b798f", "texto": "Convidando"}
+{"id": "15004", "antes_sha1": "b788d9ebbb2f", "texto": "Lista de Jogadores"}
+{"id": "15005", "antes_sha1": "58d888c08aa5", "texto": "Aleatório"}
+{"id": "15006", "antes_sha1": "20c7c5522fc2", "texto": "Pronto"}
+{"id": "15007", "antes_sha1": "20c7c5522fc2", "texto": "Pronto"}
+{"id": "15008", "antes_sha1": "b1828ffc1ece", "texto": "Capture e mantenha mais da metade dos Locais Críticos deste mapa para vencer."}
+{"id": "15009", "antes_sha1": "6568312994bc", "texto": "Pintor de Exército"}
+{"id": "15010", "antes_sha1": "a9712b8b6a47", "texto": "NomeDoJogador"}
+{"id": "15011", "antes_sha1": "86b246bf2bd1", "texto": "NomeDaRaça"}
+{"id": "15012", "antes_sha1": "e86d646b2960", "texto": "EsquemaDeCores"}
+{"id": "15013", "antes_sha1": "e32c61b7cc28", "texto": "Parar busca"}
+{"id": "15014", "antes_sha1": "8e3b8f76a748", "texto": "Ir ao Pintor de Exército e personalizar a cor da sua equipe."}
+{"id": "15015", "antes_sha1": "2be2e805c97c", "texto": "Parar de buscar a outra equipe."}
+{"id": "15016", "antes_sha1": "b379c59d8c18", "texto": "Iniciar partida de equipe formada."}
+{"id": "15017", "antes_sha1": "1e9075a680ad", "texto": "Voltar à sala."}
+{"id": "15018", "antes_sha1": "be8aaa30c962", "texto": "Enviar sua mensagem de chat."}
+{"id": "15019", "antes_sha1": "be8aaa30c962", "texto": "Enviar sua mensagem de chat."}
+{"id": "15020", "antes_sha1": "e781750ff357", "texto": "Informações de estatísticas."}
+{"id": "15021", "antes_sha1": "3b13e5e5faf9", "texto": "Pronto para a partida."}
+{"id": "15022", "antes_sha1": "0e23818cf290", "texto": "Alternar cor de equipe."}
+{"id": "15023", "antes_sha1": "c0d264a36128", "texto": "Escolha a cor da sua equipe."}
+{"id": "15024", "antes_sha1": "818ef932f9d0", "texto": "Recursos iniciais"}
+{"id": "15025", "antes_sha1": "8e0effdfb6f4", "texto": "Permitir trapaças"}
+{"id": "15026", "antes_sha1": "e027ffbd5008", "texto": "Posição inicial"}
+{"id": "15027", "antes_sha1": "d277d6f2a5e8", "texto": "Velocidade do jogo"}
+{"id": "15028", "antes_sha1": "dcf8d3ebeeb8", "texto": "Travar equipes"}
+{"id": "15029", "antes_sha1": "2815ab6e45f3", "texto": "Partilha de recursos"}
+{"id": "15030", "antes_sha1": "a4b84a24e291", "texto": "Taxa de recursos"}
+{"id": "15031", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "15032", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "15033", "antes_sha1": "2dfa66079d9b", "texto": "Padrão"}
+{"id": "15034", "antes_sha1": "5397e0583f14", "texto": "Sim"}
+{"id": "15035", "antes_sha1": "5397e0583f14", "texto": "Sim"}
+{"id": "15037", "antes_sha1": "58d888c08aa5", "texto": "Aleatória"}
+{"id": "15038", "antes_sha1": "816c52fd2bdd", "texto": "Não"}
+{"id": "15039", "antes_sha1": "2dfa66079d9b", "texto": "Padrão"}
+{"id": "15040", "antes_sha1": "7ce298bd6c51", "texto": "Opções de Jogo"}
+{"id": "15041", "antes_sha1": "d95c7fcaaca9", "texto": "Regras de jogo"}
+{"id": "15042", "antes_sha1": "7ce298bd6c51", "texto": "Opções de Jogo"}
+{"id": "15043", "antes_sha1": "ceeecb3eb5d0", "texto": "Capture e mantenha mais de 66% dos Pontos Estratégicos para vencer."}
+{"id": "15044", "antes_sha1": "9bc2575c3930", "texto": "Enviar"}
+{"id": "15047", "antes_sha1": "9bc2575c3930", "texto": "Enviar"}
+{"id": "15048", "antes_sha1": "5ce6e6af7bd8", "texto": "Área de Chat"}
+{"id": "15049", "antes_sha1": "0fb78507777d", "texto": "Lista de Mapas"}
+{"id": "15050", "antes_sha1": "a3718ce9a2cd", "texto": "Aniquile todos os inimigos destruindo todos os Edifícios capazes de produzir unidades."}
+{"id": "15051", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "15052", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "15053", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "15054", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "15055", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "15056", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "15057", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "15058", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "15059", "antes_sha1": "491277b7b121", "texto": "OPÇÕES DE JOGO"}
+{"id": "15060", "antes_sha1": "bbfa773e5a63", "texto": "Fechar"}
+{"id": "15061", "antes_sha1": "44c57abd888a", "texto": "Redefinir"}
+{"id": "15062", "antes_sha1": "df705544fc0a", "texto": "nome da condição"}
+{"id": "15063", "antes_sha1": "d95c7fcaaca9", "texto": "Regras de jogo"}
+{"id": "15064", "antes_sha1": "9f6151a7367d", "texto": "CONFIGURAR EQUIPE FORMADA"}
+{"id": "15065", "antes_sha1": "518f1ea59377", "texto": "Escolha a raça que deseja usar."}
+{"id": "15066", "antes_sha1": "f2305253a91a", "texto": "Aniquilação"}
+{"id": "15067", "antes_sha1": "c2a1eaaa265b", "texto": "Área de Controle"}
+{"id": "15068", "antes_sha1": "fe9def5433ba", "texto": "Tomar e Manter"}
+{"id": "15069", "antes_sha1": "2efdf3b5f5b7", "texto": "Opções de jogo atuais."}
+{"id": "15070", "antes_sha1": "1ce6e3f149a2", "texto": "Condições de vitória atuais."}
+{"id": "15071", "antes_sha1": "e663160311df", "texto": "Alternar a origem do chat."}
+{"id": "15072", "antes_sha1": "eb058a329db2", "texto": "O Observador."}
+{"id": "15073", "antes_sha1": "5c90fe6db883", "texto": "Quantidade padrão de Recursos com que cada jogador começa."}
+{"id": "15074", "antes_sha1": "5c90fe6db883", "texto": "Quantidade padrão de Recursos com que cada jogador começa."}
+{"id": "15075", "antes_sha1": "df46303be2bc", "texto": "Impede que os jogadores troquem de equipe depois que a partida começar."}
+{"id": "15076", "antes_sha1": "df46303be2bc", "texto": "Impede que os jogadores troquem de equipe depois que a partida começar."}
+{"id": "15077", "antes_sha1": "6a2d1143f9d2", "texto": "Desativa as trapaças na partida."}
+{"id": "15078", "antes_sha1": "6a2d1143f9d2", "texto": "Desativa as trapaças na partida."}
+{"id": "15079", "antes_sha1": "7a29074e7c86", "texto": "Define uma Posição Inicial aleatória para cada jogador."}
+{"id": "15080", "antes_sha1": "7a29074e7c86", "texto": "Define uma Posição Inicial aleatória para cada jogador."}
+{"id": "15081", "antes_sha1": "bdd699da21b5", "texto": "Velocidade de Jogo Normal selecionada."}
+{"id": "15082", "antes_sha1": "bdd699da21b5", "texto": "Velocidade de Jogo Normal selecionada."}
+{"id": "15083", "antes_sha1": "164b630e7da3", "texto": "Partilha de Recursos entre equipes ativada."}
+{"id": "15084", "antes_sha1": "164b630e7da3", "texto": "Partilha de Recursos entre equipes ativada."}
+{"id": "15085", "antes_sha1": "556e08896882", "texto": "Taxa de Recursos Padrão selecionada."}
+{"id": "15086", "antes_sha1": "556e08896882", "texto": "Taxa de Recursos Padrão selecionada."}
+{"id": "15500", "antes_sha1": "8285db5b425f", "texto": "Uma mente desconfiada é uma mente saudável."}
+{"id": "15501", "antes_sha1": "c11d5e1d35fb", "texto": "Amigos"}
+{"id": "15502", "antes_sha1": "b4bcb5088b69", "texto": "GUARDA"}
+{"id": "15503", "antes_sha1": "3174d87eba75", "texto": "IMPERIAL"}
+{"id": "15504", "antes_sha1": "673b67dd6bb2", "texto": "CONVIDAR"}
+{"id": "15508", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "15509", "antes_sha1": "223635cc4826", "texto": "AMIGOS"}
+{"id": "15512", "antes_sha1": "45753439d810", "texto": "Convidar amigo(s) para sua equipe e fechar a janela de status."}
+{"id": "15513", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "15514", "antes_sha1": "3c33b7e03008", "texto": "Cancelar e fechar a janela de status."}
+{"id": "16000", "antes_sha1": "c4d9d0b50f2c", "texto": "Aceitar!"}
+{"id": "16001", "antes_sha1": "1430c1e2b75d", "texto": "CONEXÃO DIRETA"}
+{"id": "16002", "antes_sha1": "908da4081665", "texto": "Digite o endereço IP do jogador ao qual deseja se conectar."}
+{"id": "16003", "antes_sha1": "8be3c943b160", "texto": "Senha"}
+{"id": "16004", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "16005", "antes_sha1": "3d06e055a4a7", "texto": "Digite a senha da partida."}
+{"id": "16006", "antes_sha1": "11f51070cecf", "texto": "Endereço IP"}
+{"id": "16007", "antes_sha1": "fdaee4fd6687", "texto": "Conectar ao jogador."}
+{"id": "16008", "antes_sha1": "811364cb9be1", "texto": "Voltar à tela anterior."}
+{"id": "16506", "antes_sha1": "47f4bcdb56c4", "texto": "Clique em OK para excluir este exército."}
+{"id": "16507", "antes_sha1": "e6ffbb7aa852", "texto": "Voltar ao Pintor de Exército."}
+{"id": "16509", "antes_sha1": "ef72b616a789", "texto": "EXCLUIR EXÉRCITO"}
+{"id": "16510", "antes_sha1": "b49963995e0c", "texto": "Tem certeza de que deseja excluir seu Exército atual?"}
+{"id": "16511", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "17002", "antes_sha1": "22b2a96ee605", "texto": "EXÉRCITO SALVO"}
+{"id": "17006", "antes_sha1": "eb28cb88c410", "texto": "Clique em OK para salvar seu Exército."}
+{"id": "17500", "antes_sha1": "3eb4e74c93bb", "texto": "Estou de olho em você!"}
+{"id": "17501", "antes_sha1": "f912030c9f2a", "texto": "Texto do Título da Missão"}
+{"id": "18000", "antes_sha1": "e7596d597a5e", "texto": "Escolha uma raça."}
+{"id": "18001", "antes_sha1": "f315027dbeac", "texto": "Escolha um exército."}
+{"id": "18002", "antes_sha1": "1f3c147239be", "texto": "Escolha uma unidade para visualizar."}
+{"id": "18003", "antes_sha1": "c1dc6b57e7dc", "texto": "Clique aqui para mudar a cor Primária."}
+{"id": "18004", "antes_sha1": "c6478cfeae43", "texto": "Clique aqui para mudar a cor Secundária."}
+{"id": "18005", "antes_sha1": "a269cfbd6187", "texto": "Clique aqui para mudar a cor do Acabamento."}
+{"id": "18006", "antes_sha1": "4e35eedd469f", "texto": "Clique aqui para mudar a cor da Arma."}
+{"id": "18007", "antes_sha1": "e02ebe69cf3b", "texto": "Clique aqui para mudar a cor do Acabamento Secundário."}
+{"id": "18008", "antes_sha1": "976c3101896c", "texto": "Gerar cores aleatórias para sua unidade."}
+{"id": "18009", "antes_sha1": "fc0da57de281", "texto": "Escolha entre as amostras de cores de tinta Citadel predefinidas."}
+{"id": "18010", "antes_sha1": "8af8bfdc2f82", "texto": "Ajustar o valor de Azul da cor."}
+{"id": "18011", "antes_sha1": "68f5c92ead02", "texto": "Ajustar o valor de Verde da cor."}
+{"id": "18012", "antes_sha1": "dafbffc53f10", "texto": "Ajustar o valor de Vermelho da cor."}
+{"id": "18013", "antes_sha1": "3044de09c3b3", "texto": "Clique para mudar a cor."}
+{"id": "18014", "antes_sha1": "dda07a19c10b", "texto": "Clique para mudar o valor da cor."}
+{"id": "18015", "antes_sha1": "51e57f7b9ad6", "texto": "Girar para cima."}
+{"id": "18016", "antes_sha1": "56ae1ca4a09d", "texto": "Girar para baixo."}
+{"id": "18017", "antes_sha1": "795c8135415b", "texto": "Girar à esquerda."}
+{"id": "18018", "antes_sha1": "fc1ae63de877", "texto": "Girar à direita."}
+{"id": "18019", "antes_sha1": "e80af91ac7a4", "texto": "Insígnia anterior."}
+{"id": "18020", "antes_sha1": "5f226ba8a1b9", "texto": "Próxima insígnia."}
+{"id": "18021", "antes_sha1": "db32cdee0ed7", "texto": "Visualizar todas as insígnias."}
+{"id": "18022", "antes_sha1": "2643f527580b", "texto": "Estandarte anterior."}
+{"id": "18023", "antes_sha1": "785a540cadd5", "texto": "Próximo estandarte."}
+{"id": "18024", "antes_sha1": "a3dc6df905d8", "texto": "Visualizar todos os estandartes."}
+{"id": "18025", "antes_sha1": "e1797582d572", "texto": "Escolher Exército"}
+{"id": "18026", "antes_sha1": "a464c3437e12", "texto": "Aceitar a insígnia/estandarte selecionado."}
+{"id": "18027", "antes_sha1": "cb98dcda6666", "texto": "Clique para escolher esta insígnia/estandarte."}
+{"id": "18028", "antes_sha1": "cb98dcda6666", "texto": "Clique para escolher esta insígnia/estandarte."}
+{"id": "18029", "antes_sha1": "cb98dcda6666", "texto": "Clique para escolher esta insígnia/estandarte."}
+{"id": "18030", "antes_sha1": "b0662be5713e", "texto": "Marque esta caixa para aplicar as alterações à medida que forem feitas."}
+{"id": "18031", "antes_sha1": "17a58c539230", "texto": "Clique aqui para aplicar as alterações de cor."}
+{"id": "18032", "antes_sha1": "23e3df5cf10d", "texto": "Excluir este esquema de pintura."}
+{"id": "18033", "antes_sha1": "cf74a0fe994e", "texto": "Criar um novo esquema de pintura."}
+{"id": "18034", "antes_sha1": "811364cb9be1", "texto": "Voltar à tela anterior."}
+{"id": "18035", "antes_sha1": "8411bebccc89", "texto": "Salvar este esquema de pintura."}
+{"id": "18037", "antes_sha1": "78806fd4100d", "texto": "Aumentar o valor de vermelho da cor."}
+{"id": "18038", "antes_sha1": "dd78b26735ea", "texto": "Reduzir o valor de vermelho da cor."}
+{"id": "18039", "antes_sha1": "184eb1d78141", "texto": "Aumentar o valor de verde da cor."}
+{"id": "18040", "antes_sha1": "39c01fa670ce", "texto": "Aumentar o valor de azul da cor."}
+{"id": "18041", "antes_sha1": "44275f98089a", "texto": "Reduzir o valor de azul da cor."}
+{"id": "18042", "antes_sha1": "4143b3d493a5", "texto": "Reduzir o valor de verde da cor."}
+{"id": "18049", "antes_sha1": "96ae3eda38c2", "texto": "Escolher Raça"}
+{"id": "18072", "antes_sha1": "c1895f33c116", "texto": "PINTOR DE EXÉRCITO"}
+{"id": "18073", "antes_sha1": "e4c671fd9100", "texto": "Nome do Exército"}
+{"id": "18074", "antes_sha1": "a70cd6e03183", "texto": "Escolha a Unidade"}
+{"id": "18075", "antes_sha1": "69fba63fd4d3", "texto": "ESTANDARTE"}
+{"id": "18076", "antes_sha1": "c36e123fb710", "texto": "INSÍGNIA"}
+{"id": "18077", "antes_sha1": "eb22640fb231", "texto": "VISUALIZAR"}
+{"id": "18078", "antes_sha1": "eb22640fb231", "texto": "VISUALIZAR"}
+{"id": "18079", "antes_sha1": "ed15de08f423", "texto": "PRIMÁRIA"}
+{"id": "18080", "antes_sha1": "3c1c6889a3ee", "texto": "SECUNDÁRIA"}
+{"id": "18081", "antes_sha1": "ba3e011804ea", "texto": "ACABAMENTO"}
+{"id": "18082", "antes_sha1": "e7f3b067b51a", "texto": "ARMA"}
+{"id": "18083", "antes_sha1": "e841087c0c38", "texto": "ACABAM. 2"}
+{"id": "18093", "antes_sha1": "620db5d9320e", "texto": "ALEATÓRIO"}
+{"id": "18094", "antes_sha1": "19ce68bb41fd", "texto": "CORES PRONTAS"}
+{"id": "18097", "antes_sha1": "0ba701e09dba", "texto": "Salvar Esquema"}
+{"id": "18098", "antes_sha1": "b52b36b7269f", "texto": "Voltar"}
+{"id": "18099", "antes_sha1": "ff36a06e5565", "texto": "Novo Esquema"}
+{"id": "18100", "antes_sha1": "d1091bbb129e", "texto": "Excluir Esquema"}
+{"id": "18101", "antes_sha1": "4433ca1788c9", "texto": "APLICAR"}
+{"id": "18102", "antes_sha1": "d7c423821528", "texto": "Aplicar Auto."}
+{"id": "18500", "antes_sha1": "fdb6d91a8e9a", "texto": "Sala"}
+{"id": "18501", "antes_sha1": "20ef301f9bf7", "texto": "Criar Partida"}
+{"id": "18502", "antes_sha1": "5ccdd734c201", "texto": "Entrar na Partida"}
+{"id": "18503", "antes_sha1": "1b5b3badd010", "texto": "Lista de Partidas"}
+{"id": "18504", "antes_sha1": "2014747fa03d", "texto": "Nº jogadores"}
+{"id": "18505", "antes_sha1": "ca6fcaed995c", "texto": "Nome do mapa"}
+{"id": "18506", "antes_sha1": "e617db35482a", "texto": "Nome da partida"}
+{"id": "18507", "antes_sha1": "503e549299d7", "texto": "Nome do Mapa"}
+{"id": "18508", "antes_sha1": "4e71a26bb13d", "texto": "Cenário:"}
+{"id": "18509", "antes_sha1": "ec3189116936", "texto": "nome do cenário"}
+{"id": "18510", "antes_sha1": "00119f66eacf", "texto": "nome da opção"}
+{"id": "18511", "antes_sha1": "00119f66eacf", "texto": "nome da opção"}
+{"id": "18512", "antes_sha1": "00119f66eacf", "texto": "nome da opção"}
+{"id": "18513", "antes_sha1": "00119f66eacf", "texto": "nome da opção"}
+{"id": "18514", "antes_sha1": "00119f66eacf", "texto": "nome da opção"}
+{"id": "18515", "antes_sha1": "00119f66eacf", "texto": "nome da opção"}
+{"id": "18516", "antes_sha1": "00119f66eacf", "texto": "nome da opção"}
+{"id": "18517", "antes_sha1": "5ac118ca6d8a", "texto": "valor da opção"}
+{"id": "18518", "antes_sha1": "5ac118ca6d8a", "texto": "valor da opção"}
+{"id": "18519", "antes_sha1": "5ac118ca6d8a", "texto": "valor da opção"}
+{"id": "18520", "antes_sha1": "5ac118ca6d8a", "texto": "valor da opção"}
+{"id": "18521", "antes_sha1": "5ac118ca6d8a", "texto": "valor da opção"}
+{"id": "18522", "antes_sha1": "5ac118ca6d8a", "texto": "valor da opção"}
+{"id": "18523", "antes_sha1": "5ac118ca6d8a", "texto": "valor da opção"}
+{"id": "18524", "antes_sha1": "d95c7fcaaca9", "texto": "Regras de jogo"}
+{"id": "18525", "antes_sha1": "b2698a0fd797", "texto": "Info da versão"}
+{"id": "18526", "antes_sha1": "b8407e25a319", "texto": "Dica"}
+{"id": "18527", "antes_sha1": "18f3925023a3", "texto": "ENTRAR EM PARTIDA ONLINE"}
+{"id": "18529", "antes_sha1": "d5e14b063514", "texto": "Alternar"}
+{"id": "18530", "antes_sha1": "8be6f2dbc888", "texto": "Nome da Partida"}
+{"id": "18531", "antes_sha1": "503e549299d7", "texto": "Nome do Mapa"}
+{"id": "18533", "antes_sha1": "392feef07c53", "texto": "Jogadores"}
+{"id": "18534", "antes_sha1": "5ce6e6af7bd8", "texto": "Área de Chat"}
+{"id": "18535", "antes_sha1": "56e3badc4e6c", "texto": "Atualizar"}
+{"id": "19001", "antes_sha1": "70dc15e0a3d6", "texto": "NOVO EXÉRCITO"}
+{"id": "19002", "antes_sha1": "9cc6cf1be3df", "texto": "Digite abaixo o nome do seu novo Exército."}
+{"id": "19003", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "19004", "antes_sha1": "64352862f9a9", "texto": "Nome do Exército:"}
+{"id": "19005", "antes_sha1": "68022eff25da", "texto": "Digite o nome do seu Novo Exército."}
+{"id": "19006", "antes_sha1": "0550e9e222fb", "texto": "Clique em OK para aceitar este nome de Exército."}
+{"id": "19007", "antes_sha1": "e6ffbb7aa852", "texto": "Voltar ao Pintor de Exército."}
+{"id": "19500", "antes_sha1": "30d316ee51c6", "texto": "A esperança é o começo da infelicidade."}
+{"id": "19501", "antes_sha1": "92ef08325a48", "texto": "Ativar"}
+{"id": "19502", "antes_sha1": "b52b36b7269f", "texto": "Voltar"}
+{"id": "19503", "antes_sha1": "0680ca918790", "texto": "Escolha um Jogo para ativar."}
+{"id": "19504", "antes_sha1": "c7e475ae034b", "texto": "Ativar o Jogo selecionado."}
+{"id": "19505", "antes_sha1": "70d1d692416b", "texto": "Voltar ao Menu Principal."}
+{"id": "19506", "antes_sha1": "b52b36b7269f", "texto": "Voltar"}
+{"id": "19507", "antes_sha1": "70d1d692416b", "texto": "Voltar ao Menu Principal."}
+{"id": "20000", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "20001", "antes_sha1": "c4d9d0b50f2c", "texto": "Aceitar!"}
+{"id": "20002", "antes_sha1": "38e65391822c", "texto": "O Imperador sabe, o Imperador está observando."}
+{"id": "20003", "antes_sha1": "58c7a0a9ed5c", "texto": "As alterações não foram salvas e serão perdidas."}
+{"id": "20004", "antes_sha1": "410bf23a3f08", "texto": "Tem certeza?"}
+{"id": "20005", "antes_sha1": "fc29a4ba292f", "texto": "Aceitar esta alteração."}
+{"id": "20006", "antes_sha1": "e6ffbb7aa852", "texto": "Voltar ao Pintor de Exército."}
+{"id": "20501", "antes_sha1": "b153089b44b5", "texto": "Orks"}
+{"id": "20502", "antes_sha1": "c26ded7b1724", "texto": "Guarda Imperial"}
+{"id": "20507", "antes_sha1": "8598222918d3", "texto": "Selecionar"}
+{"id": "20508", "antes_sha1": "b52b36b7269f", "texto": "Voltar"}
+{"id": "20509", "antes_sha1": "9a976fc228b6", "texto": "Selecionado"}
+{"id": "20510", "antes_sha1": "6643dce8e4d3", "texto": "Raça"}
+{"id": "20607", "antes_sha1": "8d0dc6dda721", "texto": "Reforçar"}
+{"id": "20608", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "20611", "antes_sha1": "913ceb0baafc", "texto": "Requisição Planetária:"}
+{"id": "20612", "antes_sha1": "82c1ca0ee54e", "texto": "Edifício nº 0"}
+{"id": "20613", "antes_sha1": "546e25453a78", "texto": "Olá"}
+{"id": "20614", "antes_sha1": "82c1ca0ee54e", "texto": "Edifício nº 0"}
+{"id": "20615", "antes_sha1": "eace3a2f38c9", "texto": "Edifício nº 1"}
+{"id": "20616", "antes_sha1": "0dd21e2a5005", "texto": "Edifício nº 2"}
+{"id": "20617", "antes_sha1": "57aa9967f7da", "texto": "Edifício nº 3"}
+{"id": "20618", "antes_sha1": "b337a546b7c3", "texto": "Edifício nº 4"}
+{"id": "20619", "antes_sha1": "636c1c4aa81a", "texto": "Edifício nº 5"}
+{"id": "20750", "antes_sha1": "b52b36b7269f", "texto": "Voltar"}
+{"id": "20751", "antes_sha1": "90ccd6497400", "texto": "Histórico"}
+{"id": "21000", "antes_sha1": "e64e22b15092", "texto": "OBJETIVOS"}
+{"id": "21001", "antes_sha1": "0727f9a47a1f", "texto": "DESCRIÇÃO DO OBJETIVO"}
+{"id": "21002", "antes_sha1": "bbfa773e5a63", "texto": "Fechar"}
+{"id": "21003", "antes_sha1": "d570b765d583", "texto": "Clique aqui para fechar a Janela de Objetivos"}
+{"id": "21004", "antes_sha1": "ed15de08f423", "texto": "PRIMÁRIOS"}
+{"id": "21005", "antes_sha1": "3c1c6889a3ee", "texto": "SECUNDÁRIOS"}
+{"id": "21006", "antes_sha1": "e417d42ee1a4", "texto": "Objetivos que devem ser cumpridos"}
+{"id": "21007", "antes_sha1": "cc45f002f552", "texto": "Objetivos Opcionais"}
+{"id": "21008", "antes_sha1": "efcbb07eeb44", "texto": "INCOMPLETO"}
+{"id": "21009", "antes_sha1": "2c85a73cd12d", "texto": "CONCLUÍDO"}
+{"id": "21010", "antes_sha1": "8d33f3064fd0", "texto": "FRACASSADO"}
+{"id": "21500", "antes_sha1": "5f5c8a93e2d9", "texto": "F1 Confirmação"}
+{"id": "21501", "antes_sha1": "3afaeecfd6db", "texto": "F2 Alertas"}
+{"id": "21502", "antes_sha1": "3960ad5016b8", "texto": "F3 Combate"}
+{"id": "21503", "antes_sha1": "3c354a9cc57a", "texto": "F4 Pedido"}
+{"id": "21504", "antes_sha1": "6ce50401b411", "texto": "F5 Estratégia"}
+{"id": "21505", "antes_sha1": "bd8b4dfbf6d5", "texto": "F6 Avistado"}
+{"id": "22001", "antes_sha1": "89ec1d8ce0a6", "texto": "Não foi possível acessar a rede. O tempo de conexão esgotou."}
+{"id": "22002", "antes_sha1": "435ea75289a0", "texto": "O anfitrião não foi encontrado: ele pode ter saído ou pode haver problemas de conexão. Verifiquem se as conexões, firewalls e roteadores de ambos estão configurados corretamente."}
+{"id": "22003", "antes_sha1": "6d3f5c82ca9f", "texto": "A conexão foi recusada pelo anfitrião."}
+{"id": "22004", "antes_sha1": "b348724ab65c", "texto": "O endereço especificado é inválido."}
+{"id": "22005", "antes_sha1": "754a9a4bbbf2", "texto": "Você cancelou a operação."}
+{"id": "22006", "antes_sha1": "d912c5842711", "texto": "Falha ao conectar."}
+{"id": "22007", "antes_sha1": "4b30c3a8be4c", "texto": "Conectando."}
+{"id": "22008", "antes_sha1": "cadef1ce085b", "texto": "Aguarde, conectando à partida."}
+{"id": "22009", "antes_sha1": "29210b36f2d0", "texto": "Desconectando."}
+{"id": "22010", "antes_sha1": "64b7a7dd9c74", "texto": "Aguarde, desconectando da partida e entrando na sala."}
+{"id": "22011", "antes_sha1": "1d5f36f39387", "texto": "Entrando."}
+{"id": "22012", "antes_sha1": "2c908a9cd596", "texto": "Tentando entrar no sistema de salas online."}
+{"id": "22013", "antes_sha1": "b451bd721b49", "texto": "Criando a conta no sistema de salas online."}
+{"id": "22014", "antes_sha1": "f8fa2acae3a0", "texto": "Desconectado."}
+{"id": "22015", "antes_sha1": "f4eb5f99cfc9", "texto": "O sistema de salas online foi desconectado. Outra pessoa usou sua chave do CD."}
+{"id": "22016", "antes_sha1": "f518c7d87bfa", "texto": "Não foi possível entrar na conta com esses dados. O nome ou a senha não são válidos."}
+{"id": "22017", "antes_sha1": "53f3dddc0650", "texto": "A conta com esses dados expirou. Você precisará criar uma nova conta."}
+{"id": "22018", "antes_sha1": "ef1dc798687e", "texto": "Não foi possível criar uma conta com esse apelido. Provavelmente o nome já está em uso ou não segue o formato adequado."}
+{"id": "22019", "antes_sha1": "2a9a29f9233b", "texto": "Não foi possível criar uma conta com essa combinação de e-mail e senha. Se você já registrou uma conta com este e-mail, a senha está errada; caso contrário, outra pessoa usou este endereço de e-mail para registrar uma conta. Acesse www.GameSpyid.com para recuperar a senha, caso a tenha esquecido."}
+{"id": "22020", "antes_sha1": "e89764acda86", "texto": "Não foi possível criar a conta, pois esse apelido já está em uso. Tente outro apelido."}
+{"id": "22021", "antes_sha1": "3f272827ddbb", "texto": "Erro no sistema de autenticação do CD."}
+{"id": "22022", "antes_sha1": "3b78dbdea80f", "texto": "Falha na autenticação do CD."}
+{"id": "22023", "antes_sha1": "20af0b0dca3f", "texto": "Não foi possível conectar ao sistema de salas. Verifique sua conexão com a internet e, se houver, seu firewall e seu roteador."}
+{"id": "22024", "antes_sha1": "0d664e42006d", "texto": "O sistema de salas online foi desconectado. Outra pessoa entrou usando sua conta."}
+{"id": "22025", "antes_sha1": "e10168fbd900", "texto": "O sistema de salas online foi desconectado. Pode haver problemas de conexão entre você e os servidores da sala online; verifique sua conexão com a internet, firewall e roteador."}
+{"id": "22026", "antes_sha1": "be920ca4cb10", "texto": "O sistema de salas online foi desconectado. Você estava sobrecarregando o chat com mensagens."}
+{"id": "22027", "antes_sha1": "79f4ecddfebc", "texto": "O sistema de salas online foi desconectado. Você foi banido."}
+{"id": "22028", "antes_sha1": "4b7ed4061ee1", "texto": "O sistema de salas online foi desconectado. O tempo de login esgotou; pode haver problemas de conexão entre você e os servidores da sala online. Verifique sua conexão com a internet, firewall e roteador."}
+{"id": "22029", "antes_sha1": "c42a9a18e6f1", "texto": "O sistema de salas online foi desconectado. O tempo de ping esgotou; pode haver problemas de conexão entre você e os servidores da sala online. Verifique sua conexão com a internet, firewall e roteador."}
+{"id": "22030", "antes_sha1": "186cf085e219", "texto": "O sistema de salas online foi desconectado. Você foi banido por violar a política de uso aceitável."}
+{"id": "22031", "antes_sha1": "ea18cbf018bc", "texto": "O sistema de salas online foi desconectado. O sistema está sendo desligado."}
+{"id": "22032", "antes_sha1": "29c68c42d295", "texto": "A senha informada está incorreta."}
+{"id": "22033", "antes_sha1": "9673b1e9b1c5", "texto": "O apelido informado está incorreto."}
+{"id": "22034", "antes_sha1": "f7ed09d890d5", "texto": "Você foi desconectado da sala GameSpy porque outro usuário entrou com os dados da sua conta."}
+{"id": "22040", "antes_sha1": "f34b31c87c3b", "texto": "Você foi forçado a sair da partida."}
+{"id": "22041", "antes_sha1": "68857d3939bf", "texto": "Você saiu da partida."}
+{"id": "22042", "antes_sha1": "6c0b39874817", "texto": "A conexão com a partida foi perdida devido a problemas de rede."}
+{"id": "22043", "antes_sha1": "5a00848c20b6", "texto": "Você foi expulso da partida pelo anfitrião."}
+{"id": "22044", "antes_sha1": "8c98b58d7463", "texto": "Partida encerrada."}
+{"id": "22045", "antes_sha1": "c9164c78e656", "texto": "Não há vaga para um jogador"}
+{"id": "22046", "antes_sha1": "37cc31cf9a53", "texto": "Não há vaga para um observador"}
+{"id": "22047", "antes_sha1": "7ffcd55c6fce", "texto": "Há um jogo incompatível ativo"}
+{"id": "22050", "antes_sha1": "f8ef8f18e169", "texto": "Não foi possível mudar o mapa."}
+{"id": "22051", "antes_sha1": "5d2e5ef1286d", "texto": "Há jogadores demais na partida para o mapa escolhido."}
+{"id": "22060", "antes_sha1": "577728914f9d", "texto": "Iniciando a partida."}
+{"id": "22061", "antes_sha1": "0df5ce7a14c2", "texto": "Aguarde, transferindo insígnias."}
+{"id": "22101", "antes_sha1": "73b0466bcd5a", "texto": "Erro ao entrar na sala."}
+{"id": "22102", "antes_sha1": "5e653e6d5df1", "texto": "A sala está cheia."}
+{"id": "22103", "antes_sha1": "54ec4d1565c5", "texto": "A sala é apenas para convidados."}
+{"id": "22104", "antes_sha1": "99d7503fa9f0", "texto": "Você foi banido da sala."}
+{"id": "22105", "antes_sha1": "54a28438cd9f", "texto": "Senha incorreta (ou nenhuma) para uma sala protegida por senha."}
+{"id": "22106", "antes_sha1": "0e069d2c65c9", "texto": "Você já está na sala."}
+{"id": "22107", "antes_sha1": "0a998d850057", "texto": "Não foi possível entrar na sala. Tente desconectar e conectar novamente."}
+{"id": "22108", "antes_sha1": "0a998d850057", "texto": "Não foi possível entrar na sala. Tente desconectar e conectar novamente."}
+{"id": "22109", "antes_sha1": "490b46a79f5d", "texto": "Não é possível entrar em uma sala de preparação durante uma busca automática."}
+{"id": "22110", "antes_sha1": "891c7962a373", "texto": "Erro desconhecido. Tente desconectar e conectar novamente."}
+{"id": "22130", "antes_sha1": "89e944f8eb37", "texto": "Aguarde..."}
+{"id": "22131", "antes_sha1": "f5f81b9f5eef", "texto": "Verificando a versão mais recente."}
+{"id": "22132", "antes_sha1": "2a1805019cc6", "texto": "Erro..."}
+{"id": "22133", "antes_sha1": "dcbc059f03ed", "texto": "Não foi possível iniciar o programa de download do patch “%1DOWNLOADEXEPATH%”. Verifique se ele está presente ou baixe e execute “%2PATCHLOCATION%” manualmente."}
+{"id": "22134", "antes_sha1": "1f59dcf7bab5", "texto": "Novo patch encontrado..."}
+{"id": "22135", "antes_sha1": "76ae77d7d219", "texto": "Um novo patch foi encontrado em “%1PATCHLOCATION%”. Clique em OK para baixar e executar o patch ou em Cancelar se quiser baixá-lo manualmente."}
+{"id": "22150", "antes_sha1": "0c46cd0b28c0", "texto": "Erro no mapa..."}
+{"id": "22151", "antes_sha1": "345f9a4a60a5", "texto": "Você não tem o mapa correto para esta partida."}
+{"id": "22152", "antes_sha1": "df62d0db11cc", "texto": "Você tem a versão errada do mapa para esta partida."}
+{"id": "22160", "antes_sha1": "1e7fb8112697", "texto": "O anfitrião saiu"}
+{"id": "22161", "antes_sha1": "44cb00ed1534", "texto": "Você é o novo anfitrião. Escolha um mapa."}
+{"id": "22162", "antes_sha1": "6ab33041303b", "texto": "%1NEWHOSTNAME% é o novo anfitrião."}
+{"id": "22170", "antes_sha1": "410bf23a3f08", "texto": "Tem certeza?"}
+{"id": "22171", "antes_sha1": "c5b4f0f36b0f", "texto": "Deseja mesmo excluir este perfil?"}
+{"id": "22180", "antes_sha1": "3978e01f5f91", "texto": "Não foi possível criar a partida."}
+{"id": "22181", "antes_sha1": "297e40941a68", "texto": "Você precisa digitar um nome para a partida."}
+{"id": "22190", "antes_sha1": "fe0408df653d", "texto": "A partida está cheia."}
+{"id": "22191", "antes_sha1": "e8b16f86a909", "texto": "A senha está incorreta."}
+{"id": "22192", "antes_sha1": "0ee06dd0dc04", "texto": "Não foi possível conectar a todos os jogadores."}
+{"id": "22193", "antes_sha1": "a5d7a9b658b2", "texto": "Você tem uma versão diferente do jogo."}
+{"id": "22200", "antes_sha1": "159272baa92a", "texto": "Estatísticas enviadas. Aguarde alguns minutos para que sejam atualizadas…"}
+{"id": "22210", "antes_sha1": "9b8091085ae8", "texto": "Não foi possível validar o endereço de e-mail informado."}
+{"id": "22211", "antes_sha1": "28b8f370dd5f", "texto": "O apelido está vazio. Você deve digitar um apelido."}
+{"id": "22212", "antes_sha1": "a5836738467d", "texto": "Senha inválida. Tente uma senha diferente."}
+{"id": "22220", "antes_sha1": "f65a000b93f3", "texto": "Jogo on-line indisponível."}
+{"id": "22221", "antes_sha1": "1054817ebebe", "texto": "Pode ser um problema temporário devido a manutenção. Tente novamente mais tarde."}
+{"id": "22222", "antes_sha1": "9545eb59c8da", "texto": "Parece ser um problema permanente. Contate o suporte ao cliente para mais detalhes."}
+{"id": "22230", "antes_sha1": "4fc8025dcaae", "texto": "Relatar erro"}
+{"id": "22231", "antes_sha1": "eabe0d3ec243", "texto": "Clicar em OK fechará o jogo e abrirá o navegador na página de relatório de erros da GameSpy."}
+{"id": "22232", "antes_sha1": "3944598e53ed", "texto": "Página de estatísticas"}
+{"id": "22233", "antes_sha1": "ff830abf0fbd", "texto": "Isso fechará o jogo e abrirá o navegador na página de estatísticas."}
+{"id": "22240", "antes_sha1": "7f2f6a15cf8d", "texto": "Erro"}
+{"id": "22241", "antes_sha1": "9d0c379e7ef6", "texto": "Não é possível salvar durante as cenas da missão. Pressione Esc para pular a cena e tente salvar novamente."}
+{"id": "22250", "antes_sha1": "88f13f686551", "texto": "Não foi possível registrar a partida no sistema de salas on-line:"}
+{"id": "22251", "antes_sha1": "87175d8da8a4", "texto": "Erro no sistema de rede."}
+{"id": "22252", "antes_sha1": "2983391962b8", "texto": "Não foi possível usar o DNS para localizar o servidor de lista de partidas."}
+{"id": "22253", "antes_sha1": "b89915530c19", "texto": "Não foi possível conectar ao servidor de lista de partidas, provavelmente porque você está atrás de um roteador."}
+{"id": "22254", "antes_sha1": "c4f1da2cf67c", "texto": "Não foi possível comunicar com o servidor de lista de partidas. Ele pode estar fora do ar, ou seu firewall ou roteador pode estar bloqueando a comunicação UDP com o servidor."}
+{"id": "22265", "antes_sha1": "725843dcc096", "texto": "Erro ao entrar na partida."}
+{"id": "22266", "antes_sha1": "fbcd99a9cb35", "texto": "Impossível entrar: versão diferente"}
+{"id": "22267", "antes_sha1": "309ec6ac8bb2", "texto": "Impossível entrar: outro jogo ativo"}
+{"id": "22268", "antes_sha1": "c1ca0420c766", "texto": "Impossível entrar: versão do jogo diferente"}
+{"id": "22269", "antes_sha1": "434c471a7d8f", "texto": "Impossível entrar: modo incompatível"}
+{"id": "23002", "antes_sha1": "bd62aa7bd700", "texto": "Conversando agora em %1ROOMNAME%"}
+{"id": "23003", "antes_sha1": "78fee1435d74", "texto": "Ignorado"}
+{"id": "23005", "antes_sha1": "98f55db57c8e", "texto": "Ignorar"}
+{"id": "23006", "antes_sha1": "ffafc69b3233", "texto": "Não ignorar"}
+{"id": "23007", "antes_sha1": "c010a73e4748", "texto": "Sussurrar"}
+{"id": "23008", "antes_sha1": "9eb8ea477e91", "texto": "Remover sussurro"}
+{"id": "23009", "antes_sha1": "8036ecb79692", "texto": "Enviar ao grupo"}
+{"id": "23010", "antes_sha1": "150173c203d0", "texto": "Enviar a um jogador"}
+{"id": "23011", "antes_sha1": "32694c074a08", "texto": "Enviar a todos"}
+{"id": "23012", "antes_sha1": "8b4965cd8430", "texto": "Sussurrar ao grupo"}
+{"id": "23014", "antes_sha1": "14d3e6c8d411", "texto": "Busca de Auto-Partida cancelada"}
+{"id": "23015", "antes_sha1": "82aac5a68f3c", "texto": "DAWN OF WAR ON-LINE"}
+{"id": "23016", "antes_sha1": "78706d7231c1", "texto": "Buscando partida..."}
+{"id": "23020", "antes_sha1": "1e459bf742f9", "texto": "Há %1Players% jogadores nesta sala."}
+{"id": "23021", "antes_sha1": "0115de3dee8c", "texto": "Há %1Players% jogadores on-line."}
+{"id": "23022", "antes_sha1": "4ef4cef81083", "texto": "Há %1Games% partidas on-line sendo hospedadas."}
+{"id": "23023", "antes_sha1": "1561d92604cb", "texto": "Chat da partida"}
+{"id": "23024", "antes_sha1": "140870aabd40", "texto": "Chat global"}
+{"id": "23031", "antes_sha1": "f70d610beac5", "texto": "%1Players%/%2Total% jogadores na busca automática."}
+{"id": "23032", "antes_sha1": "bc7c77ba4e5b", "texto": "Você está hospedando uma partida."}
+{"id": "23033", "antes_sha1": "5a971938bf61", "texto": "Outro jogador está hospedando a partida."}
+{"id": "23034", "antes_sha1": "e23e20b10fd8", "texto": "Novos jogadores estão entrando na sua partida."}
+{"id": "23035", "antes_sha1": "f72053013be6", "texto": "Você está entrando em uma partida."}
+{"id": "23036", "antes_sha1": "c5800b232fe1", "texto": "A partida está começando."}
+{"id": "23037", "antes_sha1": "c90442cdb511", "texto": "Falha ao iniciar a partida. Reiniciando a busca automática."}
+{"id": "23040", "antes_sha1": "1bf18a8d38c1", "texto": "1x1"}
+{"id": "23041", "antes_sha1": "ee932ce01f51", "texto": "2x2"}
+{"id": "23042", "antes_sha1": "71a3dce16ead", "texto": "3x3"}
+{"id": "23043", "antes_sha1": "061cee67673d", "texto": "4x4"}
+{"id": "23045", "antes_sha1": "c9de264921fd", "texto": "Você foi impedido de conversar por %1PUNISHTIME% segundos por spam."}
+{"id": "23050", "antes_sha1": "cf9b77061f7b", "texto": "Aberto"}
+{"id": "23051", "antes_sha1": "88d86b7721d5", "texto": "Fechado"}
+{"id": "23052", "antes_sha1": "924645b3e345", "texto": "Computador"}
+{"id": "23053", "antes_sha1": "c20da34e4f98", "texto": "Aberto p/ observador"}
+{"id": "23060", "antes_sha1": "7dcf0495d5b7", "texto": "Equipes auto."}
+{"id": "23061", "antes_sha1": "529036f26cdb", "texto": "Todos contra todos."}
+{"id": "23062", "antes_sha1": "ba0e41882e51", "texto": "Equipes por jogador."}
+{"id": "23063", "antes_sha1": "5a4b14724269", "texto": "Equipes aleatórias."}
+{"id": "23070", "antes_sha1": "ab8ad1e75bef", "texto": "Mapa inválido"}
+{"id": "23099", "antes_sha1": "b66c4ae8009e", "texto": "%1WHISPERNAME% não está nesta sala. Seu sussurro não pôde ser enviado."}
+{"id": "23101", "antes_sha1": "0850896b6212", "texto": "%1FROMNAME% sussurrou - %2MESSAGETEXT%"}
+{"id": "23102", "antes_sha1": "798a1b7d319d", "texto": "você sussurrou - %1MESSAGETEXT%"}
+{"id": "23103", "antes_sha1": "410bf23a3f08", "texto": "Tem certeza?"}
+{"id": "23104", "antes_sha1": "e7f4a0751471", "texto": "Tem certeza? As alterações não salvas serão perdidas."}
+{"id": "23105", "antes_sha1": "80784ac6fb7e", "texto": "Personalização de unidades"}
+{"id": "23107", "antes_sha1": "f143232c91ac", "texto": "Equipe %1TEAMNUM%"}
+{"id": "23108", "antes_sha1": "58d888c08aa5", "texto": "Aleatório"}
+{"id": "23109", "antes_sha1": "7b53aaedd062", "texto": "Iniciando partida - %1SECONDS%"}
+{"id": "23110", "antes_sha1": "b356e875de8c", "texto": "Você vai renomear %1OLDFORCE% para %2NEWFORCE%. Continuar?"}
+{"id": "23111", "antes_sha1": "6ba2b868e9af", "texto": "Jogar um tutorial?"}
+{"id": "23112", "antes_sha1": "3cef1264382c", "texto": "Como esta é a primeira vez que você joga %1GAMETITLE%, recomendamos um tutorial rápido. Se preferir não jogá-lo agora, você poderá jogá-lo a qualquer momento selecionando Modo Tutorial no menu Escaramuça. Deseja jogar?"}
+{"id": "23113", "antes_sha1": "9c1c80358a44", "texto": "Tem certeza?"}
+{"id": "23114", "antes_sha1": "970749f7c09f", "texto": "Tem certeza de que deseja excluir o jogo salvo selecionado?"}
+{"id": "23115", "antes_sha1": "9c1c80358a44", "texto": "Tem certeza?"}
+{"id": "23116", "antes_sha1": "5c427fd68760", "texto": "Tem certeza de que deseja substituir o jogo selecionado?"}
+{"id": "23117", "antes_sha1": "d40887c19dc7", "texto": "Partida gravada"}
+{"id": "23118", "antes_sha1": "6bf5da9c080b", "texto": "Opções"}
+{"id": "23119", "antes_sha1": "f465b05e4bdd", "texto": "Tem certeza de que deseja descartar suas alterações?"}
+{"id": "23120", "antes_sha1": "893b5d09a25c", "texto": "Deseja aplicar suas alterações?"}
+{"id": "23121", "antes_sha1": "232ab4682582", "texto": "As novas configurações exigem que o jogo seja reiniciado. Deseja reiniciar agora?"}
+{"id": "23122", "antes_sha1": "b8e857d3bcf7", "texto": "Início da partida - Abortado!"}
+{"id": "23125", "antes_sha1": "31a501d4395a", "texto": "Partida abortada"}
+{"id": "23126", "antes_sha1": "0abc5bd2bde7", "texto": "Você vai excluir o esquema atual. Tem certeza?"}
+{"id": "23127", "antes_sha1": "5415133f125a", "texto": "Você vai restaurar este esquema padrão. Tem certeza?"}
+{"id": "23130", "antes_sha1": "376466506026", "texto": "Menu principal"}
+{"id": "23131", "antes_sha1": "2fd69d80c5ff", "texto": "Sala LAN"}
+{"id": "23132", "antes_sha1": "07d859395526", "texto": "Sala on-line"}
+{"id": "23133", "antes_sha1": "87a43b297006", "texto": "Ativar jogo"}
+{"id": "23134", "antes_sha1": "48b49dbc2a23", "texto": "Tem certeza de que deseja ativar: %1modname%?"}
+{"id": "23135", "antes_sha1": "7cf8475cdf91", "texto": "Erro de jogo"}
+{"id": "23136", "antes_sha1": "9a0ac30d31a6", "texto": "Falha ao ativar o jogo solicitado!"}
+{"id": "23137", "antes_sha1": "67706f871ec2", "texto": "Voltar ao menu principal"}
+{"id": "23138", "antes_sha1": "602cb5068dfc", "texto": "Voltar à sala LAN"}
+{"id": "23139", "antes_sha1": "a1bb6aff0bad", "texto": "Voltar à sala on-line"}
+{"id": "23150", "antes_sha1": "2ec6ef9f08e0", "texto": "Pontuação 1x1"}
+{"id": "23151", "antes_sha1": "52eda5c9fb11", "texto": "Raça favorita"}
+{"id": "23152", "antes_sha1": "4df8057b71a1", "texto": "Partidas jogadas"}
+{"id": "23153", "antes_sha1": "dd4918049117", "texto": "(%) Taxa de vitórias"}
+{"id": "23154", "antes_sha1": "83198042768a", "texto": "Maior sequência de vitórias"}
+{"id": "23155", "antes_sha1": "684b1a0df345", "texto": "Partidas desconectadas"}
+{"id": "23156", "antes_sha1": "ba5b552fab3e", "texto": "Duração média (min)"}
+{"id": "23159", "antes_sha1": "7fb0edceccef", "texto": "Partidas vencidas"}
+{"id": "23160", "antes_sha1": "463ab39a334a", "texto": "Pontuação 2x2"}
+{"id": "23161", "antes_sha1": "fb5aedc5ba6a", "texto": "Pontuação 3x3/4x4"}
+{"id": "23170", "antes_sha1": "9d8eec0309c8", "texto": "Equipe: %1TEAMNAME%"}
+{"id": "23171", "antes_sha1": "4784569b9d7b", "texto": "Raça: %1RACENAME%"}
+{"id": "23172", "antes_sha1": "f12285b10546", "texto": "Exército: %1ARMYNAME%"}
+{"id": "23173", "antes_sha1": "c7ea830a494d", "texto": "Equipe %1TEAMNAME%"}
+{"id": "23200", "antes_sha1": "378a1523c9e1", "texto": "O nome do exército não pode ficar vazio"}
+{"id": "23201", "antes_sha1": "e32a24e9f002", "texto": "Selecione uma raça"}
+{"id": "23202", "antes_sha1": "d5d18c303823", "texto": "Você deve selecionar uma raça diferente de Aleatório na lista de raças antes de ativar o Pintor de Exército!"}
+{"id": "23203", "antes_sha1": "85c2ea206ea3", "texto": "O exército já existe! Use um nome único para o seu exército."}
+{"id": "23230", "antes_sha1": "efc74f02cbb4", "texto": "Você adicionou um novo amigo"}
+{"id": "23231", "antes_sha1": "68fdbef3339a", "texto": "Você removeu um amigo"}
+{"id": "23232", "antes_sha1": "c985d4bd3d13", "texto": "Seu amigo %1Name% está on-line"}
+{"id": "23233", "antes_sha1": "42aa2f6c9e48", "texto": "Seu amigo %1Name% saiu"}
+{"id": "23234", "antes_sha1": "2dbc2fd2358e", "texto": "on-line"}
+{"id": "23235", "antes_sha1": "d1ffda5dc990", "texto": "off-line"}
+{"id": "23236", "antes_sha1": "ca93967b1ef8", "texto": "Falha ao adicionar amigo"}
+{"id": "23237", "antes_sha1": "7b48a6b597e9", "texto": "Falha ao remover amigo"}
+{"id": "23238", "antes_sha1": "0a83d3c9fad0", "texto": "Em partida"}
+{"id": "23239", "antes_sha1": "94dc2f871e0c", "texto": "O jogador já está na lista de amigos"}
+{"id": "23260", "antes_sha1": "7b511886cf53", "texto": "%1Name% convidou você para uma partida em equipe. Deseja entrar?"}
+{"id": "23261", "antes_sha1": "ec23470eb009", "texto": "Seu convite para uma partida em equipe foi cancelado."}
+{"id": "23262", "antes_sha1": "0dc80442661e", "texto": "Você foi expulso da partida em equipe."}
+{"id": "23263", "antes_sha1": "d4cbaf88946e", "texto": "%1Friend% não pode entrar na sua partida"}
+{"id": "23264", "antes_sha1": "5f17c2d4011f", "texto": "%1Friend% não pode entrar na sua partida: versão do jogo diferente"}
+{"id": "23265", "antes_sha1": "442eb036bb49", "texto": "%1Friend% não pode entrar na sua partida: jogo diferente"}
+{"id": "23266", "antes_sha1": "b513655de27a", "texto": "%1Friend% não está disponível para entrar na sua partida"}
+{"id": "23280", "antes_sha1": "ee3e8b5fafa3", "texto": "Equipe formada"}
+{"id": "23281", "antes_sha1": "20cc0cdf7087", "texto": "Buscando com equipe formada"}
+{"id": "24000", "antes_sha1": "73ae0cc221c6", "texto": "3ª Companhia dos Blood Ravens"}
+{"id": "24001", "antes_sha1": "bbfa773e5a63", "texto": "Fechar"}
+{"id": "24002", "antes_sha1": "a51a9ae55a04", "texto": "TRIBUTO DE RECURSOS"}
+{"id": "24003", "antes_sha1": "1d8c8ab4cd63", "texto": "ESCOLHA SUA ALIANÇA."}
+{"id": "24004", "antes_sha1": "1ee3d3ae7ada", "texto": "JOGADORES"}
+{"id": "24005", "antes_sha1": "1f62564d5146", "texto": "PEDIR"}
+{"id": "24006", "antes_sha1": "66f163318e4c", "texto": "ROMPER"}
+{"id": "24007", "antes_sha1": "f570b539e6a5", "texto": "REQUISIÇÃO"}
+{"id": "24008", "antes_sha1": "dd6144685ea5", "texto": "DIPLOMACIA"}
+{"id": "24009", "antes_sha1": "c2b6b521a777", "texto": "ENERGIA"}
+{"id": "24010", "antes_sha1": "81c409d44c37", "texto": "Aceitar o pedido do jogador para entrar na sua equipe"}
+{"id": "24011", "antes_sha1": "a5e208c45118", "texto": "Recusar o pedido do jogador para entrar na sua equipe"}
+{"id": "24012", "antes_sha1": "7f1d1da6e15f", "texto": "Abandonar sua equipe"}
+{"id": "24013", "antes_sha1": "c050d1221017", "texto": "Clique esquerdo para somar, clique direito para subtrair"}
+{"id": "24014", "antes_sha1": "c050d1221017", "texto": "Clique esquerdo para somar, clique direito para subtrair"}
+{"id": "24016", "antes_sha1": "0020ac1adda5", "texto": "Aliança pendente..."}
+{"id": "24017", "antes_sha1": "27a7d485d35c", "texto": "Enviar pedido para entrar na equipe deste jogador"}
+{"id": "24019", "antes_sha1": "9bc2575c3930", "texto": "Enviar"}
+{"id": "24020", "antes_sha1": "719ea396ad92", "texto": "Limpar"}
+{"id": "24500", "antes_sha1": "587eac1112fa", "texto": "VOLTAR"}
+{"id": "24502", "antes_sha1": "7196e7c29d20", "texto": "INICIAR"}
+{"id": "24503", "antes_sha1": "76dc6f988f14", "texto": "Título da tela de instruções"}
+{"id": "24504", "antes_sha1": "4e250b4fdee1", "texto": "REPETIR"}
+{"id": "24505", "antes_sha1": "39c49f1d2281", "texto": "Iniciar a missão."}
+{"id": "24506", "antes_sha1": "1c5d3a4485df", "texto": "Voltar ao menu da campanha."}
+{"id": "24507", "antes_sha1": "539eb41c6e2f", "texto": "Repetir os objetivos da missão."}
+{"id": "25211", "antes_sha1": "d75130fe3370", "texto": "Obter ajuda sobre os comandos e opções de chat disponíveis."}
+{"id": "25212", "antes_sha1": "d1b09415e836", "texto": "Digite uma nova mensagem aqui e pressione ENTER."}
+{"id": "25301", "antes_sha1": "fa7093e8c81c", "texto": "Voltar ao jogo."}
+{"id": "25315", "antes_sha1": "74984ab6aa2f", "texto": "Ajustar o volume da música."}
+{"id": "25316", "antes_sha1": "202ea35b684e", "texto": "Ajustar o volume das falas."}
+{"id": "25317", "antes_sha1": "c2b3463d5c2e", "texto": "Ajustar o volume dos efeitos sonoros."}
+{"id": "25319", "antes_sha1": "3fdf988191d2", "texto": "Definir a taxa de quadros preferida."}
+{"id": "25320", "antes_sha1": "cce606cf992e", "texto": "Ajustar as intensidades relativas dos canais vermelho, verde e azul."}
+{"id": "25321", "antes_sha1": "26fd83f40e02", "texto": "Definir o nível mínimo preferido de detalhe dos objetos."}
+{"id": "25322", "antes_sha1": "ce3844df9976", "texto": "Definir o nível preferido de detalhe do terreno."}
+{"id": "25323", "antes_sha1": "095ad3cc81bb", "texto": "Selecionar o nível preferido de detalhe das sombras."}
+{"id": "25324", "antes_sha1": "e74ad527078d", "texto": "Salvar as configurações e voltar ao jogo."}
+{"id": "25327", "antes_sha1": "c585c96cdfd1", "texto": "Velocidade do jogo."}
+{"id": "25328", "antes_sha1": "9a4155ce8259", "texto": "Rolagem do mouse."}
+{"id": "25329", "antes_sha1": "48e2542e466c", "texto": "Rolagem do teclado."}
+{"id": "25330", "antes_sha1": "4626b99c511b", "texto": "Ativar/desativar sons de construção."}
+{"id": "25331", "antes_sha1": "6ee2622fcddc", "texto": "Ativar/desativar avisos de eventos."}
+{"id": "25332", "antes_sha1": "55a3a37fdd30", "texto": "Ativar/desativar respostas das unidades."}
+{"id": "25333", "antes_sha1": "1b47db58e453", "texto": "Ativar/desativar confirmações das unidades."}
+{"id": "25334", "antes_sha1": "70f79ccff54d", "texto": "Inverter a inclinação da câmera."}
+{"id": "25335", "antes_sha1": "5b0ad1715a3e", "texto": "Define se o minimapa gira com a câmera ou fica fixo."}
+{"id": "25336", "antes_sha1": "cc78bb49cd07", "texto": "Define se o minimapa aplica zoom com a câmera ou fica fixo."}
+{"id": "25337", "antes_sha1": "c559bad1182a", "texto": "Define se o minimapa rola com a câmera ou fica fixo."}
+{"id": "25338", "antes_sha1": "12c577f7370f", "texto": "Ativar/desativar a rotação da câmera."}
+{"id": "25339", "antes_sha1": "55a1ecc8ff4b", "texto": "Ativar/desativar a inclinação da câmera."}
+{"id": "25340", "antes_sha1": "0b8d53c69cd0", "texto": "Selecione um grupo de atalhos para ver as teclas atribuídas. “?” indica grupo(s) com atalhos não atribuídos. Um ícone de cadeado indica que as teclas do grupo não podem ser alteradas."}
+{"id": "25341", "antes_sha1": "2e8f86671d31", "texto": "Teclas atribuídas ao grupo de atalhos selecionado. “?” indica atalho(s) não atribuído(s)."}
+{"id": "25342", "antes_sha1": "d056005b97d9", "texto": "Restaurar todas as teclas para o padrão."}
+{"id": "25343", "antes_sha1": "667024278c0c", "texto": "Atribuir um atalho ao item selecionado."}
+{"id": "25344", "antes_sha1": "97907ee9e229", "texto": "Restaurar a tecla selecionada para o padrão."}
+{"id": "25345", "antes_sha1": "25b955519b13", "texto": "Salvar as configurações atuais e voltar ao jogo."}
+{"id": "25346", "antes_sha1": "761721c6462d", "texto": "Inverter o movimento da câmera ao arrastar com o botão do meio."}
+{"id": "25500", "antes_sha1": "8285db5b425f", "texto": "Uma mente desconfiada é uma mente sadia."}
+{"id": "25501", "antes_sha1": "30fd050d12f8", "texto": "URL do patch"}
+{"id": "25502", "antes_sha1": "b4bcb5088b69", "texto": "GUARDA"}
+{"id": "25503", "antes_sha1": "3174d87eba75", "texto": "IMPERIAL"}
+{"id": "25504", "antes_sha1": "bc204c3e39ba", "texto": "PATCH DISPONÍVEL"}
+{"id": "25506", "antes_sha1": "c4d9d0b50f2c", "texto": "Aceitar!"}
+{"id": "25507", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "25508", "antes_sha1": "4f973bd6b148", "texto": "Voltar à tela anterior."}
+{"id": "25509", "antes_sha1": "11915b68d4e5", "texto": "Aceitar e baixar o patch selecionado."}
+{"id": "26000", "antes_sha1": "8285db5b425f", "texto": "Uma mente desconfiada é uma mente sadia."}
+{"id": "26001", "antes_sha1": "66f3ac752248", "texto": "Baixando..."}
+{"id": "26002", "antes_sha1": "b4bcb5088b69", "texto": "GUARDA"}
+{"id": "26003", "antes_sha1": "3174d87eba75", "texto": "IMPERIAL"}
+{"id": "26004", "antes_sha1": "c4519ac7ccbe", "texto": "Porcentagem"}
+{"id": "26005", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "26007", "antes_sha1": "9858b4880630", "texto": "Cancelar o download."}
+{"id": "26500", "antes_sha1": "816c52fd2bdd", "texto": "Não"}
+{"id": "26501", "antes_sha1": "ee33f3746755", "texto": "Sim!"}
+{"id": "26502", "antes_sha1": "38e65391822c", "texto": "O Imperador sabe, o Imperador está vigiando."}
+{"id": "26503", "antes_sha1": "73f1c9215c7d", "texto": "Tem certeza de que deseja sair desta partida?"}
+{"id": "26504", "antes_sha1": "76d6ea935c8e", "texto": "Sair da partida."}
+{"id": "26505", "antes_sha1": "fa7093e8c81c", "texto": "Voltar ao jogo."}
+{"id": "27004", "antes_sha1": "b64fe7fdbe98", "texto": "Ocultar esta janela."}
+{"id": "27005", "antes_sha1": "9d9cd35bf1dd", "texto": "Voltar ao jogo."}
+{"id": "27006", "antes_sha1": "816c52fd2bdd", "texto": "Não"}
+{"id": "27007", "antes_sha1": "34d8b60fe253", "texto": "Ocultar"}
+{"id": "27008", "antes_sha1": "38e65391822c", "texto": "O Imperador sabe, o Imperador está vigiando."}
+{"id": "27009", "antes_sha1": "a62f423adc16", "texto": "Jogo pausado"}
+{"id": "27500", "antes_sha1": "4192ee491d46", "texto": "Mudar mapa"}
+{"id": "27501", "antes_sha1": "365f992a0a10", "texto": "Iniciar partida"}
+{"id": "27502", "antes_sha1": "b52b36b7269f", "texto": "Voltar"}
+{"id": "27503", "antes_sha1": "c4d9d0b50f2c", "texto": "Aceitar!"}
+{"id": "27504", "antes_sha1": "b788d9ebbb2f", "texto": "Lista de jogadores"}
+{"id": "27505", "antes_sha1": "20c7c5522fc2", "texto": "Pronto"}
+{"id": "27509", "antes_sha1": "6568312994bc", "texto": "Pintor de Exército"}
+{"id": "27513", "antes_sha1": "218887269ad5", "texto": "Equipe"}
+{"id": "27514", "antes_sha1": "2728670eb16d", "texto": "Máx. jogadores:"}
+{"id": "27515", "antes_sha1": "796b360956ba", "texto": "Tamanho do mapa:"}
+{"id": "27516", "antes_sha1": "1bba256a68cb", "texto": "máx. jog."}
+{"id": "27517", "antes_sha1": "89368e1d6801", "texto": "tamanho"}
+{"id": "27519", "antes_sha1": "eada484edbe3", "texto": "Nome do mapa aqui"}
+{"id": "27520", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "27521", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "27522", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "27523", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "27524", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "27525", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "27526", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "27527", "antes_sha1": "03f7b536e918", "texto": "(Rótulo do modo de equipe)"}
+{"id": "27528", "antes_sha1": "d95c7fcaaca9", "texto": "Regras do jogo"}
+{"id": "27529", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "27530", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "27531", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "27532", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "27533", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "27534", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "27535", "antes_sha1": "ede1ebbf4875", "texto": "Alternar o modo de equipe entre Equipes Definidas pelos Jogadores, Equipes Automáticas e Todos contra Todos."}
+{"id": "27536", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "27537", "antes_sha1": "7ce298bd6c51", "texto": "Opções de jogo"}
+{"id": "27538", "antes_sha1": "ee5bf1d054d2", "texto": "Carregar um jogo salvo."}
+{"id": "27539", "antes_sha1": "4e78abb894a6", "texto": "Voltar ao menu principal."}
+{"id": "27540", "antes_sha1": "a27a4f367160", "texto": "Aceitar o mapa selecionado."}
+{"id": "27541", "antes_sha1": "8d6b77c82d5c", "texto": "Jogar a partida."}
+{"id": "27542", "antes_sha1": "cae2c669f430", "texto": "Escolher um novo mapa."}
+{"id": "27543", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "27544", "antes_sha1": "0fb78507777d", "texto": "Lista de mapas"}
+{"id": "27546", "antes_sha1": "cb8bc4b6b15d", "texto": "Alterar as opções de jogo e definir as condições de vitória."}
+{"id": "27547", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "27548", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "27549", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "27550", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "27551", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "27552", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "27553", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "27554", "antes_sha1": "491277b7b121", "texto": "OPÇÕES DE JOGO"}
+{"id": "27555", "antes_sha1": "bbfa773e5a63", "texto": "Fechar"}
+{"id": "27556", "antes_sha1": "44c57abd888a", "texto": "Restaurar"}
+{"id": "27557", "antes_sha1": "df705544fc0a", "texto": "nome da condição"}
+{"id": "27558", "antes_sha1": "d95c7fcaaca9", "texto": "Regras do jogo"}
+{"id": "27559", "antes_sha1": "cad879faf1c2", "texto": "CONFIGURAÇÃO DE ESCARAMUÇA"}
+{"id": "27560", "antes_sha1": "3ba83d693fd5", "texto": "Ir ao Pintor de Exército e personalizar as cores da sua equipe."}
+{"id": "27561", "antes_sha1": "802aa6576577", "texto": "Carregar jogo"}
+{"id": "27562", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "27563", "antes_sha1": "4dc6b147a743", "texto": "Clique no botão Opções de Jogo para alterar as opções e definir as condições de vitória."}
+{"id": "27565", "antes_sha1": "172dd4c946b8", "texto": "Fechar a janela e aceitar as opções e condições de vitória atuais."}
+{"id": "27566", "antes_sha1": "a1bd20e6c72a", "texto": "Restaurar as opções de jogo e condições de vitória padrão."}
+{"id": "27567", "antes_sha1": "a70ef010e470", "texto": "Alterar o número da equipe."}
+{"id": "27568", "antes_sha1": "9b6e661c4713", "texto": "Alterar o tipo de jogador."}
+{"id": "27569", "antes_sha1": "4da15fab4998", "texto": "Alterar a raça que você quer usar."}
+{"id": "27570", "antes_sha1": "ca49d576fa2e", "texto": "Alterar a cor da sua equipe."}
+{"id": "27571", "antes_sha1": "7ce298bd6c51", "texto": "Opções de jogo"}
+{"id": "27572", "antes_sha1": "d66e7dc971d4", "texto": "Jogar o tutorial antes de jogar a partida."}
+{"id": "27573", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "27574", "antes_sha1": "7eb4ce7500de", "texto": "Ativar/desativar cor de equipe."}
+{"id": "27577", "antes_sha1": "cf2201c9800b", "texto": "Definir duas equipes automáticas."}
+{"id": "27578", "antes_sha1": "02d0adff3e66", "texto": "Definir três equipes automáticas."}
+{"id": "27579", "antes_sha1": "ce44558f7bf5", "texto": "definir quatro equipes automáticas."}
+{"id": "27581", "antes_sha1": "58d888c08aa5", "texto": "Aleatório"}
+{"id": "28000", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "28001", "antes_sha1": "1e5fd967f38d", "texto": "Busca automática"}
+{"id": "28500", "antes_sha1": "4192ee491d46", "texto": "Mudar mapa"}
+{"id": "28501", "antes_sha1": "365f992a0a10", "texto": "Iniciar partida"}
+{"id": "28502", "antes_sha1": "b52b36b7269f", "texto": "Voltar"}
+{"id": "28503", "antes_sha1": "c4d9d0b50f2c", "texto": "Aceitar!"}
+{"id": "28504", "antes_sha1": "b788d9ebbb2f", "texto": "Lista de jogadores"}
+{"id": "28505", "antes_sha1": "20c7c5522fc2", "texto": "Pronto"}
+{"id": "28506", "antes_sha1": "7eb4ce7500de", "texto": "Ativar/desativar cor de equipe."}
+{"id": "28508", "antes_sha1": "1df8865f7683", "texto": "Entrar na partida selecionada como observador."}
+{"id": "28509", "antes_sha1": "6568312994bc", "texto": "Pintor de Exército"}
+{"id": "28513", "antes_sha1": "218887269ad5", "texto": "Equipe"}
+{"id": "28514", "antes_sha1": "2728670eb16d", "texto": "Máx. jogadores:"}
+{"id": "28515", "antes_sha1": "796b360956ba", "texto": "Tamanho do mapa:"}
+{"id": "28516", "antes_sha1": "1bba256a68cb", "texto": "máx. jog."}
+{"id": "28517", "antes_sha1": "89368e1d6801", "texto": "tamanho"}
+{"id": "28519", "antes_sha1": "eada484edbe3", "texto": "Nome do mapa aqui"}
+{"id": "28520", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "28521", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "28522", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "28523", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "28524", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "28525", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "28526", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "28527", "antes_sha1": "03f7b536e918", "texto": "(Rótulo do modo de equipe)"}
+{"id": "28528", "antes_sha1": "d95c7fcaaca9", "texto": "Regras do jogo"}
+{"id": "28529", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "28530", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "28531", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "28532", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "28533", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "28534", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "28535", "antes_sha1": "ede1ebbf4875", "texto": "Alternar o modo de equipe entre Equipes Definidas pelos Jogadores, Equipes Automáticas e Todos contra Todos."}
+{"id": "28536", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "28537", "antes_sha1": "7ce298bd6c51", "texto": "Opções de jogo"}
+{"id": "28539", "antes_sha1": "9bc2575c3930", "texto": "Enviar"}
+{"id": "28540", "antes_sha1": "5ce6e6af7bd8", "texto": "Área de chat"}
+{"id": "28541", "antes_sha1": "8ea79b7f5b53", "texto": "Voltar ao menu multijogador."}
+{"id": "28542", "antes_sha1": "4610a129b808", "texto": "Mudar o mapa."}
+{"id": "28543", "antes_sha1": "a7fb2ba77897", "texto": "Aceitar este mapa."}
+{"id": "28544", "antes_sha1": "0fb78507777d", "texto": "Lista de mapas"}
+{"id": "28546", "antes_sha1": "cb8bc4b6b15d", "texto": "Alterar as opções de jogo e definir as condições de vitória."}
+{"id": "28547", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "28548", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "28549", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "28550", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "28551", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "28552", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "28553", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "28554", "antes_sha1": "491277b7b121", "texto": "OPÇÕES DE JOGO"}
+{"id": "28555", "antes_sha1": "bbfa773e5a63", "texto": "Fechar"}
+{"id": "28556", "antes_sha1": "44c57abd888a", "texto": "Restaurar"}
+{"id": "28557", "antes_sha1": "df705544fc0a", "texto": "nome da condição"}
+{"id": "28558", "antes_sha1": "d95c7fcaaca9", "texto": "Regras do jogo"}
+{"id": "28559", "antes_sha1": "78890accea74", "texto": "CONFIGURAÇÃO DE CONEXÃO DIRETA"}
+{"id": "28560", "antes_sha1": "3ba83d693fd5", "texto": "Ir ao Pintor de Exército e personalizar as cores da sua equipe."}
+{"id": "28561", "antes_sha1": "0375c4e3ecc9", "texto": "Iniciar a partida."}
+{"id": "28562", "antes_sha1": "2fe3821dbe09", "texto": "Enviar uma mensagem."}
+{"id": "28563", "antes_sha1": "7ce298bd6c51", "texto": "Opções de jogo"}
+{"id": "28564", "antes_sha1": "a70ef010e470", "texto": "Alterar o número da equipe."}
+{"id": "28565", "antes_sha1": "9b6e661c4713", "texto": "Alterar o tipo de jogador."}
+{"id": "28566", "antes_sha1": "4da15fab4998", "texto": "Alterar a raça que você quer usar."}
+{"id": "28567", "antes_sha1": "ca49d576fa2e", "texto": "Alterar a cor da sua equipe."}
+{"id": "28568", "antes_sha1": "3f44196f3d3e", "texto": "Quando o botão exibe uma marca de seleção, este jogador está pronto para jogar."}
+{"id": "28569", "antes_sha1": "b058f3d02cff", "texto": "Definir duas equipes automáticas."}
+{"id": "28570", "antes_sha1": "13fe421d1320", "texto": "Digite sua mensagem de chat aqui."}
+{"id": "28571", "antes_sha1": "829e1a288c9b", "texto": "Clique no botão Opções de Jogo para alterar as opções e definir as condições de vitória."}
+{"id": "28572", "antes_sha1": "715af6f55d57", "texto": "Fechar esta janela e aceitar as alterações."}
+{"id": "28573", "antes_sha1": "fe71130d4757", "texto": "Restaurar as opções de jogo e condições de vitória padrão."}
+{"id": "28574", "antes_sha1": "31d418055bb9", "texto": "Definir três equipes automáticas."}
+{"id": "28575", "antes_sha1": "c91fafd52a16", "texto": "Definir quatro equipes automáticas."}
+{"id": "28576", "antes_sha1": "58d888c08aa5", "texto": "Aleatório"}
+{"id": "28593", "antes_sha1": "20c7c5522fc2", "texto": "Pronto"}
+{"id": "28594", "antes_sha1": "5cf170812131", "texto": "Expulsar!"}
+{"id": "28598", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "28599", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "28600", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "28601", "antes_sha1": "42a747576885", "texto": "Expulsar este jogador da partida"}
+{"id": "29000", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "29002", "antes_sha1": "272fbe7f7f45", "texto": "Aguarde a busca automática"}
+{"id": "29500", "antes_sha1": "816c52fd2bdd", "texto": "Não"}
+{"id": "29501", "antes_sha1": "ee33f3746755", "texto": "Sim!"}
+{"id": "29502", "antes_sha1": "38e65391822c", "texto": "O Imperador sabe, o Imperador está vigiando."}
+{"id": "29503", "antes_sha1": "73f1c9215c7d", "texto": "Tem certeza de que deseja sair desta partida?"}
+{"id": "29504", "antes_sha1": "76d6ea935c8e", "texto": "Sair da partida."}
+{"id": "29505", "antes_sha1": "fa7093e8c81c", "texto": "Voltar ao jogo."}
+{"id": "30001", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "30002", "antes_sha1": "6b4654125f01", "texto": "JOGAR TUTORIAL"}
+{"id": "30003", "antes_sha1": "fa40fe6e2ac4", "texto": "Selecione uma raça para jogar."}
+{"id": "30004", "antes_sha1": "ea28c17494d9", "texto": "Jogar o tutorial com a raça acima."}
+{"id": "30005", "antes_sha1": "4f973bd6b148", "texto": "Voltar à tela anterior."}
+{"id": "30006", "antes_sha1": "91da2904ed86", "texto": "Selecionar raça:"}
+{"id": "30500", "antes_sha1": "6e6f169451b4", "texto": "A morte é a serva dos justos."}
+{"id": "30501", "antes_sha1": "317fcdceace8", "texto": "Cores Citadel"}
+{"id": "30503", "antes_sha1": "6b062a445c9f", "texto": "REGISTRO"}
+{"id": "30504", "antes_sha1": "5f5cdfd63a66", "texto": "SERVIÇO"}
+{"id": "30505", "antes_sha1": "e6ffbb7aa852", "texto": "Voltar ao Pintor de Exército."}
+{"id": "30506", "antes_sha1": "eb6d7a7fe7b9", "texto": "Aceitar esta cor."}
+{"id": "30507", "antes_sha1": "6f15b859ed85", "texto": "Predefinições"}
+{"id": "30508", "antes_sha1": "1a3948842246", "texto": "SELECIONE UMA DAS CORES A SEGUIR"}
+{"id": "30509", "antes_sha1": "c4d9d0b50f2c", "texto": "Aceitar!"}
+{"id": "30510", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "30511", "antes_sha1": "936564798dfb", "texto": "Nome da cor."}
+{"id": "30512", "antes_sha1": "77be4fef5095", "texto": "Clique para selecionar esta cor e depois em Aceitar!"}
+{"id": "30513", "antes_sha1": "77be4fef5095", "texto": "Clique para selecionar esta cor e depois em Aceitar!"}
+{"id": "30514", "antes_sha1": "77be4fef5095", "texto": "Clique para selecionar esta cor e depois em Aceitar!"}
+{"id": "30515", "antes_sha1": "77be4fef5095", "texto": "Clique para selecionar esta cor e depois em Aceitar!"}
+{"id": "30516", "antes_sha1": "77be4fef5095", "texto": "Clique para selecionar esta cor e depois em Aceitar!"}
+{"id": "30517", "antes_sha1": "77be4fef5095", "texto": "Clique para selecionar esta cor e depois em Aceitar!"}
+{"id": "31000", "antes_sha1": "feeb3ac7ae18", "texto": "Que a morte seja sua bússola."}
+{"id": "31001", "antes_sha1": "03fb536465cb", "texto": "Carregue a vontade do Imperador como sua tocha e, com ela, destrua as sombras."}
+{"id": "31002", "antes_sha1": "1a9f1bb906a9", "texto": "Abençoada é a mente pequena demais para a dúvida."}
+{"id": "31003", "antes_sha1": "286e36f8aa8e", "texto": "Admitir a derrota é blasfemar contra o Imperador."}
+{"id": "31004", "antes_sha1": "518e8903a022", "texto": "A oração purifica a alma, mas a dor purifica o corpo."}
+{"id": "31005", "antes_sha1": "cc58bf2e043b", "texto": "Só existe o Imperador, e Ele é nosso escudo e protetor."}
+{"id": "31006", "antes_sha1": "af8f419b7d09", "texto": "Uma mente pequena é facilmente preenchida pela fé."}
+{"id": "31007", "antes_sha1": "51eb40a5d746", "texto": "Para quem busca a perfeição, não há descanso deste lado da sepultura."}
+{"id": "31008", "antes_sha1": "135d538a32c5", "texto": "A diferença entre heresia e traição é a ignorância."}
+{"id": "31009", "antes_sha1": "5840e38cabf8", "texto": "O pensamento gera a Heresia; a Heresia gera a Retribuição."}
+{"id": "31010", "antes_sha1": "e386f191ccea", "texto": "Conhecimento é poder; guarde-o bem."}
+{"id": "31011", "antes_sha1": "6b3bbfb76584", "texto": "Uma mente pequena é uma mente organizada."}
+{"id": "31012", "antes_sha1": "788dbb063733", "texto": "Uma mente aberta é como uma fortaleza com o portão destrancado e sem guarda."}
+{"id": "31013", "antes_sha1": "bbdf401c7e84", "texto": "Melhor aleijado no corpo do que corrompido na mente."}
+{"id": "31014", "antes_sha1": "30d316ee51c6", "texto": "A esperança é o começo da infelicidade."}
+{"id": "31015", "antes_sha1": "27288bd600f3", "texto": "Se vale a pena fazer um trabalho, vale a pena morrer por ele."}
+{"id": "31016", "antes_sha1": "6617d3d70130", "texto": "A inocência não prova nada."}
+{"id": "31017", "antes_sha1": "660cdb5b9196", "texto": "Só existe a pergunta incômoda; só os tolos perguntam duas vezes."}
+{"id": "31018", "antes_sha1": "c7c18ffe3e2f", "texto": "A dor é uma ilusão dos sentidos; o desespero, uma ilusão da mente."}
+{"id": "31019", "antes_sha1": "a7d45b51e5a7", "texto": "O sucesso é celebrado; o fracasso, apenas lembrado."}
+{"id": "31020", "antes_sha1": "d852d14bfdc0", "texto": "O sábio aprende com a morte dos outros."}
+{"id": "31021", "antes_sha1": "836c5efd770c", "texto": "A sabedoria é o começo do medo."}
+{"id": "31022", "antes_sha1": "28825d14ac5f", "texto": "O zelo é sua própria justificativa."}
+{"id": "31023", "antes_sha1": "7af08f84c8ae", "texto": "A vitória não precisa de explicação; a derrota não admite nenhuma."}
+{"id": "31024", "antes_sha1": "c0926d1b40d7", "texto": "Conheça o mutante; mate o mutante."}
+{"id": "31025", "antes_sha1": "6e6f169451b4", "texto": "A morte é a serva dos justos."}
+{"id": "31026", "antes_sha1": "1547c9e5738a", "texto": "O zelo não é desculpa."}
+{"id": "31027", "antes_sha1": "4e068aa8e62a", "texto": "Minha armadura é o desprezo."}
+{"id": "31028", "antes_sha1": "a1e1ff7a2f58", "texto": "A ignorância é uma virtude."}
+{"id": "31029", "antes_sha1": "2542f4fd3cab", "texto": "O sábio não teme; o homem com medo não pensa."}
+{"id": "31030", "antes_sha1": "a420b23e485d", "texto": "Mesmo o homem que nada tem ainda pode oferecer sua vida."}
+{"id": "31031", "antes_sha1": "6b57fe31ccf0", "texto": "Somente na morte o dever termina."}
+{"id": "31032", "antes_sha1": "4a3114ef7e2c", "texto": "Desculpas são o refúgio dos fracos."}
+{"id": "31033", "antes_sha1": "04962063ef7c", "texto": "Matar, matar, matar."}
+{"id": "31034", "antes_sha1": "4bdd8acc931d", "texto": "A fé é seu escudo."}
+{"id": "31035", "antes_sha1": "02a431dd0f4c", "texto": "Todas as almas clamam por salvação."}
+{"id": "31036", "antes_sha1": "049c1c4fe2e1", "texto": "Sem Ele, não há nada."}
+{"id": "31037", "antes_sha1": "3758cfa2f20b", "texto": "A danação é eterna."}
+{"id": "31038", "antes_sha1": "15947dc12a18", "texto": "Cesse e arrependa-se."}
+{"id": "31039", "antes_sha1": "e7840dbb50a1", "texto": "Submeta-se à Sua vontade."}
+{"id": "31040", "antes_sha1": "276431c22185", "texto": "Pureza de propósito."}
+{"id": "31041", "antes_sha1": "ac8933485313", "texto": "Amaldiçoe agora a morte em vão."}
+{"id": "31042", "antes_sha1": "167072b186e6", "texto": "Seja feita a Sua vontade."}
+{"id": "31043", "antes_sha1": "e84f479ecc93", "texto": "Nenhum homem que morreu a Seu serviço morreu em vão."}
+{"id": "31044", "antes_sha1": "306876ea1d6b", "texto": "Afastar-se com repulsa não é apatia."}
+{"id": "31045", "antes_sha1": "ca2d0a373d7e", "texto": "Não há nada a temer além do fracasso."}
+{"id": "31046", "antes_sha1": "fb5303eeab0b", "texto": "A misericórdia é um sinal de fraqueza."}
+{"id": "31047", "antes_sha1": "86170254baa9", "texto": "Uma mente sem propósito vagará por lugares sombrios."}
+{"id": "31048", "antes_sha1": "6ea5dac5772d", "texto": "A esperança é o primeiro passo no caminho da decepção."}
+{"id": "31049", "antes_sha1": "cfc7f1d2bd10", "texto": "A verdade é subjetiva."}
+{"id": "31050", "antes_sha1": "8f300d7fe74a", "texto": "Fé sem obras não vale nada."}
+{"id": "31051", "antes_sha1": "098f5659edd2", "texto": "Ninguém é inocente; existem apenas graus variados de culpa."}
+{"id": "31052", "antes_sha1": "c6f7e7af25f1", "texto": "Iniciar uma reforma é iniciar uma revolução."}
+{"id": "31053", "antes_sha1": "2847b1fb7e16", "texto": "Eduque homens sem fé e você apenas os tornará demônios astutos."}
+{"id": "31054", "antes_sha1": "d3599a85247d", "texto": "O perdão é um sinal de fraqueza."}
+{"id": "31055", "antes_sha1": "b02a95ca22a4", "texto": "O trabalho árduo conquista tudo."}
+{"id": "31056", "antes_sha1": "0a3bcf50ac79", "texto": "Perseverança e silêncio são as maiores virtudes."}
+{"id": "31057", "antes_sha1": "139ecacd76c5", "texto": "O sucesso é medido em sangue: o seu ou o do inimigo."}
+{"id": "31058", "antes_sha1": "2d24c330878d", "texto": "A leniência é um sinal de fraqueza."}
+{"id": "31059", "antes_sha1": "9fa447206468", "texto": "O ódio é o maior presente do Imperador à humanidade."}
+{"id": "31060", "antes_sha1": "8d245ddf292b", "texto": "A magnanimidade é um sinal de fraqueza."}
+{"id": "31061", "antes_sha1": "1f8dd2da4ca1", "texto": "Não farás."}
+{"id": "31062", "antes_sha1": "1ab8ee332df3", "texto": "O homem que nada tem ainda pode ter fé."}
+{"id": "31063", "antes_sha1": "ad6a1a2e1aa1", "texto": "A compaixão é um sinal de fraqueza."}
+{"id": "31064", "antes_sha1": "aef83ce07d54", "texto": "Seja forte em sua ignorância."}
+{"id": "31065", "antes_sha1": "f8c3e5048c16", "texto": "A dúvida é um sinal de fraqueza."}
+{"id": "31066", "antes_sha1": "576024923d89", "texto": "Uma mente ampla carece de foco."}
+{"id": "31067", "antes_sha1": "7a67c4eca9cc", "texto": "A tolerância é um sinal de fraqueza."}
+{"id": "31068", "antes_sha1": "97fa76cfb58e", "texto": "Uma visão estreita enxerga melhor."}
+{"id": "31069", "antes_sha1": "5d71d86c1059", "texto": "O desespero é um sinal de fraqueza."}
+{"id": "31070", "antes_sha1": "82acf098c067", "texto": "O sangue dos mártires é a semente do Imperium."}
+{"id": "31071", "antes_sha1": "0cc3e05f179c", "texto": "Queime o herege."}
+{"id": "31072", "antes_sha1": "0ede669597ee", "texto": "Mate o mutante."}
+{"id": "31073", "antes_sha1": "891a90e04482", "texto": "Expurgue o impuro."}
+{"id": "31074", "antes_sha1": "c1536f9c4169", "texto": "Examine seus pensamentos."}
+{"id": "31075", "antes_sha1": "e68890528e80", "texto": "Sirva ao Imperador hoje; amanhã você pode estar morto."}
+{"id": "31076", "antes_sha1": "cec591f40b6f", "texto": "Obedeça às suas ordens."}
+{"id": "31077", "antes_sha1": "0e4f913f62e9", "texto": "É melhor morrer pelo Imperador do que viver para si mesmo."}
+{"id": "31078", "antes_sha1": "e215ec2f2d91", "texto": "Questionar é duvidar."}
+{"id": "31079", "antes_sha1": "deaa028f6734", "texto": "Os verdadeiramente sábios sempre têm medo."}
+{"id": "31080", "antes_sha1": "68269012d011", "texto": "O medo nega a fé."}
+{"id": "31081", "antes_sha1": "1c27f7748662", "texto": "Nunca esqueça, nunca perdoe."}
+{"id": "31082", "antes_sha1": "86a8caba8f89", "texto": "Só o Imperador é tudo."}
+{"id": "31083", "antes_sha1": "38e65391822c", "texto": "O Imperador sabe, o Imperador está vigiando."}
+{"id": "31084", "antes_sha1": "36ed7e667ae0", "texto": "A vida é uma prisão; a morte, uma libertação."}
+{"id": "31085", "antes_sha1": "8285db5b425f", "texto": "Uma mente desconfiada é uma mente sadia."}
+{"id": "31086", "antes_sha1": "8d3c69957463", "texto": "A heresia nasce do ócio."}
+{"id": "31087", "antes_sha1": "f52d4844d7bc", "texto": "A vida é a moeda do Imperador; gaste-a bem."}
+{"id": "31088", "antes_sha1": "5102d653a0c3", "texto": "Aquilo foi antes, isto é agora."}
+{"id": "31089", "antes_sha1": "22ccc097f15c", "texto": "Tolos são os que nada temem, mas afirmam saber tudo."}
+{"id": "31090", "antes_sha1": "9bd2b9f085d5", "texto": "Corajosos são os que sabem tudo e, ainda assim, nada temem."}
+{"id": "31091", "antes_sha1": "9aa54a57890a", "texto": "A impiedade é a bondade dos sábios."}
+{"id": "31092", "antes_sha1": "8226f88e9c18", "texto": "É melhor um homem ter medo do que ser feliz."}
+{"id": "31093", "antes_sha1": "c3ad56841fa0", "texto": "A felicidade é uma ilusão dos fracos."}
+{"id": "31094", "antes_sha1": "5e3ab3517fa1", "texto": "A verdadeira felicidade vem apenas do dever."}
+{"id": "31095", "antes_sha1": "631ed6f3ad5a", "texto": "Servi-Lo é adorá-Lo."}
+{"id": "31096", "antes_sha1": "b610e9a86da0", "texto": "O escravo leal aprende a amar o chicote."}
+{"id": "31097", "antes_sha1": "c2701b5388d7", "texto": "O trabalho conquista a Salvação."}
+{"id": "31098", "antes_sha1": "cacbe39cf379", "texto": "O trabalho é oração."}
+{"id": "31099", "antes_sha1": "4d3e77d10f34", "texto": "Quem cala consente."}
+{"id": "31100", "antes_sha1": "7d7d40450f5e", "texto": "A verdade gera ódio."}
+{"id": "31250", "antes_sha1": "363415bde14c", "texto": "Menu do Comandante"}
+{"id": "31251", "antes_sha1": "7617147bda2d", "texto": "Salvar campanha"}
+{"id": "31252", "antes_sha1": "91e0e299eb23", "texto": "Sair da campanha"}
+{"id": "31257", "antes_sha1": "3620c9aad314", "texto": "Guarda Imperial SH"}
+{"id": "31260", "antes_sha1": "709a23220f2c", "texto": "Nome"}
+{"id": "31261", "antes_sha1": "55f8ebc805e6", "texto": "Descrição"}
+{"id": "31262", "antes_sha1": "ccaa952861ad", "texto": "Tipo de terreno"}
+{"id": "31263", "antes_sha1": "89ff31225c5f", "texto": "Dono"}
+{"id": "31264", "antes_sha1": "e3de5ab0ca4c", "texto": "Desl."}
+{"id": "31265", "antes_sha1": "6d1e2d24c771", "texto": "Trapaça de adjacência:"}
+{"id": "31266", "antes_sha1": "dc3decbb9384", "texto": "Detalhes"}
+{"id": "31267", "antes_sha1": "1b81f28b5afb", "texto": "Atacar"}
+{"id": "31268", "antes_sha1": "785c98f53c6b", "texto": "Encerrar turno"}
+{"id": "31269", "antes_sha1": "93f0a2d60313", "texto": "Trapaça de ataques múltiplos:"}
+{"id": "31270", "antes_sha1": "e3de5ab0ca4c", "texto": "Desl."}
+{"id": "31271", "antes_sha1": "8d0dc6dda721", "texto": "Reforçar"}
+{"id": "31272", "antes_sha1": "7907cc2acdb7", "texto": "Força mil."}
+{"id": "31273", "antes_sha1": "7dc430086b99", "texto": "Requisição"}
+{"id": "31274", "antes_sha1": "f8d3ea237b1a", "texto": "Unidades bônus"}
+{"id": "31275", "antes_sha1": "71dd2eff9b4d", "texto": "Nome:"}
+{"id": "31276", "antes_sha1": "719379ae1580", "texto": "Dono:"}
+{"id": "31277", "antes_sha1": "8f13c7634443", "texto": "Força militar:"}
+{"id": "31278", "antes_sha1": "913ceb0baafc", "texto": "Requisição planetária:"}
+{"id": "31279", "antes_sha1": "90423050bb49", "texto": "Unidade(s) bônus:"}
+{"id": "31280", "antes_sha1": "1727f3f279ac", "texto": "Terreno:"}
+{"id": "31281", "antes_sha1": "90ccd6497400", "texto": "Histórico"}
+{"id": "31282", "antes_sha1": "b52b36b7269f", "texto": "Voltar"}
+{"id": "31283", "antes_sha1": "55f8ebc805e6", "texto": "Descrição"}
+{"id": "31284", "antes_sha1": "71dd2eff9b4d", "texto": "Nome:"}
+{"id": "31285", "antes_sha1": "719379ae1580", "texto": "Dono:"}
+{"id": "31286", "antes_sha1": "8f13c7634443", "texto": "Força militar:"}
+{"id": "31287", "antes_sha1": "913ceb0baafc", "texto": "Requisição planetária:"}
+{"id": "31288", "antes_sha1": "a7944de69a4c", "texto": "Unidades bônus:"}
+{"id": "31289", "antes_sha1": "9b6f3f076617", "texto": "Descrição:"}
+{"id": "31290", "antes_sha1": "1727f3f279ac", "texto": "Terreno:"}
+{"id": "31291", "antes_sha1": "e7d721bc9ae7", "texto": "Terreno"}
+{"id": "31292", "antes_sha1": "f8d3ea237b1a", "texto": "Unidades bônus"}
+{"id": "31293", "antes_sha1": "7dc430086b99", "texto": "Requisição"}
+{"id": "31294", "antes_sha1": "7907cc2acdb7", "texto": "Força mil."}
+{"id": "31295", "antes_sha1": "89ff31225c5f", "texto": "Dono"}
+{"id": "31296", "antes_sha1": "709a23220f2c", "texto": "Nome"}
+{"id": "31297", "antes_sha1": "7dc430086b99", "texto": "Requisição"}
+{"id": "31500", "antes_sha1": "c089f51547de", "texto": "Jogar esta partida novamente."}
+{"id": "31501", "antes_sha1": "fb98a731472d", "texto": "Salvar o replay da sua partida."}
+{"id": "31502", "antes_sha1": "07b0aa01afda", "texto": "Ver estatísticas gerais."}
+{"id": "31503", "antes_sha1": "549845335de5", "texto": "Ver estatísticas de tecnologia."}
+{"id": "31504", "antes_sha1": "9d2cfa4210fd", "texto": "As estatísticas da GameSpy foram atualizadas."}
+{"id": "31505", "antes_sha1": "758da7453531", "texto": "Menu principal"}
+{"id": "31507", "antes_sha1": "cc4736075032", "texto": "VITÓRIA POR: Objetivo estratégico"}
+{"id": "31508", "antes_sha1": "b3aca1edfb22", "texto": "SALVAR REPLAY"}
+{"id": "31509", "antes_sha1": "65a69337ad2f", "texto": "Jogar de novo"}
+{"id": "31510", "antes_sha1": "4329b3d282a9", "texto": "RESUMO DA PARTIDA"}
+{"id": "31511", "antes_sha1": "430853fbd980", "texto": "Militar"}
+{"id": "31513", "antes_sha1": "87df60de337f", "texto": "Recursos"}
+{"id": "31514", "antes_sha1": "0efc2e6be4c2", "texto": "Visão geral"}
+{"id": "31515", "antes_sha1": "d018b082e8a3", "texto": "Tecnologia"}
+{"id": "31516", "antes_sha1": "70d1d692416b", "texto": "Voltar ao menu principal."}
+{"id": "31517", "antes_sha1": "fd479c0a95f1", "texto": "Ver estatísticas militares."}
+{"id": "31518", "antes_sha1": "53cc1467ed36", "texto": "Ver estatísticas de recursos."}
+{"id": "31519", "antes_sha1": "168798ef871f", "texto": "Mostra como a partida foi vencida."}
+{"id": "31520", "antes_sha1": "60f5564859f8", "texto": "Duração da partida em minutos e segundos."}
+{"id": "32000", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "32001", "antes_sha1": "816c52fd2bdd", "texto": "Não"}
+{"id": "32002", "antes_sha1": "192805b73492", "texto": "Procurando oponente…"}
+{"id": "32003", "antes_sha1": "3e5d0f58feca", "texto": "Tempo de espera estimado:"}
+{"id": "32004", "antes_sha1": "ee33f3746755", "texto": "Sim!"}
+{"id": "32500", "antes_sha1": "4192ee491d46", "texto": "Mudar mapa"}
+{"id": "32501", "antes_sha1": "365f992a0a10", "texto": "Iniciar partida"}
+{"id": "32502", "antes_sha1": "d95c7fcaaca9", "texto": "Regras do jogo"}
+{"id": "32503", "antes_sha1": "b52b36b7269f", "texto": "Voltar"}
+{"id": "32504", "antes_sha1": "c4d9d0b50f2c", "texto": "Aceitar!"}
+{"id": "32505", "antes_sha1": "b788d9ebbb2f", "texto": "Lista de jogadores"}
+{"id": "32506", "antes_sha1": "20c7c5522fc2", "texto": "Pronto"}
+{"id": "32507", "antes_sha1": "7eb4ce7500de", "texto": "Ativar/desativar cor de equipe."}
+{"id": "32509", "antes_sha1": "6568312994bc", "texto": "Pintor de Exército"}
+{"id": "32513", "antes_sha1": "218887269ad5", "texto": "Equipe"}
+{"id": "32514", "antes_sha1": "2728670eb16d", "texto": "Máx. jogadores:"}
+{"id": "32515", "antes_sha1": "796b360956ba", "texto": "Tamanho do mapa:"}
+{"id": "32516", "antes_sha1": "1bba256a68cb", "texto": "máx. jog."}
+{"id": "32517", "antes_sha1": "89368e1d6801", "texto": "tamanho"}
+{"id": "32519", "antes_sha1": "eada484edbe3", "texto": "Nome do mapa aqui"}
+{"id": "32520", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "32521", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "32522", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "32523", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "32524", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "32525", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "32526", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "32527", "antes_sha1": "ede1ebbf4875", "texto": "Alternar o modo de equipe entre Equipes Definidas pelos Jogadores, Equipes Automáticas e Todos contra Todos."}
+{"id": "32528", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "32529", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "32530", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "32531", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "32532", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "32533", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "32534", "antes_sha1": "ce44558f7bf5", "texto": "definir quatro equipes automáticas."}
+{"id": "32535", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "32536", "antes_sha1": "7ce298bd6c51", "texto": "Opções de jogo"}
+{"id": "32538", "antes_sha1": "9bc2575c3930", "texto": "Enviar"}
+{"id": "32539", "antes_sha1": "5ce6e6af7bd8", "texto": "Área de chat"}
+{"id": "32540", "antes_sha1": "0fb78507777d", "texto": "Lista de mapas"}
+{"id": "32542", "antes_sha1": "cb8bc4b6b15d", "texto": "Alterar as opções de jogo e definir as condições de vitória."}
+{"id": "32543", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "32544", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "32545", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "32546", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "32547", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "32548", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "32549", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "32550", "antes_sha1": "491277b7b121", "texto": "OPÇÕES DE JOGO"}
+{"id": "32551", "antes_sha1": "bbfa773e5a63", "texto": "Fechar"}
+{"id": "32552", "antes_sha1": "44c57abd888a", "texto": "Restaurar"}
+{"id": "32553", "antes_sha1": "df705544fc0a", "texto": "nome da condição"}
+{"id": "32554", "antes_sha1": "d95c7fcaaca9", "texto": "Regras do jogo"}
+{"id": "32555", "antes_sha1": "e81275af4da0", "texto": "CONFIGURAR JOGO ON-LINE"}
+{"id": "32556", "antes_sha1": "e3a2bad9c577", "texto": "Ver as estatísticas on-line deste jogador."}
+{"id": "32559", "antes_sha1": "314530cc511b", "texto": "Criar uma nova partida."}
+{"id": "32560", "antes_sha1": "6c45bc599051", "texto": "Voltar à sala."}
+{"id": "32561", "antes_sha1": "0375c4e3ecc9", "texto": "Iniciar a partida."}
+{"id": "32562", "antes_sha1": "4610a129b808", "texto": "Mudar o mapa."}
+{"id": "32563", "antes_sha1": "302959756008", "texto": "Estas são as opções de jogo e condições de vitória definidas para esta partida."}
+{"id": "32564", "antes_sha1": "7ce298bd6c51", "texto": "Opções de jogo"}
+{"id": "32565", "antes_sha1": "13fe421d1320", "texto": "Digite sua mensagem de chat aqui."}
+{"id": "32566", "antes_sha1": "b3ade75eefbd", "texto": "Enviar uma mensagem para a sala."}
+{"id": "32567", "antes_sha1": "38d7bbfadc24", "texto": "Alternar o chat entre a sala e a partida."}
+{"id": "32568", "antes_sha1": "d0f3a4eec7f3", "texto": "Modo de chat da sala."}
+{"id": "32569", "antes_sha1": "a113812a0e08", "texto": "Enviar uma mensagem para o chat da partida."}
+{"id": "32570", "antes_sha1": "66e633483bb1", "texto": "Digite sua mensagem de chat."}
+{"id": "32571", "antes_sha1": "44af6a5ba3c7", "texto": "Alterar o número da equipe."}
+{"id": "32572", "antes_sha1": "ca49d576fa2e", "texto": "Alterar a cor da sua equipe."}
+{"id": "32573", "antes_sha1": "4337291d0935", "texto": "Expulsar o jogador da partida."}
+{"id": "32574", "antes_sha1": "3f44196f3d3e", "texto": "Quando o botão exibe uma marca de seleção, este jogador está pronto para jogar."}
+{"id": "32575", "antes_sha1": "3ba83d693fd5", "texto": "Ir ao Pintor de Exército e personalizar as cores da sua equipe."}
+{"id": "32579", "antes_sha1": "03f7b536e918", "texto": "(Rótulo do modo de equipe)"}
+{"id": "32580", "antes_sha1": "fcd28b6c9e63", "texto": "definir três equipes automáticas."}
+{"id": "32581", "antes_sha1": "1ee873048319", "texto": "definir duas equipes automáticas."}
+{"id": "32582", "antes_sha1": "9bc2575c3930", "texto": "Enviar"}
+{"id": "32583", "antes_sha1": "9b6e661c4713", "texto": "Alterar o tipo de jogador."}
+{"id": "32584", "antes_sha1": "4da15fab4998", "texto": "Alterar a raça que você quer usar."}
+{"id": "32585", "antes_sha1": "58d888c08aa5", "texto": "Aleatório"}
+{"id": "32586", "antes_sha1": "5cf170812131", "texto": "Expulsar!"}
+{"id": "32587", "antes_sha1": "7693784bb815", "texto": "Restaurar as opções de jogo e condições de vitória padrão."}
+{"id": "32588", "antes_sha1": "3d7cf9f722a7", "texto": "Fechar a janela e aceitar estas configurações."}
+{"id": "32595", "antes_sha1": "20c7c5522fc2", "texto": "Pronto"}
+{"id": "32597", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "32598", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "32599", "antes_sha1": "a7134f91338f", "texto": "Nome da opção"}
+{"id": "33000", "antes_sha1": "bc732c3d7708", "texto": "Você está sendo atacado."}
+{"id": "33001", "antes_sha1": "56d614c1ab2e", "texto": "Resolução automática"}
+{"id": "33002", "antes_sha1": "5d12bd53552c", "texto": "Jogar"}
+{"id": "33003", "antes_sha1": "f964978f0957", "texto": "O território %1TERRITORY% está sendo atacado a partir do território %2TERRITORY% pelas forças dos %3RACE%."}
+{"id": "33250", "antes_sha1": "b52b36b7269f", "texto": "Voltar"}
+{"id": "33251", "antes_sha1": "4a71d3a20663", "texto": "Carregar campanha"}
+{"id": "33252", "antes_sha1": "1f0d021c0273", "texto": "Nova campanha"}
+{"id": "33253", "antes_sha1": "d13b72c5bc02", "texto": "Retomar campanha"}
+{"id": "33500", "antes_sha1": "06a31091f792", "texto": "Este é o texto do título secundário."}
+{"id": "33515", "antes_sha1": "6d87eaafd0b0", "texto": "Este é o texto do título principal."}
+{"id": "33516", "antes_sha1": "c60609904fa9", "texto": "Este é o texto normal."}
+{"id": "33750", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "33751", "antes_sha1": "bc981983e7f5", "texto": "Avançar"}
+{"id": "34001", "antes_sha1": "b65fc9b3898a", "texto": "NOME DA EQUIPE"}
+{"id": "34002", "antes_sha1": "218887269ad5", "texto": "Equipe"}
+{"id": "34003", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "34004", "antes_sha1": "5d4fe9134368", "texto": "Nome da equipe"}
+{"id": "34005", "antes_sha1": "392feef07c53", "texto": "Jogadores"}
+{"id": "34006", "antes_sha1": "ddcb77ff769e", "texto": "Carregar"}
+{"id": "34007", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "34008", "antes_sha1": "734e6f8ac9af", "texto": "Manter o nome atual da equipe e voltar à tela de configuração de equipe."}
+{"id": "34009", "antes_sha1": "08657d7e47be", "texto": "Confirmar o novo nome da equipe e ir para a tela de configuração de equipe."}
+{"id": "34010", "antes_sha1": "f3454641f609", "texto": "Você pode mudar o nome da equipe ou manter o nome atual selecionando Cancelar"}
+{"id": "34250", "antes_sha1": "8285db5b425f", "texto": "Uma mente desconfiada é uma mente sadia."}
+{"id": "34251", "antes_sha1": "cbfd44d9c70c", "texto": "Equipes"}
+{"id": "34252", "antes_sha1": "b4bcb5088b69", "texto": "GUARDA"}
+{"id": "34253", "antes_sha1": "3174d87eba75", "texto": "IMPERIAL"}
+{"id": "34254", "antes_sha1": "673b67dd6bb2", "texto": "CONVIDAR"}
+{"id": "34255", "antes_sha1": "3c20b6380d60", "texto": "Este é o tamanho do texto"}
+{"id": "34258", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "34259", "antes_sha1": "f6fdbe48dc54", "texto": "Excluir"}
+{"id": "34260", "antes_sha1": "9fe439672512", "texto": "Excluir equipe."}
+{"id": "34261", "antes_sha1": "77dfd2135f4d", "texto": "Cancelar"}
+{"id": "34262", "antes_sha1": "6c45bc599051", "texto": "Voltar à sala."}
+{"id": "34264", "antes_sha1": "e258a685fff6", "texto": "Usar esta equipe."}
+{"id": "34265", "antes_sha1": "aaa435159a6d", "texto": "NOME DA EQUIPE"}
+{"id": "34266", "antes_sha1": "2912fa5e02ce", "texto": "jogadores"}
+{"id": "34500", "antes_sha1": "34d8b60fe253", "texto": "Ocultar"}
+{"id": "34501", "antes_sha1": "38e65391822c", "texto": "O Imperador sabe, o Imperador está vigiando."}
+{"id": "34502", "antes_sha1": "e4072c111563", "texto": "Jogo pausado devido a atraso"}
+{"id": "34503", "antes_sha1": "f8370eabdbba", "texto": "Ocultar a janela de pausa."}
+{"id": "34504", "antes_sha1": "f9def0ac00a0", "texto": "Jogador Um"}
+{"id": "34505", "antes_sha1": "037cd6ae55fe", "texto": "Aguardando 30 segundos"}
+{"id": "34506", "antes_sha1": "7745708feb2c", "texto": "Expulsar jogador?"}
+{"id": "34507", "antes_sha1": "5397e0583f14", "texto": "Sim"}
+{"id": "34508", "antes_sha1": "816c52fd2bdd", "texto": "Não"}
+{"id": "34509", "antes_sha1": "816c52fd2bdd", "texto": "Não"}
+{"id": "34510", "antes_sha1": "816c52fd2bdd", "texto": "Não"}
+{"id": "34511", "antes_sha1": "816c52fd2bdd", "texto": "Não"}
+{"id": "34512", "antes_sha1": "11a07e1666ce", "texto": "Expulsar jogador."}
+{"id": "34513", "antes_sha1": "e1e4a860fd16", "texto": "Não expulsar jogador."}
+{"id": "34514", "antes_sha1": "4326db64bedf", "texto": "Votos: 3"}
+{"id": "34515", "antes_sha1": "dc724af18fbd", "texto": "teste"}
+{"id": "34516", "antes_sha1": "34d8b60fe253", "texto": "Ocultar"}
+{"id": "34517", "antes_sha1": "38e65391822c", "texto": "O Imperador sabe, o Imperador está vigiando."}
+{"id": "34518", "antes_sha1": "e4072c111563", "texto": "Jogo pausado devido a atraso"}
+{"id": "34519", "antes_sha1": "816c52fd2bdd", "texto": "Não"}
+{"id": "34520", "antes_sha1": "5397e0583f14", "texto": "Sim"}
+{"id": "34521", "antes_sha1": "7745708feb2c", "texto": "Expulsar jogador?"}
+{"id": "34522", "antes_sha1": "4326db64bedf", "texto": "Votos: 3"}
+{"id": "34523", "antes_sha1": "037cd6ae55fe", "texto": "Aguardando 30 segundos"}
+{"id": "34524", "antes_sha1": "f9def0ac00a0", "texto": "Jogador Um"}
+{"id": "34525", "antes_sha1": "34d8b60fe253", "texto": "Ocultar"}
+{"id": "34526", "antes_sha1": "38e65391822c", "texto": "O Imperador sabe, o Imperador está vigiando."}
+{"id": "34527", "antes_sha1": "e4072c111563", "texto": "Jogo pausado devido a atraso"}
+{"id": "34528", "antes_sha1": "816c52fd2bdd", "texto": "Não"}
+{"id": "34529", "antes_sha1": "5397e0583f14", "texto": "Sim"}
+{"id": "34530", "antes_sha1": "7745708feb2c", "texto": "Expulsar jogador?"}
+{"id": "34531", "antes_sha1": "4326db64bedf", "texto": "Votos: 3"}
+{"id": "34532", "antes_sha1": "037cd6ae55fe", "texto": "Aguardando 30 segundos"}
+{"id": "34533", "antes_sha1": "f9def0ac00a0", "texto": "Jogador Um"}
+{"id": "34534", "antes_sha1": "987df88644ec", "texto": "Ocultar a janela de pausa"}
+{"id": "34535", "antes_sha1": "75253b9426af", "texto": "Não expulsar jogador"}
+{"id": "34536", "antes_sha1": "46b1ddb629e9", "texto": "Expulsar jogador"}

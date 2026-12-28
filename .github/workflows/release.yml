@@ -1,0 +1,52 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Rodar os testes
+        run: python -m unittest discover -s tests
+
+      - name: Instalar o PyInstaller
+        run: pip install pyinstaller==6.11.1
+
+      - name: Gerar o executável
+        run: >
+          pyinstaller --onefile --console
+          --name DawnOfWar-PTBR
+          --add-data "traducao;traducao"
+          dow_ptbr.py
+
+      - name: Montar o pacote e publicar
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $zip = "dawn-of-war-pt-BR-$env:TAG.zip"
+          Compress-Archive -Path dist/DawnOfWar-PTBR.exe, README.md, LICENSE, LICENSE-CONTEUDO.md, CHANGELOG.md -DestinationPath $zip
+          $sha = (Get-FileHash $zip -Algorithm SHA256).Hash.ToLower()
+
+          # notas: a seção desta versão no CHANGELOG
+          $changelog = Get-Content CHANGELOG.md -Raw -Encoding utf8
+          $m = [regex]::Match($changelog, "(?ms)^## $([regex]::Escape($env:TAG))\b[^\n]*\n(.*?)(?=^## |\z)")
+          if (-not $m.Success) { throw "Sem seção no CHANGELOG para $env:TAG" }
+          $m.Groups[1].Value.Trim() + "`n`n**SHA-256** (zip): ``$sha``" | Set-Content notes.md -Encoding utf8
+
+          gh release create $env:TAG $zip --title $env:TAG --notes-file notes.md --verify-tag
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }

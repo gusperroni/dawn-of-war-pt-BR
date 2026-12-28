@@ -1,0 +1,24 @@
+name: Problema técnico
+description: O instalador deu erro ou o jogo apresentou problemas depois da tradução
+title: "[Problema] "
+body:
+  - type: input
+    id: versao
+    attributes:
+      label: Versão da tradução
+      placeholder: "Ex.: v1.0.0"
+    validations:
+      required: true
+  - type: textarea
+    id: saida
+    attributes:
+      label: Mensagens do instalador
+      description: Copie o texto da janela do instalador, inclusive o da opção 3 (Verificar).
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: detalhes
+    attributes:
+      label: O que aconteceu
+      description: Onde o jogo foi comprado, outros mods instalados e o que você esperava.

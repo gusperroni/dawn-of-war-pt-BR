@@ -1,0 +1,12 @@
+# arquivos do jogo e planilhas de revisão nunca entram no repositório
+*.exe
+*.dll
+*.ucs
+*.sga
+*.csv
+_backup_*/
+
+__pycache__/
+build/
+dist/
+*.spec

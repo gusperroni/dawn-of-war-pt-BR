@@ -1,0 +1,31 @@
+name: Correção de tradução
+description: Reportar um erro de tradução, gramática ou consistência
+title: "[Correção] "
+body:
+  - type: textarea
+    id: texto
+    attributes:
+      label: Texto atual
+      description: Copie o texto como aparece no jogo.
+    validations:
+      required: true
+  - type: input
+    id: local
+    attributes:
+      label: Onde aparece
+      description: Jogo base ou Winter Assault, e o menu, a unidade ou a missão.
+      placeholder: "Ex.: jogo base, descrição do Esquadrão de Batedores"
+    validations:
+      required: true
+  - type: textarea
+    id: sugestao
+    attributes:
+      label: Sugestão
+      description: Como você acha que o texto deveria ficar, e por quê.
+    validations:
+      required: true
+  - type: textarea
+    id: imagem
+    attributes:
+      label: Captura de tela
+      description: Opcional, mas ajuda muito.
